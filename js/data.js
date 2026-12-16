@@ -6,6 +6,22 @@
 // ===== VISUAL NOTES DATA =====
 const visualNotes = [
     {
+        id: "client-side-processing-zero-server-architecture-privacy",
+        title: "Client-Side Processing: Why Zero-Server Architecture Protects Developer and Data Privacy",
+        description: "Client-side processing removes the server journey entirely: the transformation happens inside your own browser, and the input never leaves the device.",
+        image: "blog/images/client-side-processing/visualnotes-diagram1-dataflow.png",
+        tags: ["Security", "Privacy", "Architecture"],
+        dateAdded: "2026-12-16"
+    },
+    {
+        id: "reading-a-domains-past-osint-workflow-archived-domain-history",
+        title: "Reading a Domain’s Past: An OSINT Workflow for Archived Domain History",
+        description: "A hands-on OSINT workflow for reconstructing what a domain used to be: what it published, who controlled it, where it was hosted, and who linked to it.",
+        image: "blog/images/reading-a-domains-past/figure-1-domain-lifecycle.png",
+        tags: ["OSINT", "Domain History", "Archive"],
+        dateAdded: "2026-12-16"
+    },
+    {
         id: "smyrtos-tanker-sanctions-seizure-maritime-osint",
         title: "Chasing the Shadow Fleet: A Beginner-Friendly Maritime OSINT Investigation",
         description: "A step-by-step maritime OSINT investigation into the tanker Smyrtos, seized in the English Channel in June 2026. Fully verified with VesselFinder, MarineTraffic, Equasis, and Copernicus satellite data.",
