@@ -1049,6 +1049,7 @@
             }
         </style>
     </noscript>
+    <link rel="stylesheet" href="/css/signup-growth.css">
 </head>
 
 <body>
@@ -1064,11 +1065,11 @@
             </div>
             <div class="vn-nav-links">
                 <a href="/">Home</a>
-                <a href="/guides" class="active">Guides</a>
-                <a href="/blog">Blog</a>
+                <a href="/guides/" class="active">Guides</a>
+                <a href="/blog/">Blog</a>
                 <a href="/about">About</a>
                 <a href="/faq">FAQ</a>
-                <a href="#subscribe" class="vn-btn-subscribe">Subscribe</a>
+                <a href="#subscribe" class="vn-btn-subscribe vn-signup-nav-btn">Subscribe</a>
             </div>
             <button class="vn-hamburger" id="vnHamburger" aria-label="Toggle navigation">
                 <span></span>
@@ -1081,11 +1082,11 @@
     <!-- Mobile Nav Overlay -->
     <div class="vn-mobile-nav" id="vnMobileNav">
         <a href="/" onclick="closeMobileNav()">Home</a>
-        <a href="/guides" onclick="closeMobileNav()">Guides</a>
-        <a href="/blog" onclick="closeMobileNav()">Blog</a>
+        <a href="/guides/" onclick="closeMobileNav()">Guides</a>
+        <a href="/blog/" onclick="closeMobileNav()">Blog</a>
         <a href="/about" onclick="closeMobileNav()">About</a>
         <a href="/faq" onclick="closeMobileNav()">FAQ</a>
-        <a href="#subscribe" class="vn-btn-subscribe" onclick="closeMobileNav()">Subscribe</a>
+        <a href="#subscribe" class="vn-btn-subscribe vn-signup-nav-btn" onclick="closeMobileNav()">Subscribe</a>
     </div>
 
     <!-- ============================================ -->
@@ -1132,10 +1133,144 @@
         <section class="vn-reveal">
             <h2 class="vn-lib-section-title">
                 📘 PDF Study Manuals
-                <span class="vn-lib-count-badge" id="guidesCount">7 Guides</span>
+                <span class="vn-lib-count-badge" id="guidesCount">8 Guides</span>
             </h2>
+            
+<!-- Reusable Inline Signup Component (Gated by SIGNUP_GROWTH_ENABLED) -->
+<div class="vn-signup-inline-box" data-vn-source="inline">
+    <div class="vn-signup-inline-content">
+        <span class="vn-signup-inline-badge">Free 11-Page PDF</span>
+        <p class="vn-signup-inline-headline">Liked this? Get one new hand-drawn diagram every Friday.</p>
+        <p class="vn-signup-inline-desc">
+            Join visual learners getting our <strong>Free Networking Cheat Sheet Pack</strong> (11 pages covering Subnetting, VLANs, STP, HSRP, Routing, and DNS) plus one new diagram in your inbox every week.
+        </p>
+        <form class="vn-signup-form vn-signup-inline-form" onsubmit="window.vnSignup && window.vnSignup.handleFormSubmit(event, 'inline')">
+            <label for="vn-inline-email-guides-intro" class="vn-signup-sr-only">Email address</label>
+            <div class="vn-signup-input-group">
+                <input type="email" id="vn-inline-email-guides-intro" name="email" class="vn-signup-input" placeholder="Enter your email address" required autocomplete="email" aria-required="true">
+                <button type="submit" class="vn-signup-btn vn-signup-btn-primary">
+                    <span>Get the Free Cheat Sheet Pack</span>
+                </button>
+            </div>
+            <p class="vn-signup-microcopy">One hand-drawn diagram every Friday. Unsubscribe anytime.</p>
+            <div class="vn-signup-status" role="status" aria-live="polite"></div>
+        </form>
+    </div>
+</div>
+
             <div class="vn-guides-grid" id="guidesContainer">
-                <!-- Dynamic Guides Cards -->
+                <article class="guide-card" data-category="osint">
+                    <a href="/guides/osint/how-to-use-internet-archive-government-documents-for-osint-research.pdf" class="guide-thumbnail-link" aria-label="Open Internet Archive Govt Documents OSINT Guide PDF">
+                        <img src="/guides/thumbnails/how-to-use-internet-archive-government-documents-for-osint-research.webp" alt="Internet Archive Govt Documents OSINT Guide" width="927" height="1200" loading="lazy">
+                    </a>
+                    <div class="guide-content">
+                        <span class="guide-category">OSINT</span>
+                        <h3 class="guide-title"><a href="/guides/osint/how-to-use-internet-archive-government-documents-for-osint-research.pdf">Internet Archive Govt Documents OSINT Guide</a></h3>
+                        <p class="guide-description">Practical guide to using Internet Archive's 17.7M+ government records for company due diligence, court records, and timeline building.</p>
+                        <div class="guide-meta">
+                            <span>9 Pages</span>
+                            <a href="/guides/osint/how-to-use-internet-archive-government-documents-for-osint-research.pdf" class="btn-read">Read PDF</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="guide-card" data-category="networking">
+                    <a href="/guides/networking/sd-wan-study-notes.pdf" class="guide-thumbnail-link" aria-label="Open SD-WAN Fundamentals PDF">
+                        <img src="/guides/thumbnails/sd-wan-study-notes.webp" alt="SD-WAN Fundamentals" width="600" height="763" loading="lazy">
+                    </a>
+                    <div class="guide-content">
+                        <span class="guide-category">Networking</span>
+                        <h3 class="guide-title"><a href="/guides/networking/sd-wan-study-notes.pdf">SD-WAN Fundamentals</a></h3>
+                        <p class="guide-description">Comprehensive handwritten notes on Software-Defined Wide Area Networking architecture and benefits.</p>
+                        <div class="guide-meta">
+                            <span>15 Pages</span>
+                            <a href="/guides/networking/sd-wan-study-notes.pdf" class="btn-read">Read PDF</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="guide-card" data-category="infrastructure">
+                    <a href="/guides/networking/dns-administration-guide.pdf" class="guide-thumbnail-link" aria-label="Open DNS Administration PDF">
+                        <img src="/guides/thumbnails/dns-administration-guide.webp" alt="DNS Administration" width="397" height="600" loading="lazy">
+                    </a>
+                    <div class="guide-content">
+                        <span class="guide-category">Infrastructure</span>
+                        <h3 class="guide-title"><a href="/guides/networking/dns-administration-guide.pdf">DNS Administration</a></h3>
+                        <p class="guide-description">Complete guide to Domain Name System hierarchy, records, and administration.</p>
+                        <div class="guide-meta">
+                            <span>16 Pages</span>
+                            <a href="/guides/networking/dns-administration-guide.pdf" class="btn-read">Read PDF</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="guide-card" data-category="infrastructure">
+                    <a href="/guides/networking/inter-vlan-routing-guide.pdf" class="guide-thumbnail-link" aria-label="Open Inter-VLAN Routing PDF">
+                        <img src="/guides/thumbnails/inter-vlan-routing-guide.webp" alt="Inter-VLAN Routing" width="397" height="600" loading="lazy">
+                    </a>
+                    <div class="guide-content">
+                        <span class="guide-category">Infrastructure</span>
+                        <h3 class="guide-title"><a href="/guides/networking/inter-vlan-routing-guide.pdf">Inter-VLAN Routing</a></h3>
+                        <p class="guide-description">Complete guide to configuring and troubleshooting Inter-VLAN routing.</p>
+                        <div class="guide-meta">
+                            <span>17 Pages</span>
+                            <a href="/guides/networking/inter-vlan-routing-guide.pdf" class="btn-read">Read PDF</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="guide-card" data-category="infrastructure">
+                    <a href="/guides/networking/netflow-protocol-guide.pdf" class="guide-thumbnail-link" aria-label="Open Netflow Protocol PDF">
+                        <img src="/guides/thumbnails/netflow-protocol-guide.webp" alt="Netflow Protocol" width="397" height="600" loading="lazy">
+                    </a>
+                    <div class="guide-content">
+                        <span class="guide-category">Infrastructure</span>
+                        <h3 class="guide-title"><a href="/guides/networking/netflow-protocol-guide.pdf">Netflow Protocol</a></h3>
+                        <p class="guide-description">Analyzing network traffic and visibility with Netflow architecture.</p>
+                        <div class="guide-meta">
+                            <span>22 Pages</span>
+                            <a href="/guides/networking/netflow-protocol-guide.pdf" class="btn-read">Read PDF</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="guide-card" data-category="infrastructure">
+                    <a href="/guides/networking/snmp-fundamentals-guide.pdf" class="guide-thumbnail-link" aria-label="Open SNMP Fundamentals PDF">
+                        <img src="/guides/thumbnails/snmp-fundamentals-guide.webp" alt="SNMP Fundamentals" width="397" height="600" loading="lazy">
+                    </a>
+                    <div class="guide-content">
+                        <span class="guide-category">Infrastructure</span>
+                        <h3 class="guide-title"><a href="/guides/networking/snmp-fundamentals-guide.pdf">SNMP Fundamentals</a></h3>
+                        <p class="guide-description">Monitoring and managing network devices using Simple Network Management Protocol.</p>
+                        <div class="guide-meta">
+                            <span>16 Pages</span>
+                            <a href="/guides/networking/snmp-fundamentals-guide.pdf" class="btn-read">Read PDF</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="guide-card" data-category="infrastructure">
+                    <a href="/guides/networking/ntp-study-notes.pdf" class="guide-thumbnail-link" aria-label="Open NTP Study Notes PDF">
+                        <img src="/guides/thumbnails/ntp-study-notes.webp" alt="NTP Study Notes" width="464" height="600" loading="lazy">
+                    </a>
+                    <div class="guide-content">
+                        <span class="guide-category">Infrastructure</span>
+                        <h3 class="guide-title"><a href="/guides/networking/ntp-study-notes.pdf">NTP Study Notes</a></h3>
+                        <p class="guide-description">Handwritten study notes on Network Time Protocol (NTP), covering strata, synchronization, and configuration.</p>
+                        <div class="guide-meta">
+                            <span>15 Pages</span>
+                            <a href="/guides/networking/ntp-study-notes.pdf" class="btn-read">Read PDF</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="guide-card" data-category="infrastructure">
+                    <a href="/guides/networking/stp-guide.pdf" class="guide-thumbnail-link" aria-label="Open Spanning Tree (STP) PDF">
+                        <img src="/guides/thumbnails/stp-guide.webp" alt="Spanning Tree (STP)" width="397" height="600" loading="lazy">
+                    </a>
+                    <div class="guide-content">
+                        <span class="guide-category">Infrastructure</span>
+                        <h3 class="guide-title"><a href="/guides/networking/stp-guide.pdf">Spanning Tree (STP)</a></h3>
+                        <p class="guide-description">Preventing loops in Layer 2 networks with Spanning Tree Protocol (STP).</p>
+                        <div class="guide-meta">
+                            <span>10 Pages</span>
+                            <a href="/guides/networking/stp-guide.pdf" class="btn-read">Read PDF</a>
+                        </div>
+                    </div>
+                </article>
             </div>
         </section>
 
@@ -1155,7 +1290,30 @@
     <!-- ============================================ -->
     <!-- NEWSLETTER CTA STRIP                         -->
     <!-- ============================================ -->
-    <section class="vn-newsletter" id="subscribe">
+    
+<!-- Reusable Inline Signup Component (Gated by SIGNUP_GROWTH_ENABLED) -->
+<div class="vn-signup-inline-box" data-vn-source="inline">
+    <div class="vn-signup-inline-content">
+        <span class="vn-signup-inline-badge">Free 11-Page PDF</span>
+        <p class="vn-signup-inline-headline">Liked this? Get one new hand-drawn diagram every Friday.</p>
+        <p class="vn-signup-inline-desc">
+            Join visual learners getting our <strong>Free Networking Cheat Sheet Pack</strong> (11 pages covering Subnetting, VLANs, STP, HSRP, Routing, and DNS) plus one new diagram in your inbox every week.
+        </p>
+        <form class="vn-signup-form vn-signup-inline-form" onsubmit="window.vnSignup && window.vnSignup.handleFormSubmit(event, 'inline')">
+            <label for="vn-inline-email-guides-end" class="vn-signup-sr-only">Email address</label>
+            <div class="vn-signup-input-group">
+                <input type="email" id="vn-inline-email-guides-end" name="email" class="vn-signup-input" placeholder="Enter your email address" required autocomplete="email" aria-required="true">
+                <button type="submit" class="vn-signup-btn vn-signup-btn-primary">
+                    <span>Get the Free Cheat Sheet Pack</span>
+                </button>
+            </div>
+            <p class="vn-signup-microcopy">One hand-drawn diagram every Friday. Unsubscribe anytime.</p>
+            <div class="vn-signup-status" role="status" aria-live="polite"></div>
+        </form>
+    </div>
+</div>
+
+        <section class="vn-newsletter" id="subscribe">
         <div class="vn-newsletter-inner">
             <h2>Never Miss a New Study Resource</h2>
             <p>Get visual notes, networking cheat sheets, and deep-dives delivered to your inbox.</p>
@@ -1199,14 +1357,16 @@
                 </div>
             </div>
             <div class="vn-footer-col">
-                <h4>Resources</h4>
+                <p class="vn-footer-heading">Resources</p>
                 <a href="#guidesContainer">Study Guides</a>
-                <a href="/blog">Blog Articles</a>
+                <a href="/blog/">Blog Articles</a>
                 <a href="#visualNotesContainer">Visual Notes</a>
-                <a href="/hsrp-flashcards">Flashcards</a>
+                <a href="/hsrp-flashcards">HSRP Flashcards</a>
+                <a href="/subnetting-flashcards">Subnetting Flashcards</a>
+                <a href="/socmint-flashcards">SOCMINT Flashcards</a>
             </div>
             <div class="vn-footer-col">
-                <h4>Company</h4>
+                <p class="vn-footer-heading">Company</p>
                 <a href="/about">About Us</a>
                 <a href="/write-for-us">Write for Us</a>
                 <a href="/faq">FAQ</a>
@@ -1214,7 +1374,7 @@
                 <a href="/terms">Terms of Service</a>
             </div>
             <div class="vn-footer-col">
-                <h4>Connect</h4>
+                <p class="vn-footer-heading">Connect</p>
                 <a href="https://www.instagram.com/visualnotes.tech/" target="_blank">Instagram</a>
                 <a href="https://whatsapp.com/channel/0029Vb6z21DBqbr2xDU7Rc2P" target="_blank">WhatsApp</a>
                 <a href="https://www.linkedin.com/in/abhineysharma/" target="_blank">LinkedIn</a>
@@ -1285,7 +1445,7 @@
     <div class="pdf-modal" id="pdfModal">
         <div class="pdf-container">
             <div class="pdf-toolbar">
-                <h4 id="pdfTitle">Guide Preview</h4>
+                <p class="vn-footer-heading" id="pdfTitle">Guide Preview</p>
                 <div class="pdf-controls">
                     <button class="pdf-btn" onclick="prevPage()">◀ Prev</button>
                     <span id="pageInfo">Page 1 of 1</span>
@@ -1609,7 +1769,7 @@
                 card.onclick = () => openLightbox(note);
                 card.innerHTML = `
                     <div class="vn-visual-img-box">
-                        <img src="${resolvePath(note.image)}" alt="${note.title}" loading="lazy"
+                        <img src="${resolvePath(note.image.replace('visuals/images/', 'guides/thumbnails/cards/'))}" alt="${note.title}" width="640" height="800" loading="lazy"
                              onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=\\'font-size:3rem;\\'>🎨</div>'">
                         <div class="vn-visual-overlay">
                             <span class="vn-visual-expand-tag">🔍 Zoom Diagram</span>
@@ -1900,9 +2060,12 @@
                 document.getElementById('cookie-consent').style.display = 'block';
             }
 
-            // Check for filter query param, e.g. ?filter=networking
+            // Check for filter hash (e.g. #infrastructure) or legacy query param
+            const hashFilter = window.location.hash ? window.location.hash.substring(1).toLowerCase() : '';
             const urlParams = new URLSearchParams(window.location.search);
-            const filterParam = urlParams.get('filter');
+            const filterParam = (hashFilter && document.querySelector(`.vn-lib-filter-pill[data-filter="${hashFilter}"]`))
+                ? hashFilter
+                : urlParams.get('filter');
             if (filterParam) {
                 const pill = document.querySelector(`.vn-lib-filter-pill[data-filter="${filterParam}"]`);
                 if (pill) {
@@ -1930,6 +2093,7 @@
             }
         });
     </script>
+    <script src="/js/signup-growth.js"></script>
 </body>
 
 </html>
