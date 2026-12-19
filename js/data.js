@@ -25,7 +25,7 @@ const visualNotes = [
         id: "smyrtos-tanker-sanctions-seizure-maritime-osint",
         title: "Chasing the Shadow Fleet: A Beginner-Friendly Maritime OSINT Investigation",
         description: "A step-by-step maritime OSINT investigation into the tanker Smyrtos, seized in the English Channel in June 2026. Fully verified with VesselFinder, MarineTraffic, Equasis, and Copernicus satellite data.",
-        image: "blog/images/smyrtos/hero-image.png",
+        image: "blog/images/smyrtos/hero-image.webp",
         tags: ["OSINT", "Security", "Investigation", "Maritime"],
         dateAdded: "2026-07-12"
     },
