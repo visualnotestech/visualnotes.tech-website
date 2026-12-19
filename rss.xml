@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>VisualNotes: Visual Tech &amp; OSINT Study Guides</title>
+    <link>https://www.visualnotes.tech/</link>
+    <description>Handwritten engineering guides, OSINT case studies, networking tutorials, interactive flashcards, and downloadable PDF study notes.</description>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 19 Dec 2026 14:02:15 +0000</lastBuildDate>
+    <atom:link href="https://www.visualnotes.tech/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Client-Side Processing: Zero-Server Privacy Architecture</title>
+      <link>https://www.visualnotes.tech/blog/client-side-processing-zero-server-architecture-privacy</link>
+      <guid isPermaLink="true">https://www.visualnotes.tech/blog/client-side-processing-zero-server-architecture-privacy</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Client-side processing removes the server journey entirely: the transformation happens inside your own browser, and the input never leaves the device.</description>
+    </item>
+    <item>
+      <title>Archived Domain History: OSINT Investigation Workflow</title>
+      <link>https://www.visualnotes.tech/blog/reading-a-domains-past-osint-workflow-archived-domain-history</link>
+      <guid isPermaLink="true">https://www.visualnotes.tech/blog/reading-a-domains-past-osint-workflow-archived-domain-history</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+      <description>A hands-on OSINT workflow for reconstructing what a domain used to be: what it published, who controlled it, where it was hosted, and who linked to it.</description>
+    </item>
+    <item>
+      <title>WebSocket Security Testing: Practical Audit Workflow</title>
+      <link>https://www.visualnotes.tech/blog/websocket-security-testing-audit-workflow</link>
+      <guid isPermaLink="true">https://www.visualnotes.tech/blog/websocket-security-testing-audit-workflow</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Practical WebSocket security testing workflow covering upgrade handshakes, origin bypasses, authentication flaws, message tampering, and auditing tools.</description>
+    </item>
+    <item>
+      <title>Chasing the Shadow Fleet: Maritime OSINT Case Study</title>
+      <link>https://www.visualnotes.tech/blog/smyrtos-tanker-sanctions-seizure-maritime-osint</link>
+      <guid isPermaLink="true">https://www.visualnotes.tech/blog/smyrtos-tanker-sanctions-seizure-maritime-osint</guid>
+      <pubDate>Sun, 12 Jul 2026 12:00:00 +0000</pubDate>
+      <description>Trace the Smyrtos tanker seizure using open-source maritime intelligence, AIS spoofing checks, vessel registries, satellite imagery, and sanctions data.</description>
+    </item>
+    <item>
+      <title>Domain Investigation OSINT Workflow (2026) | VisualNotes</title>
+      <link>https://www.visualnotes.tech/blog/how-to-investigate-a-domain-osint-workflow</link>
+      <guid isPermaLink="true">https://www.visualnotes.tech/blog/how-to-investigate-a-domain-osint-workflow</guid>
+      <pubDate>Sat, 27 Jun 2026 12:00:00 +0000</pubDate>
+      <description>A step-by-step domain OSINT methodology covering WHOIS, DNS, subdomain enumeration, historical recon, breach correlation, OPSEC, and legal boundaries.</description>
+    </item>
+    <item>
+      <title>OpenOSINT Deep Dive: AI-Powered OSINT Framework Guide</title>
+      <link>https://www.visualnotes.tech/blog/openosint-ai-osint-framework-deep-dive</link>
+      <guid isPermaLink="true">https://www.visualnotes.tech/blog/openosint-ai-osint-framework-deep-dive</guid>
+      <pubDate>Sat, 06 Jun 2026 12:00:00 +0000</pubDate>
+      <description>Deep dive into OpenOSINT, an AI-powered open-source intelligence framework. Architecture, automation workflows, real use cases, and researcher tradeoffs.</description>
+    </item>
+    <item>
+      <title>OSINT Case Study: Operation Horizon-Lure Investigation</title>
+      <link>https://www.visualnotes.tech/blog/osint-case-lazarus-dream-job</link>
+      <guid isPermaLink="true">https://www.visualnotes.tech/blog/osint-case-lazarus-dream-job</guid>
+      <pubDate>Sun, 31 May 2026 12:00:00 +0000</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>Advanced SOCMINT: Social Network Analysis &amp; OSINT Guide</title>
+      <link>https://www.visualnotes.tech/blog/advanced-socmint-social-network-analysis-influence-operations</link>
+      <guid isPermaLink="true">https://www.visualnotes.tech/blog/advanced-socmint-social-network-analysis-influence-operations</guid>
+      <pubDate>Sun, 24 May 2026 12:00:00 +0000</pubDate>
+      <description>Master SOCMINT and social network analysis to map coordinated clusters, amplification hubs, and digital influence campaigns using practical OSINT methods.</description>
+    </item>
+    <item>
+      <title>OSINT Case File: Operation VIPER-GHOST Threat Intel</title>
+      <link>https://www.visualnotes.tech/blog/osint-case-viper-ghost</link>
+      <guid isPermaLink="true">https://www.visualnotes.tech/blog/osint-case-viper-ghost</guid>
+      <pubDate>Sun, 17 May 2026 12:00:00 +0000</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>Top 5 Network Exploits Misconfigured in 2026 Guide</title>
+      <link>https://www.visualnotes.tech/blog/top-5-network-exploits-misconfigured-2026</link>
+      <guid isPermaLink="true">https://www.visualnotes.tech/blog/top-5-network-exploits-misconfigured-2026</guid>
+      <pubDate>Tue, 03 Mar 2026 12:00:00 +0000</pubDate>
+      <description>Explore the top 5 network exploits still caused by misconfigurations in 2026, including VLAN hopping, ARP spoofing, and management plane exposure.</description>
+    </item>
+    <item>
+      <title>Microsegmentation Done Right: A Practical, Phased Approach for Zero Trust Security</title>
+      <link>https://www.visualnotes.tech/blog/microsegmentation-crawl-walk-run-zero-trust</link>
+      <guid isPermaLink="true">https://www.visualnotes.tech/blog/microsegmentation-crawl-walk-run-zero-trust</guid>
+      <pubDate>Sun, 08 Feb 2026 12:00:00 +0000</pubDate>
+      <description>Learn how to implement microsegmentation using a phased Crawl-Walk-Run approach. This guide explains architectural intent, enforcement strategy, and execution.</description>
+    </item>
+    <item>
+      <title>Google Dorking Guide: Advanced Search Operators (2026)</title>
+      <link>https://www.visualnotes.tech/blog/google-dorking-guide</link>
+      <guid isPermaLink="true">https://www.visualnotes.tech/blog/google-dorking-guide</guid>
+      <pubDate>Mon, 26 Jan 2026 12:00:00 +0000</pubDate>
+      <description>Learn practical Google Dorking search operators, ethical OSINT workflows, and defensive techniques to uncover exposed files and reduce attack surface.</description>
+    </item>
+    <item>
+      <title>AWS vs Azure vs GCP: Which Cloud to Learn First (2026)</title>
+      <link>https://www.visualnotes.tech/blog/cloud-comparison</link>
+      <guid isPermaLink="true">https://www.visualnotes.tech/blog/cloud-comparison</guid>
+      <pubDate>Sat, 24 Jan 2026 12:00:00 +0000</pubDate>
+      <description>Compare AWS, Azure, and GCP side by side across market share, certifications, learning curves, and career paths to pick the right cloud in 2026.</description>
+    </item>
+    <item>
+      <title>How DNS Works: A Visual Guide for Engineers &amp; Devs</title>
+      <link>https://www.visualnotes.tech/blog/how-dns-works</link>
+      <guid isPermaLink="true">https://www.visualnotes.tech/blog/how-dns-works</guid>
+      <pubDate>Sat, 24 Jan 2026 12:00:00 +0000</pubDate>
+      <description>Stop memorizing DNS records. Learn how DNS actually works with visual diagrams and real-world examples. Perfect for developers and beginners.</description>
+    </item>
+    <item>
+      <title>Top 7 OSINT Tools in 2026: Researcher Privacy Toolkit</title>
+      <link>https://www.visualnotes.tech/blog/osint-tools-2026</link>
+      <guid isPermaLink="true">https://www.visualnotes.tech/blog/osint-tools-2026</guid>
+      <pubDate>Sat, 24 Jan 2026 12:00:00 +0000</pubDate>
+      <description>Discover the top 7 OSINT tools for 2026 focused on researcher privacy, OPSEC isolation, domain reconnaissance, metadata analysis, and evidence capture.</description>
+    </item>
+    <item>
+      <title>Internet Archive Govt Documents OSINT Guide (PDF Guide)</title>
+      <link>https://www.visualnotes.tech/guides/osint/how-to-use-internet-archive-government-documents-for-osint-research.pdf</link>
+      <guid isPermaLink="true">https://www.visualnotes.tech/guides/osint/how-to-use-internet-archive-government-documents-for-osint-research.pdf</guid>
+      <pubDate>Sun, 26 Jul 2026 12:00:00 +0000</pubDate>
+      <description>Practical guide to using Internet Archive's 17.7M+ government records for company due diligence, court records, and timeline building.</description>
+    </item>
+    <item>
+      <title>SD-WAN Fundamentals (PDF Guide)</title>
+      <link>https://www.visualnotes.tech/guides/networking/sd-wan-study-notes.pdf</link>
+      <guid isPermaLink="true">https://www.visualnotes.tech/guides/networking/sd-wan-study-notes.pdf</guid>
+      <pubDate>Sun, 26 Jul 2026 12:00:00 +0000</pubDate>
+      <description>Comprehensive handwritten notes on Software-Defined Wide Area Networking architecture and benefits.</description>
+    </item>
+    <item>
+      <title>DNS Administration (PDF Guide)</title>
+      <link>https://www.visualnotes.tech/guides/networking/dns-administration-guide.pdf</link>
+      <guid isPermaLink="true">https://www.visualnotes.tech/guides/networking/dns-administration-guide.pdf</guid>
+      <pubDate>Sun, 26 Jul 2026 12:00:00 +0000</pubDate>
+      <description>Complete guide to Domain Name System hierarchy, records, and administration.</description>
+    </item>
+    <item>
+      <title>Inter-VLAN Routing (PDF Guide)</title>
+      <link>https://www.visualnotes.tech/guides/networking/inter-vlan-routing-guide.pdf</link>
+      <guid isPermaLink="true">https://www.visualnotes.tech/guides/networking/inter-vlan-routing-guide.pdf</guid>
+      <pubDate>Sun, 26 Jul 2026 12:00:00 +0000</pubDate>
+      <description>Complete guide to configuring and troubleshooting Inter-VLAN routing.</description>
+    </item>
+    <item>
+      <title>Netflow Protocol (PDF Guide)</title>
+      <link>https://www.visualnotes.tech/guides/networking/netflow-protocol-guide.pdf</link>
+      <guid isPermaLink="true">https://www.visualnotes.tech/guides/networking/netflow-protocol-guide.pdf</guid>
+      <pubDate>Sun, 26 Jul 2026 12:00:00 +0000</pubDate>
+      <description>Analyzing network traffic and visibility with Netflow architecture.</description>
+    </item>
+    <item>
+      <title>SNMP Fundamentals (PDF Guide)</title>
+      <link>https://www.visualnotes.tech/guides/networking/snmp-fundamentals-guide.pdf</link>
+      <guid isPermaLink="true">https://www.visualnotes.tech/guides/networking/snmp-fundamentals-guide.pdf</guid>
+      <pubDate>Sun, 26 Jul 2026 12:00:00 +0000</pubDate>
+      <description>Monitoring and managing network devices using Simple Network Management Protocol.</description>
+    </item>
+    <item>
+      <title>NTP Study Notes (PDF Guide)</title>
+      <link>https://www.visualnotes.tech/guides/networking/ntp-study-notes.pdf</link>
+      <guid isPermaLink="true">https://www.visualnotes.tech/guides/networking/ntp-study-notes.pdf</guid>
+      <pubDate>Mon, 16 Feb 2026 12:00:00 +0000</pubDate>
+      <description>Handwritten study notes on Network Time Protocol (NTP), covering strata, synchronization, and configuration.</description>
+    </item>
+    <item>
+      <title>Spanning Tree (STP) (PDF Guide)</title>
+      <link>https://www.visualnotes.tech/guides/networking/stp-guide.pdf</link>
+      <guid isPermaLink="true">https://www.visualnotes.tech/guides/networking/stp-guide.pdf</guid>
+      <pubDate>Sun, 26 Jul 2026 12:00:00 +0000</pubDate>
+      <description>Preventing loops in Layer 2 networks with Spanning Tree Protocol (STP).</description>
+    </item>
+  </channel>
+</rss>

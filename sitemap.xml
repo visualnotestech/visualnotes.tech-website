@@ -8,7 +8,7 @@
     <!-- Homepage -->
     <url>
         <loc>https://www.visualnotes.tech/</loc>
-        <lastmod>2026-02-02</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
         <image:image>
@@ -41,7 +41,7 @@
     <!-- Blog Articles -->
     <url>
         <loc>https://www.visualnotes.tech/blog/</loc>
-        <lastmod>2026-06-27</lastmod>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>

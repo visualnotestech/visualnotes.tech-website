@@ -32,7 +32,7 @@
     <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
 
     <!-- Enhanced SEO Title -->
-    <title>VisualNotes — Handwritten Tech Notes for Infrastructure, Cloud & Security | 100% Free</title>
+    <title>VisualNotes: Free Visual Tech & OSINT Study Guides</title>
 
     <!-- Meta Description (Optimized for AEO) -->
     <meta name="description"
@@ -71,80 +71,39 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
-    <!-- JSON-LD Schema (Organization) -->
+    <!-- JSON-LD Schema (WebSite + EducationalOrganization) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "EducationalOrganization",
-      "name": "VisualNotes",
-      "url": "https://www.visualnotes.tech",
-      "logo": "https://www.visualnotes.tech/visuals/images/social-card.webp",
-      "sameAs": [
-        "https://www.instagram.com/visualnotes.tech/",
-        "https://whatsapp.com/channel/0029Vb6z21DBqbr2xDU7Rc2P"
-      ],
-      "description": "VisualNotes provides free, high-quality handwritten study guides for engineering topics including Infrastructure, Cloud, and Security.",
-      "founder": {
-        "@type": "Person",
-        "name": "Abhiney Sharma"
-      },
-      "priceRange": "Free"
-    }
-    </script>
-
-    <!-- JSON-LD Schema (WebSite) -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "VisualNotes",
-      "url": "https://www.visualnotes.tech",
-      "potentialAction": {
-        "@type": "SearchAction",
-        "target": "https://www.visualnotes.tech/#search-{search_term_string}",
-        "query-input": "required name=search_term_string"
-      }
-    }
-    </script>
-
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
+      "@graph": [
         {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://www.visualnotes.tech/"
+          "@type": "WebSite",
+          "@id": "https://www.visualnotes.tech/#website",
+          "url": "https://www.visualnotes.tech/",
+          "name": "VisualNotes",
+          "description": "Handwritten engineering guides, OSINT case studies, interactive flashcards, and PDF study notes."
         },
         {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Study Guides",
-          "item": "https://www.visualnotes.tech/guides/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Blog",
-          "item": "https://www.visualnotes.tech/blog/"
+          "@type": "EducationalOrganization",
+          "@id": "https://www.visualnotes.tech/#organization",
+          "name": "VisualNotes",
+          "url": "https://www.visualnotes.tech/",
+          "logo": "https://www.visualnotes.tech/visuals/images/social-card.webp",
+          "sameAs": [
+            "https://www.instagram.com/visualnotes.tech/",
+            "https://whatsapp.com/channel/0029Vb6z21DBqbr2xDU7Rc2P"
+          ],
+          "description": "VisualNotes provides free, high-quality handwritten study guides for engineering topics including Infrastructure, Cloud, and Security.",
+          "founder": {
+            "@type": "Person",
+            "name": "Abhiney Sharma",
+            "url": "https://www.visualnotes.tech/about",
+            "sameAs": [
+              "https://www.linkedin.com/in/abhineysharma/"
+            ]
+          }
         }
       ]
-    }
-    </script>
-
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "VisualNotes",
-      "url": "https://www.visualnotes.tech",
-      "potentialAction": {
-        "@type": "SearchAction",
-        "target": "https://www.visualnotes.tech/search?q={search_term_string}",
-        "query-input": "required name=search_term_string"
-      }
     }
     </script>
 
@@ -1704,7 +1663,7 @@
                 <span class="vn-logo-tagline">Learn visually. Think Clearly.</span>
             </div>
             <div class="vn-nav-links">
-                <a href="/guides">Guides</a>
+                <a href="/guides/">Guides</a>
                 <a href="#articles">Blog</a>
                 <a href="/about">About</a>
                 <a href="/faq">FAQ</a>
@@ -1720,7 +1679,7 @@
 
     <!-- Mobile Nav Overlay -->
     <div class="vn-mobile-nav" id="vnMobileNav">
-        <a href="/guides" onclick="closeMobileNav()">Guides</a>
+        <a href="/guides/" onclick="closeMobileNav()">Guides</a>
         <a href="#articles" onclick="closeMobileNav()">Blog</a>
         <a href="/about">About</a>
         <a href="/faq">FAQ</a>
@@ -1764,7 +1723,7 @@
                     <div class="vn-signup-status" role="status" aria-live="polite"></div>
                 </form>
                 <div class="vn-signup-hero-secondary">
-                    <a href="/guides" class="vn-signup-explore-btn">Explore Guides →</a>
+                    <a href="/guides/" class="vn-signup-explore-btn">Explore Guides →</a>
                 </div>
             </div>
         </div>
@@ -1805,14 +1764,14 @@
         </div>
 
         <div class="vn-cat-grid">
-            <a href="/guides?filter=infrastructure" class="vn-cat-card" id="cat-infra">
+            <a href="/guides/#infrastructure" class="vn-cat-card" id="cat-infra">
                 <span class="vn-cat-icon">🌐</span>
                 <div class="vn-cat-name">Infrastructure</div>
                 <div class="vn-cat-topics">DNS, VLAN, STP, SNMP, Netflow, NTP, SD-WAN</div>
                 <div class="vn-cat-count">6 Guides · 4 Visual Notes</div>
                 <div class="vn-cat-link">Explore →</div>
             </a>
-            <a href="/guides?filter=infrastructure" class="vn-cat-card" id="cat-cloud">
+            <a href="/guides/#infrastructure" class="vn-cat-card" id="cat-cloud">
                 <span class="vn-cat-icon">☁️</span>
                 <div class="vn-cat-name">Cloud</div>
                 <div class="vn-cat-topics">AWS, Azure, GCP, Cloud Comparisons</div>
@@ -1901,7 +1860,7 @@
         <!-- Featured Article -->
         <a href="/blog/smyrtos-tanker-sanctions-seizure-maritime-osint" class="vn-featured-article" data-category="osint" style="text-decoration:none; color:inherit;">
             <div class="vn-featured-img">
-                <img src="blog/images/smyrtos/hero-image.png" alt="Smyrtos Tanker Sanctions Seizure Case Study" loading="lazy">
+                <img src="blog/images/smyrtos/hero-image.webp" alt="Smyrtos Tanker Sanctions Seizure Case Study" width="1200" height="617" fetchpriority="high" decoding="async">
             </div>
             <div class="vn-featured-body">
                 <span class="guide-category" style="background:var(--vn-accent-subtle);color:var(--vn-accent);">OSINT Case Studies</span>
@@ -1920,7 +1879,7 @@
             <!-- Reading a Domain's Past -->
             <div class="vn-article-card" data-category="osint">
                 <div class="vn-article-thumb">
-                    <img src="blog/images/reading-a-domains-past/figure-1-domain-lifecycle.png" alt="Reading a Domain’s Past: An OSINT Workflow for Archived Domain History" loading="lazy">
+                    <img src="blog/images/reading-a-domains-past/figure-1-domain-lifecycle.png" alt="Reading a Domain’s Past: An OSINT Workflow for Archived Domain History" loading="lazy" width="1320" height="742">
                 </div>
                 <div class="vn-article-body">
                     <span class="guide-category">OSINT</span>
@@ -1935,7 +1894,7 @@
             <!-- Domain OSINT Workflow -->
             <div class="vn-article-card" data-category="osint">
                 <div class="vn-article-thumb">
-                    <img src="blog/images/how-to-investigate-a-domain-osint-workflow.webp" alt="How to Investigate Any Domain: A Practical OSINT Workflow" loading="lazy">
+                    <img src="blog/images/how-to-investigate-a-domain-osint-workflow.webp" alt="How to Investigate Any Domain: A Practical OSINT Workflow" loading="lazy" width="1200" height="669">
                 </div>
                 <div class="vn-article-body">
                     <span class="guide-category">OSINT Recon Series</span>
@@ -1950,7 +1909,7 @@
             <!-- OpenOSINT -->
             <div class="vn-article-card" data-category="osint">
                 <div class="vn-article-thumb">
-                    <img src="blog/images/openosint-deep-dive-hero.webp" alt="OpenOSINT Deep Dive Sketchnote" loading="lazy">
+                    <img src="blog/images/openosint-deep-dive-hero.webp" alt="OpenOSINT Deep Dive Sketchnote" loading="lazy" width="1200" height="627">
                 </div>
                 <div class="vn-article-body">
                     <span class="guide-category">OSINT Tooling Series</span>
@@ -1965,7 +1924,7 @@
             <!-- Lazarus Dream Job -->
             <div class="vn-article-card" data-category="osint">
                 <div class="vn-article-thumb">
-                    <img src="blog/images/horizon-lure-thumbnail.webp" alt="Operation Horizon-Lure Sketchnote" loading="lazy">
+                    <img src="blog/images/horizon-lure-thumbnail.webp" alt="Operation Horizon-Lure Sketchnote" loading="lazy" width="1024" height="1024">
                 </div>
                 <div class="vn-article-body">
                     <span class="guide-category">OSINT Training Series</span>
@@ -1981,7 +1940,7 @@
             <!-- SOCMINT -->
             <div class="vn-article-card" data-category="osint">
                 <div class="vn-article-thumb">
-                    <img src="blog/images/socmint-hero-sketchnote.webp" alt="Mastering SOCMINT Advanced Social Network Analysis" loading="lazy">
+                    <img src="blog/images/socmint-hero-sketchnote.webp" alt="Mastering SOCMINT Advanced Social Network Analysis" loading="lazy" width="1200" height="800">
                 </div>
                 <div class="vn-article-body">
                     <span class="guide-category">OSINT &amp; SOCMINT Series</span>
@@ -1997,7 +1956,7 @@
             <!-- Viper Ghost -->
             <div class="vn-article-card" data-category="osint">
                 <div class="vn-article-thumb">
-                    <img src="blog/images/viper-ghost-thumbnail.webp" alt="Operation VIPER-GHOST Sketchnote" loading="lazy">
+                    <img src="blog/images/viper-ghost-thumbnail.webp" alt="Operation VIPER-GHOST Sketchnote" loading="lazy" width="1024" height="1024">
                 </div>
                 <div class="vn-article-body">
                     <span class="guide-category">OSINT Training Series</span>
@@ -2013,7 +1972,7 @@
             <!-- Client-Side Processing: Security & Privacy -->
             <div class="vn-article-card" data-category="security">
                 <div class="vn-article-thumb">
-                    <img src="blog/images/client-side-processing/visualnotes-diagram1-dataflow.png" alt="Client-Side Processing: Why Zero-Server Architecture Protects Developer and Data Privacy" loading="lazy">
+                    <img src="blog/images/client-side-processing/visualnotes-diagram1-dataflow.png" alt="Client-Side Processing: Why Zero-Server Architecture Protects Developer and Data Privacy" loading="lazy" width="1600" height="900">
                 </div>
                 <div class="vn-article-body">
                     <span class="guide-category">Security &amp; Privacy</span>
@@ -2028,7 +1987,7 @@
             <!-- Top 5 Network Exploits -->
             <div class="vn-article-card" data-category="security">
                 <div class="vn-article-thumb">
-                    <img src="blog/images/top-5-network-exploits.webp" alt="Network Exploits Guide" loading="lazy">
+                    <img src="blog/images/top-5-network-exploits.webp" alt="Network Exploits Guide" loading="lazy" width="1200" height="669">
                 </div>
                 <div class="vn-article-body">
                     <span class="guide-category">Security & Infrastructure</span>
@@ -2044,7 +2003,7 @@
             <!-- Microsegmentation -->
             <div class="vn-article-card" data-category="security">
                 <div class="vn-article-thumb">
-                    <img src="blog/images/microsegmentation-architecture-cover.webp" alt="Microsegmentation Guide" loading="lazy">
+                    <img src="blog/images/microsegmentation-architecture-cover.webp" alt="Microsegmentation Guide" loading="lazy" width="1024" height="682">
                 </div>
                 <div class="vn-article-body">
                     <span class="guide-category">Security</span>
@@ -2060,7 +2019,7 @@
             <!-- Google Dorking -->
             <div class="vn-article-card" data-category="security">
                 <div class="vn-article-thumb">
-                    <img src="blog/images/google-dorking-header.webp" alt="Google Dorking Guide" loading="lazy">
+                    <img src="blog/images/google-dorking-header.webp" alt="Google Dorking Guide" loading="lazy" width="800" height="400">
                 </div>
                 <div class="vn-article-body">
                     <span class="guide-category">Security & OSINT</span>
@@ -2076,7 +2035,7 @@
             <!-- DNS -->
             <div class="vn-article-card" data-category="infrastructure">
                 <div class="vn-article-thumb">
-                    <img src="blog/images/dns-thumbnail.webp" alt="DNS Guide" loading="lazy">
+                    <img src="blog/images/dns-thumbnail.webp" alt="DNS Guide" loading="lazy" width="1024" height="1024">
                 </div>
                 <div class="vn-article-body">
                     <span class="guide-category">Infrastructure</span>
@@ -2092,7 +2051,7 @@
             <!-- OSINT Tools -->
             <div class="vn-article-card" data-category="osint">
                 <div class="vn-article-thumb">
-                    <img src="blog/images/osint-thumbnail.webp" alt="OSINT Tools" loading="lazy">
+                    <img src="blog/images/osint-thumbnail.webp" alt="OSINT Tools" loading="lazy" width="1024" height="1024">
                 </div>
                 <div class="vn-article-body">
                     <span class="guide-category">Security & OSINT</span>
@@ -2108,7 +2067,7 @@
             <!-- Cloud Comparison -->
             <div class="vn-article-card" data-category="cloud">
                 <div class="vn-article-thumb">
-                    <img src="blog/images/cloud-thumbnail.webp" alt="Cloud Comparison" loading="lazy">
+                    <img src="blog/images/cloud-thumbnail.webp" alt="Cloud Comparison" loading="lazy" width="1024" height="1024">
                 </div>
                 <div class="vn-article-body">
                     <span class="guide-category">Cloud Computing</span>
@@ -2123,7 +2082,7 @@
         </div>
 
         <div class="vn-view-all">
-            <a href="/blog" class="vn-btn-outline">View All Articles →</a>
+            <a href="/blog/" class="vn-btn-outline">View All Articles →</a>
         </div>
     </section>
 
@@ -2602,14 +2561,16 @@
                 </div>
             </div>
             <div class="vn-footer-col">
-                <h4>Resources</h4>
-                <a href="/guides">Study Guides</a>
+                <p class="vn-footer-heading">Resources</p>
+                <a href="/guides/">Study Guides</a>
                 <a href="#articles">Blog Articles</a>
-                <a href="/guides">Visual Notes</a>
-                <a href="/hsrp-flashcards">Flashcards</a>
+                <a href="/guides/">Visual Notes</a>
+                <a href="/hsrp-flashcards">HSRP Flashcards</a>
+                <a href="/subnetting-flashcards">Subnetting Flashcards</a>
+                <a href="/socmint-flashcards">SOCMINT Flashcards</a>
             </div>
             <div class="vn-footer-col">
-                <h4>Company</h4>
+                <p class="vn-footer-heading">Company</p>
                 <a href="/about">About Us</a>
                 <a href="/write-for-us">Write for Us</a>
                 <a href="/faq">FAQ</a>
@@ -2617,7 +2578,7 @@
                 <a href="/terms">Terms of Service</a>
             </div>
             <div class="vn-footer-col">
-                <h4>Connect</h4>
+                <p class="vn-footer-heading">Connect</p>
                 <a href="https://www.instagram.com/visualnotes.tech/" target="_blank">Instagram</a>
                 <a href="https://whatsapp.com/channel/0029Vb6z21DBqbr2xDU7Rc2P" target="_blank">WhatsApp</a>
                 <a href="https://www.linkedin.com/in/abhineysharma/" target="_blank">LinkedIn</a>
@@ -2663,7 +2624,7 @@
     <div class="pdf-modal" id="pdfModal">
         <div class="pdf-container">
             <div class="pdf-toolbar">
-                <h4 id="pdfTitle">Guide Preview</h4>
+                <p class="vn-footer-heading" id="pdfTitle">Guide Preview</p>
                 <div class="pdf-controls">
                     <button class="pdf-btn" onclick="prevPage()">◀ Prev</button>
                     <span id="pageInfo">Page 1 of 1</span>
@@ -2926,7 +2887,7 @@
                 card.onclick = () => openLightbox(note);
                 card.innerHTML = `
                     <div class="visual-note-image-wrapper">
-                        <img src="${note.image}" alt="${note.title}" class="visual-note-thumb" loading="lazy">
+                        <img src="${note.image.replace('visuals/images/', 'guides/thumbnails/cards/')}" alt="${note.title}" class="visual-note-thumb" width="640" height="800" loading="lazy">
                         <div class="visual-note-overlay">
                             <span class="visual-note-expand">🔍 Click to Expand</span>
                         </div>

@@ -1,0 +1,43 @@
+# VisualNotes
+
+> VisualNotes publishes handwritten engineering guides, OSINT case studies, networking tutorials, interactive flashcards, and downloadable PDF study guides.
+
+## Core Sections
+- [Home](https://www.visualnotes.tech/): Overview of visual engineering resources and cheat sheets.
+- [Study Guides](https://www.visualnotes.tech/guides/): Downloadable PDF guides for networking and OSINT research.
+- [Blog Journal](https://www.visualnotes.tech/blog/): Long-form technical articles and OSINT investigations.
+- [About](https://www.visualnotes.tech/about): Author and editorial background (Abhiney Sharma).
+- [FAQ](https://www.visualnotes.tech/faq): Frequently asked questions about VisualNotes resources.
+- [Write for Us](https://www.visualnotes.tech/write-for-us): Guest author contribution guidelines.
+
+## Interactive Flashcards
+- [Subnetting Flashcards](https://www.visualnotes.tech/subnetting-flashcards): IPv4 CIDR, masks, block sizes, and usable hosts.
+- [HSRP Flashcards](https://www.visualnotes.tech/hsrp-flashcards): Hot Standby Router Protocol v1/v2, elections, and states.
+- [SOCMINT Flashcards](https://www.visualnotes.tech/socmint-flashcards): Social network analysis, centrality metrics, and attribution.
+
+## Key Blog Articles & OSINT Case Studies
+- [Client-Side Processing: Zero-Server Privacy Architecture](https://www.visualnotes.tech/blog/client-side-processing-zero-server-architecture-privacy): Client-side processing removes the server journey entirely: the transformation happens inside your own browser, and the input never leaves the device.
+- [Archived Domain History: OSINT Investigation Workflow](https://www.visualnotes.tech/blog/reading-a-domains-past-osint-workflow-archived-domain-history): A hands-on OSINT workflow for reconstructing what a domain used to be: what it published, who controlled it, where it was hosted, and who linked to it.
+- [WebSocket Security Testing: Practical Audit Workflow](https://www.visualnotes.tech/blog/websocket-security-testing-audit-workflow): Practical WebSocket security testing workflow covering upgrade handshakes, origin bypasses, authentication flaws, message tampering, and auditing tools.
+- [Chasing the Shadow Fleet: Maritime OSINT Case Study](https://www.visualnotes.tech/blog/smyrtos-tanker-sanctions-seizure-maritime-osint): Trace the Smyrtos tanker seizure using open-source maritime intelligence, AIS spoofing checks, vessel registries, satellite imagery, and sanctions data.
+- [Domain Investigation OSINT Workflow (2026) | VisualNotes](https://www.visualnotes.tech/blog/how-to-investigate-a-domain-osint-workflow): A step-by-step domain OSINT methodology covering WHOIS, DNS, subdomain enumeration, historical recon, breach correlation, OPSEC, and legal boundaries.
+- [OpenOSINT Deep Dive: AI-Powered OSINT Framework Guide](https://www.visualnotes.tech/blog/openosint-ai-osint-framework-deep-dive): Deep dive into OpenOSINT, an AI-powered open-source intelligence framework. Architecture, automation workflows, real use cases, and researcher tradeoffs.
+- [OSINT Case Study: Operation Horizon-Lure Investigation](https://www.visualnotes.tech/blog/osint-case-lazarus-dream-job): 
+- [Advanced SOCMINT: Social Network Analysis & OSINT Guide](https://www.visualnotes.tech/blog/advanced-socmint-social-network-analysis-influence-operations): Master SOCMINT and social network analysis to map coordinated clusters, amplification hubs, and digital influence campaigns using practical OSINT methods.
+- [OSINT Case File: Operation VIPER-GHOST Threat Intel](https://www.visualnotes.tech/blog/osint-case-viper-ghost): 
+- [Top 5 Network Exploits Misconfigured in 2026 Guide](https://www.visualnotes.tech/blog/top-5-network-exploits-misconfigured-2026): Explore the top 5 network exploits still caused by misconfigurations in 2026, including VLAN hopping, ARP spoofing, and management plane exposure.
+- [Microsegmentation Done Right: A Practical, Phased Approach for Zero Trust Security](https://www.visualnotes.tech/blog/microsegmentation-crawl-walk-run-zero-trust): Learn how to implement microsegmentation using a phased Crawl-Walk-Run approach. This guide explains architectural intent, enforcement strategy, and execution.
+- [Google Dorking Guide: Advanced Search Operators (2026)](https://www.visualnotes.tech/blog/google-dorking-guide): Learn practical Google Dorking search operators, ethical OSINT workflows, and defensive techniques to uncover exposed files and reduce attack surface.
+- [AWS vs Azure vs GCP: Which Cloud to Learn First (2026)](https://www.visualnotes.tech/blog/cloud-comparison): Compare AWS, Azure, and GCP side by side across market share, certifications, learning curves, and career paths to pick the right cloud in 2026.
+- [How DNS Works: A Visual Guide for Engineers & Devs](https://www.visualnotes.tech/blog/how-dns-works): Stop memorizing DNS records. Learn how DNS actually works with visual diagrams and real-world examples. Perfect for developers and beginners.
+- [Top 7 OSINT Tools in 2026: Researcher Privacy Toolkit](https://www.visualnotes.tech/blog/osint-tools-2026): Discover the top 7 OSINT tools for 2026 focused on researcher privacy, OPSEC isolation, domain reconnaissance, metadata analysis, and evidence capture.
+
+## Downloadable PDF Study Guides
+- [Internet Archive Govt Documents OSINT Guide (9 Pages)](https://www.visualnotes.tech/guides/osint/how-to-use-internet-archive-government-documents-for-osint-research.pdf): Practical guide to using Internet Archive's 17.7M+ government records for company due diligence, court records, and timeline building.
+- [SD-WAN Fundamentals (15 Pages)](https://www.visualnotes.tech/guides/networking/sd-wan-study-notes.pdf): Comprehensive handwritten notes on Software-Defined Wide Area Networking architecture and benefits.
+- [DNS Administration (16 Pages)](https://www.visualnotes.tech/guides/networking/dns-administration-guide.pdf): Complete guide to Domain Name System hierarchy, records, and administration.
+- [Inter-VLAN Routing (17 Pages)](https://www.visualnotes.tech/guides/networking/inter-vlan-routing-guide.pdf): Complete guide to configuring and troubleshooting Inter-VLAN routing.
+- [Netflow Protocol (22 Pages)](https://www.visualnotes.tech/guides/networking/netflow-protocol-guide.pdf): Analyzing network traffic and visibility with Netflow architecture.
+- [SNMP Fundamentals (16 Pages)](https://www.visualnotes.tech/guides/networking/snmp-fundamentals-guide.pdf): Monitoring and managing network devices using Simple Network Management Protocol.
+- [NTP Study Notes (15 Pages)](https://www.visualnotes.tech/guides/networking/ntp-study-notes.pdf): Handwritten study notes on Network Time Protocol (NTP), covering strata, synchronization, and configuration.
+- [Spanning Tree (STP) (10 Pages)](https://www.visualnotes.tech/guides/networking/stp-guide.pdf): Preventing loops in Layer 2 networks with Spanning Tree Protocol (STP).
