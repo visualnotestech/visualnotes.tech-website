@@ -10,7 +10,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="theme-color" content="#365FF0">
-    <title>Client-Side Processing: Why Zero-Server Architecture Protects Developer and Data Privacy | VisualNotes</title>
+    <title>Client-Side Processing: Zero-Server Privacy Architecture</title>
     <meta name="description" content="Client-side processing removes the server journey entirely: the transformation happens inside your own browser, and the input never leaves the device.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="author" content="Ali Gohar">
@@ -164,6 +164,32 @@
         "inLanguage": "en"
     }
     </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.visualnotes.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.visualnotes.tech/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Client-Side Processing: Zero-Server Privacy Architecture",
+          "item": "https://www.visualnotes.tech/blog/client-side-processing-zero-server-architecture-privacy"
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body>
@@ -181,8 +207,8 @@
             </div>
             <div class="vn-nav-links">
                 <a href="/">Home</a>
-                <a href="/guides">Guides</a>
-                <a href="/blog">Blog</a>
+                <a href="/guides/">Guides</a>
+                <a href="/blog/">Blog</a>
                 <a href="/about">About</a>
                 <a href="/faq">FAQ</a>
                 <a href="#subscribe" class="vn-btn-subscribe vn-signup-nav-btn">Subscribe</a>
@@ -198,8 +224,8 @@
     <!-- Mobile Nav Overlay -->
     <div class="vn-mobile-nav" id="vnMobileNav">
         <a href="/" onclick="closeMobileNav()">Home</a>
-        <a href="/guides" onclick="closeMobileNav()">Guides</a>
-        <a href="/blog" onclick="closeMobileNav()">Blog</a>
+        <a href="/guides/" onclick="closeMobileNav()">Guides</a>
+        <a href="/blog/" onclick="closeMobileNav()">Blog</a>
         <a href="/about" onclick="closeMobileNav()">About</a>
         <a href="/faq" onclick="closeMobileNav()">FAQ</a>
         <a href="#subscribe" class="vn-btn-subscribe vn-signup-nav-btn" onclick="closeMobileNav()">Subscribe</a>
@@ -354,7 +380,7 @@
             <div class="vn-related-grid">
                 <a href="/blog/top-5-network-exploits-misconfigured-2026" class="vn-article-card" data-category="security">
                     <div class="vn-article-thumb">
-                        <img src="/blog/images/top-5-network-exploits.webp" alt="Top 5 Network Exploits Still Misconfigured in 2026" loading="lazy">
+                        <img src="/blog/images/top-5-network-exploits.webp" alt="Top 5 Network Exploits Still Misconfigured in 2026" loading="lazy" width="1200" height="669">
                     </div>
                     <div class="vn-article-body">
                         <span class="guide-category">Security</span>
@@ -369,7 +395,7 @@
 
                 <a href="/blog/microsegmentation-crawl-walk-run-zero-trust" class="vn-article-card" data-category="security">
                     <div class="vn-article-thumb">
-                        <img src="/blog/images/microsegmentation-architecture-cover.webp" alt="Microsegmentation Zero Trust Architecture" loading="lazy">
+                        <img src="/blog/images/microsegmentation-architecture-cover.webp" alt="Microsegmentation Zero Trust Architecture" loading="lazy" width="1024" height="682">
                     </div>
                     <div class="vn-article-body">
                         <span class="guide-category">Security · Zero Trust</span>
@@ -384,7 +410,7 @@
 
                 <a href="/blog/reading-a-domains-past-osint-workflow-archived-domain-history" class="vn-article-card" data-category="osint">
                     <div class="vn-article-thumb">
-                        <img src="/blog/images/reading-a-domains-past/figure-1-domain-lifecycle.png" alt="Reading a Domain’s Past: An OSINT Workflow for Archived Domain History" loading="lazy">
+                        <img src="/blog/images/reading-a-domains-past/figure-1-domain-lifecycle.png" alt="Reading a Domain’s Past: An OSINT Workflow for Archived Domain History" loading="lazy" width="1320" height="742">
                     </div>
                     <div class="vn-article-body">
                         <span class="guide-category">OSINT</span>
@@ -424,14 +450,16 @@
                 </div>
             </div>
             <div class="vn-footer-col">
-                <h4>Resources</h4>
-                <a href="/guides">Study Guides</a>
-                <a href="/blog">Blog Articles</a>
-                <a href="/guides">Visual Notes</a>
-                <a href="/hsrp-flashcards">Flashcards</a>
+                <p class="vn-footer-heading">Resources</p>
+                <a href="/guides/">Study Guides</a>
+                <a href="/blog/">Blog Articles</a>
+                <a href="/guides/">Visual Notes</a>
+                <a href="/hsrp-flashcards">HSRP Flashcards</a>
+                <a href="/subnetting-flashcards">Subnetting Flashcards</a>
+                <a href="/socmint-flashcards">SOCMINT Flashcards</a>
             </div>
             <div class="vn-footer-col">
-                <h4>Company</h4>
+                <p class="vn-footer-heading">Company</p>
                 <a href="/about">About Us</a>
                 <a href="/write-for-us">Write for Us</a>
                 <a href="/faq">FAQ</a>
@@ -439,7 +467,7 @@
                 <a href="/terms">Terms of Service</a>
             </div>
             <div class="vn-footer-col">
-                <h4>Connect</h4>
+                <p class="vn-footer-heading">Connect</p>
                 <a href="https://www.instagram.com/visualnotes.tech/" target="_blank">Instagram</a>
                 <a href="https://whatsapp.com/channel/0029Vb6z21DBqbr2xDU7Rc2P" target="_blank">WhatsApp</a>
                 <a href="https://www.linkedin.com/in/abhineysharma/" target="_blank">LinkedIn</a>

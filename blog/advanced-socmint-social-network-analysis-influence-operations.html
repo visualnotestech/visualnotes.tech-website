@@ -10,8 +10,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="theme-color" content="#365FF0">
-    <title>Mastering SOCMINT: Advanced Social Network Analysis & Digital Influence Detection</title>
-    <meta name="description" content="Discover advanced Social Media Intelligence (SOCMINT) methodologies. Learn Social Network Analysis (SNA) metrics, attribution techniques, and digital influence detection.">
+    <title>Advanced SOCMINT: Social Network Analysis & OSINT Guide</title>
+    <meta name="description" content="Master SOCMINT and social network analysis to map coordinated clusters, amplification hubs, and digital influence campaigns using practical OSINT methods.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="author" content="VisualNotes">
     <link rel="canonical" href="https://www.visualnotes.tech/blog/advanced-socmint-social-network-analysis-influence-operations">
@@ -56,7 +56,7 @@ window.dataLayer = window.dataLayer || [];
     "@context": "https://schema.org",
     "@graph": [
         {
-            "@type": "Article",
+            "@type": "TechArticle",
             "@id": "https://www.visualnotes.tech/blog/advanced-socmint-social-network-analysis-influence-operations#article",
             "isPartOf": {
                 "@id": "https://www.visualnotes.tech/blog/advanced-socmint-social-network-analysis-influence-operations"
@@ -155,6 +155,7 @@ window.dataLayer = window.dataLayer || [];
     ]
 }
 </script>
+    <link rel="stylesheet" href="/css/signup-growth.css">
 </head>
 
 <body>
@@ -170,11 +171,11 @@ window.dataLayer = window.dataLayer || [];
             </div>
             <div class="vn-nav-links">
                 <a href="/">Home</a>
-                <a href="/guides">Guides</a>
-                <a href="/blog">Blog</a>
+                <a href="/guides/">Guides</a>
+                <a href="/blog/">Blog</a>
                 <a href="/about">About</a>
                 <a href="/faq">FAQ</a>
-                <a href="#subscribe" class="vn-btn-subscribe">Subscribe</a>
+                <a href="#subscribe" class="vn-btn-subscribe vn-signup-nav-btn">Subscribe</a>
             </div>
             <button class="vn-hamburger" id="vnHamburger" aria-label="Toggle navigation">
                 <span></span>
@@ -187,11 +188,11 @@ window.dataLayer = window.dataLayer || [];
     <!-- Mobile Nav Overlay -->
     <div class="vn-mobile-nav" id="vnMobileNav">
         <a href="/" onclick="closeMobileNav()">Home</a>
-        <a href="/guides" onclick="closeMobileNav()">Guides</a>
-        <a href="/blog" onclick="closeMobileNav()">Blog</a>
+        <a href="/guides/" onclick="closeMobileNav()">Guides</a>
+        <a href="/blog/" onclick="closeMobileNav()">Blog</a>
         <a href="/about" onclick="closeMobileNav()">About</a>
         <a href="/faq" onclick="closeMobileNav()">FAQ</a>
-        <a href="#subscribe" class="vn-btn-subscribe" onclick="closeMobileNav()">Subscribe</a>
+        <a href="#subscribe" class="vn-btn-subscribe vn-signup-nav-btn" onclick="closeMobileNav()">Subscribe</a>
     </div>
 
     <!-- ============================================ -->
@@ -235,7 +236,7 @@ window.dataLayer = window.dataLayer || [];
                 </div>
 
                 <!-- Hero Image or Visual Placeholder -->
-                <img src="/blog/images/socmint-hero-sketchnote.webp" class="article-image" alt="Mastering SOCMINT: Advanced Social Network Analysis & Digital Influence Detection">
+                <img src="/blog/images/socmint-hero-sketchnote.webp" class="article-image" alt="Mastering SOCMINT: Advanced Social Network Analysis & Digital Influence Detection" width="1200" height="800">
 
                 <!-- Disclaimer block if available -->
                 
@@ -246,10 +247,32 @@ window.dataLayer = window.dataLayer || [];
 <div class="briefing-card">
 <div class="briefing-label">⚡ Intelligence Briefing Details</div>
 <p><strong>Classification:</strong> TLP:CLEAR • Premium Technical Learning Resource • Subject: Advanced Open Source Intelligence (OSINT) and Social Media Intelligence (SOCMINT)</p>
-</div><p class="image-caption">SOCMINT Overview: Turning social media relationships and network structures into intelligence.</p><div class="internal-box">
+</div><p class="image-caption">SOCMINT Overview: Turning social media relationships and network structures into intelligence.</p>
+<!-- Reusable Inline Signup Component (Gated by SIGNUP_GROWTH_ENABLED) -->
+<div class="vn-signup-inline-box" data-vn-source="inline">
+    <div class="vn-signup-inline-content">
+        <span class="vn-signup-inline-badge">Free 11-Page PDF</span>
+        <p class="vn-signup-inline-headline">Liked this? Get one new hand-drawn diagram every Friday.</p>
+        <p class="vn-signup-inline-desc">
+            Join visual learners getting our <strong>Free Networking Cheat Sheet Pack</strong> (11 pages covering Subnetting, VLANs, STP, HSRP, Routing, and DNS) plus one new diagram in your inbox every week.
+        </p>
+        <form class="vn-signup-form vn-signup-inline-form" onsubmit="window.vnSignup && window.vnSignup.handleFormSubmit(event, 'inline')">
+            <label for="vn-inline-email-blog-intro" class="vn-signup-sr-only">Email address</label>
+            <div class="vn-signup-input-group">
+                <input type="email" id="vn-inline-email-blog-intro" name="email" class="vn-signup-input" placeholder="Enter your email address" required autocomplete="email" aria-required="true">
+                <button type="submit" class="vn-signup-btn vn-signup-btn-primary">
+                    <span>Get the Free Cheat Sheet Pack</span>
+                </button>
+            </div>
+            <p class="vn-signup-microcopy">One hand-drawn diagram every Friday. Unsubscribe anytime.</p>
+            <div class="vn-signup-status" role="status" aria-live="polite"></div>
+        </form>
+    </div>
+</div>
+<div class="internal-box">
 <div class="internal-box-title">🔍 Related Case File</div>
 <p>Ready to apply these concepts in a structured mock operation? Explore our full, dual-thread simulated cyber-investigation in <a href="/blog/osint-case-viper-ghost">OSINT Case File: Operation VIPER-GHOST</a>.</p>
-</div><h2 id="understanding-advanced-social-network-analysis">Understanding Advanced Social Network Analysis</h2><p>Social Network Analysis (SNA) forms the backbone of professional SOCMINT operations, providing the mathematical framework for understanding complex social relationships and information flows. Professional analysts use multiple measures to understand different types of influence and network roles.</p><img alt="Social Network Analysis SNA Diagram Sketchnote" class="article-image" loading="lazy" src="/blog/images/social-network-analysis-sna-diagram.webp"><p class="image-caption">Social Network Analysis: Mapping nodes, edges, centralities, and influence flow structures.</p><div class="analyst-note">
+</div><h2 id="understanding-advanced-social-network-analysis">Understanding Advanced Social Network Analysis</h2><p>Social Network Analysis (SNA) forms the backbone of professional SOCMINT operations, providing the mathematical framework for understanding complex social relationships and information flows. Professional analysts use multiple measures to understand different types of influence and network roles.</p><img alt="Social Network Analysis SNA Diagram Sketchnote" class="article-image" loading="lazy" src="/blog/images/social-network-analysis-sna-diagram.webp" width="1536" height="1024"><p class="image-caption">Social Network Analysis: Mapping nodes, edges, centralities, and influence flow structures.</p><div class="analyst-note">
 <div class="analyst-note-title">📌 Analyst Note — Graph Metrics</div>
 <p>When analyzing high-threat actors, focus on <strong>Betweenness Centrality</strong> rather than mere degree count. Bridges connecting disparate sub-networks are highly critical points of vulnerability and control in covert influence channels.</p>
 </div><h2 id="mastering-attribution-techniques">Mastering Attribution Techniques</h2><p>Professional attribution relies on sophisticated analytical techniques:</p><p>OpenOSINT's tool chaining complements this SOCMINT methodology (detailed in our <a href="/blog/openosint-ai-osint-framework-deep-dive">OpenOSINT Deep Dive</a>).</p><ul>
@@ -262,7 +285,7 @@ window.dataLayer = window.dataLayer || [];
 <li><strong>Interaction patterns</strong> study engagement styles and response patterns</li>
 <li><strong>Temporal behavior</strong> examines activity patterns and response times</li>
 <li><strong>Network position analysis</strong> looks at role within social networks and influence patterns</li>
-</ul><h2 id="detecting-influence-operations">Detecting Influence Operations</h2><img alt="Detecting and Disrupting Influence Operations Sketchnote" class="article-image" loading="lazy" src="/blog/images/detecting-influence-operations-diagram.webp"/><p class="image-caption">Influence Operations Playbook: Understanding creation, amplification, manipulation, and countermeasures.</p><p>Coordinated influence operations employ advanced techniques to manipulate public opinion and spread disinformation. Professional detection requires identifying artificial amplification patterns and coordinated behavior.</p><p>Common influence operation techniques include:</p><ul>
+</ul><h2 id="detecting-influence-operations">Detecting Influence Operations</h2><img alt="Detecting and Disrupting Influence Operations Sketchnote" class="article-image" loading="lazy" src="/blog/images/detecting-influence-operations-diagram.webp" width="1536" height="1024" /><p class="image-caption">Influence Operations Playbook: Understanding creation, amplification, manipulation, and countermeasures.</p><p>Coordinated influence operations employ advanced techniques to manipulate public opinion and spread disinformation. Professional detection requires identifying artificial amplification patterns and coordinated behavior.</p><p>Common influence operation techniques include:</p><ul>
 <li><strong>Hashtag hijacking</strong> to spread alternative narratives</li>
 <li><strong>Amplification cascades</strong> creating artificial virality</li>
 <li><strong>False flag operations</strong> using fake accounts to impersonate opposing viewpoints</li>
@@ -419,7 +442,6 @@ window.dataLayer = window.dataLayer || [];
 <div class="resource-desc">Graph algorithms, degree structures, and Python API references.</div>
 </a>
 </div><h2 id="author-note">Author Note</h2><p>Technology, influence operations, and digital intelligence ecosystems evolve rapidly. Continuous learning, ethical discipline, and analytical rigor are essential for anyone operating in the SOCMINT and OSINT domains.</p>
-</img>
                 </div>
             </article>
         </main>
@@ -478,10 +500,10 @@ window.dataLayer = window.dataLayer || [];
             </div>
             <div class="vn-related-grid">
                                 <a href="/blog/openosint-ai-osint-framework-deep-dive" class="vn-article-card" data-category="osint">
-                    <div class="vn-article-thumb"><img src="/blog/images/openosint-deep-dive-hero.webp" alt="Beyond the Search Bar: A Practitioner's Look at OpenOSINT" loading="lazy"></div>
+                    <div class="vn-article-thumb"><img src="/blog/images/openosint-deep-dive-hero.webp" alt="Beyond the Search Bar: A Practitioner's Look at OpenOSINT" loading="lazy" width="1200" height="627"></div>
                     <div class="vn-article-body">
                         <span class="guide-category">OSINT · Tooling</span>
-                        <h4 class="guide-title">Beyond the Search Bar: A Practitioner's Look at OpenOSINT</h4>
+                        <p class="vn-footer-heading" class="guide-title">Beyond the Search Bar: A Practitioner's Look at OpenOSINT</p>
                         <div class="guide-footer">
                             <span class="guide-meta">8 min read</span>
                             <span class="btn-read">READ NOW</span>
@@ -490,11 +512,11 @@ window.dataLayer = window.dataLayer || [];
                 </a>
                 <a href="/blog/osint-case-lazarus-dream-job" class="vn-article-card" data-category="osint">
                     <div class="vn-article-thumb">
-                        <img src="/blog/images/horizon-lure-thumbnail.webp" alt="Operation Horizon-Lure Sketchnote" loading="lazy">
+                        <img src="/blog/images/horizon-lure-thumbnail.webp" alt="Operation Horizon-Lure Sketchnote" loading="lazy" width="1024" height="1024">
                     </div>
                     <div class="vn-article-body">
                         <span class="guide-category">OSINT · Investigation</span>
-                        <h4 class="guide-title">OSINT Case Study: Operation Horizon-Lure</h4>
+                        <p class="vn-footer-heading" class="guide-title">OSINT Case Study: Operation Horizon-Lure</p>
                         <div class="guide-footer">
                             <span class="guide-meta">18 min read</span>
                             <span class="btn-read">READ NOW</span>
@@ -503,11 +525,11 @@ window.dataLayer = window.dataLayer || [];
                 </a>
                 <a href="/blog/osint-case-viper-ghost" class="vn-article-card" data-category="osint">
                     <div class="vn-article-thumb">
-                        <img src="/blog/images/viper-ghost-thumbnail.webp" alt="Operation VIPER-GHOST Sketchnote" loading="lazy">
+                        <img src="/blog/images/viper-ghost-thumbnail.webp" alt="Operation VIPER-GHOST Sketchnote" loading="lazy" width="1024" height="1024">
                     </div>
                     <div class="vn-article-body">
                         <span class="guide-category">OSINT · Investigation</span>
-                        <h4 class="guide-title">OSINT Case File: Operation VIPER-GHOST</h4>
+                        <p class="vn-footer-heading" class="guide-title">OSINT Case File: Operation VIPER-GHOST</p>
                         <div class="guide-footer">
                             <span class="guide-meta">20 min read</span>
                             <span class="btn-read">READ NOW</span>
@@ -565,14 +587,16 @@ window.dataLayer = window.dataLayer || [];
                 </div>
             </div>
             <div class="vn-footer-col">
-                <h4>Resources</h4>
-                <a href="/guides">Study Guides</a>
-                <a href="/blog">Blog Articles</a>
-                <a href="/guides">Visual Notes</a>
-                <a href="/hsrp-flashcards">Flashcards</a>
+                <p class="vn-footer-heading">Resources</p>
+                <a href="/guides/">Study Guides</a>
+                <a href="/blog/">Blog Articles</a>
+                <a href="/guides/">Visual Notes</a>
+                <a href="/hsrp-flashcards">HSRP Flashcards</a>
+                <a href="/subnetting-flashcards">Subnetting Flashcards</a>
+                <a href="/socmint-flashcards">SOCMINT Flashcards</a>
             </div>
             <div class="vn-footer-col">
-                <h4>Company</h4>
+                <p class="vn-footer-heading">Company</p>
                 <a href="/about">About Us</a>
                 <a href="/write-for-us">Write for Us</a>
                 <a href="/faq">FAQ</a>
@@ -580,7 +604,7 @@ window.dataLayer = window.dataLayer || [];
                 <a href="/terms">Terms of Service</a>
             </div>
             <div class="vn-footer-col">
-                <h4>Connect</h4>
+                <p class="vn-footer-heading">Connect</p>
                 <a href="https://www.instagram.com/visualnotes.tech/" target="_blank">Instagram</a>
                 <a href="https://whatsapp.com/channel/0029Vb6z21DBqbr2xDU7Rc2P" target="_blank">WhatsApp</a>
                 <a href="https://www.linkedin.com/in/abhineysharma/" target="_blank">LinkedIn</a>
@@ -614,7 +638,29 @@ window.dataLayer = window.dataLayer || [];
             <p>We use cookies to improve your experience. By continuing, you agree to our use of cookies.</p>
             <button onclick="acceptCookies()">Accept</button>
         </div>
+    
+<!-- Reusable Inline Signup Component (Gated by SIGNUP_GROWTH_ENABLED) -->
+<div class="vn-signup-inline-box" data-vn-source="inline">
+    <div class="vn-signup-inline-content">
+        <span class="vn-signup-inline-badge">Free 11-Page PDF</span>
+        <p class="vn-signup-inline-headline">Liked this? Get one new hand-drawn diagram every Friday.</p>
+        <p class="vn-signup-inline-desc">
+            Join visual learners getting our <strong>Free Networking Cheat Sheet Pack</strong> (11 pages covering Subnetting, VLANs, STP, HSRP, Routing, and DNS) plus one new diagram in your inbox every week.
+        </p>
+        <form class="vn-signup-form vn-signup-inline-form" onsubmit="window.vnSignup && window.vnSignup.handleFormSubmit(event, 'inline')">
+            <label for="vn-inline-email-blog-end" class="vn-signup-sr-only">Email address</label>
+            <div class="vn-signup-input-group">
+                <input type="email" id="vn-inline-email-blog-end" name="email" class="vn-signup-input" placeholder="Enter your email address" required autocomplete="email" aria-required="true">
+                <button type="submit" class="vn-signup-btn vn-signup-btn-primary">
+                    <span>Get the Free Cheat Sheet Pack</span>
+                </button>
+            </div>
+            <p class="vn-signup-microcopy">One hand-drawn diagram every Friday. Unsubscribe anytime.</p>
+            <div class="vn-signup-status" role="status" aria-live="polite"></div>
+        </form>
     </div>
+</div>
+</div>
 
     <!-- Floating Theme Toggle Button -->
     <button id="theme-toggle" onclick="toggleDarkMode()">
@@ -806,6 +852,7 @@ window.dataLayer = window.dataLayer || [];
             headings.forEach(heading => observer.observe(heading));
         });
     </script>
+    <script src="/js/signup-growth.js"></script>
 </body>
 
 </html>

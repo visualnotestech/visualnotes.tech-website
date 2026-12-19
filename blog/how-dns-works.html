@@ -10,7 +10,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="theme-color" content="#365FF0">
-    <title>How DNS Actually Works: A Visual Guide for Developers (No Fluff)</title>
+    <title>How DNS Works: A Visual Guide for Engineers & Devs</title>
     <meta name="description" content="Stop memorizing DNS records. Learn how DNS actually works with visual diagrams and real-world examples. Perfect for developers and beginners.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="author" content="VisualNotes">
@@ -46,7 +46,7 @@ window.dataLayer = window.dataLayer || [];
     <script type="application/ld+json">
 {
     "@context": "https://schema.org",
-    "@type": "Article",
+    "@type": "TechArticle",
     "headline": "How DNS Actually Works: A Visual Guide for Developers",
     "description": "A comprehensive visual guide explaining DNS resolution, record types, and how the internet's phone book actually works.",
     "author": {
@@ -67,6 +67,33 @@ window.dataLayer = window.dataLayer || [];
     "dateModified": "2026-01-24"
 }
 </script>
+    <link rel="stylesheet" href="/css/signup-growth.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.visualnotes.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.visualnotes.tech/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How DNS Works: A Visual Guide for Engineers & Devs",
+          "item": "https://www.visualnotes.tech/blog/how-dns-works"
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body>
@@ -82,11 +109,11 @@ window.dataLayer = window.dataLayer || [];
             </div>
             <div class="vn-nav-links">
                 <a href="/">Home</a>
-                <a href="/guides">Guides</a>
-                <a href="/blog">Blog</a>
+                <a href="/guides/">Guides</a>
+                <a href="/blog/">Blog</a>
                 <a href="/about">About</a>
                 <a href="/faq">FAQ</a>
-                <a href="#subscribe" class="vn-btn-subscribe">Subscribe</a>
+                <a href="#subscribe" class="vn-btn-subscribe vn-signup-nav-btn">Subscribe</a>
             </div>
             <button class="vn-hamburger" id="vnHamburger" aria-label="Toggle navigation">
                 <span></span>
@@ -99,11 +126,11 @@ window.dataLayer = window.dataLayer || [];
     <!-- Mobile Nav Overlay -->
     <div class="vn-mobile-nav" id="vnMobileNav">
         <a href="/" onclick="closeMobileNav()">Home</a>
-        <a href="/guides" onclick="closeMobileNav()">Guides</a>
-        <a href="/blog" onclick="closeMobileNav()">Blog</a>
+        <a href="/guides/" onclick="closeMobileNav()">Guides</a>
+        <a href="/blog/" onclick="closeMobileNav()">Blog</a>
         <a href="/about" onclick="closeMobileNav()">About</a>
         <a href="/faq" onclick="closeMobileNav()">FAQ</a>
-        <a href="#subscribe" class="vn-btn-subscribe" onclick="closeMobileNav()">Subscribe</a>
+        <a href="#subscribe" class="vn-btn-subscribe vn-signup-nav-btn" onclick="closeMobileNav()">Subscribe</a>
     </div>
 
     <!-- ============================================ -->
@@ -143,7 +170,7 @@ window.dataLayer = window.dataLayer || [];
                 </div>
 
                 <!-- Hero Image or Visual Placeholder -->
-                <img src="/blog/images/dns-thumbnail.webp" class="article-image" alt="How DNS Actually Works: A Visual Guide for Developers (No Fluff)">
+                <img src="/blog/images/dns-thumbnail.webp" class="article-image" alt="How DNS Actually Works: A Visual Guide for Developers (No Fluff)" width="1024" height="1024">
 
                 <!-- Disclaimer block if available -->
                 
@@ -155,13 +182,35 @@ window.dataLayer = window.dataLayer || [];
             <strong>too simple</strong> ("it's like a phone book!"). Neither helps you actually <em>understand</em>
             what's happening when you type <code>google.com</code> into your browser.
         </p><p>Here's the thing: <span class="highlight">DNS isn't magic</span>. It's a beautifully simple system that's
-            been running the internet since 1985. And once you see it visually, it clicks.</p><h2 id="dns-definition">What DNS Actually Does (In One Sentence)</h2><p><strong>DNS translates human-readable domain names into IP addresses that computers use to find each
+            been running the internet since 1985. And once you see it visually, it clicks.</p>
+<!-- Reusable Inline Signup Component (Gated by SIGNUP_GROWTH_ENABLED) -->
+<div class="vn-signup-inline-box" data-vn-source="inline">
+    <div class="vn-signup-inline-content">
+        <span class="vn-signup-inline-badge">Free 11-Page PDF</span>
+        <p class="vn-signup-inline-headline">Liked this? Get one new hand-drawn diagram every Friday.</p>
+        <p class="vn-signup-inline-desc">
+            Join visual learners getting our <strong>Free Networking Cheat Sheet Pack</strong> (11 pages covering Subnetting, VLANs, STP, HSRP, Routing, and DNS) plus one new diagram in your inbox every week.
+        </p>
+        <form class="vn-signup-form vn-signup-inline-form" onsubmit="window.vnSignup && window.vnSignup.handleFormSubmit(event, 'inline')">
+            <label for="vn-inline-email-blog-intro" class="vn-signup-sr-only">Email address</label>
+            <div class="vn-signup-input-group">
+                <input type="email" id="vn-inline-email-blog-intro" name="email" class="vn-signup-input" placeholder="Enter your email address" required autocomplete="email" aria-required="true">
+                <button type="submit" class="vn-signup-btn vn-signup-btn-primary">
+                    <span>Get the Free Cheat Sheet Pack</span>
+                </button>
+            </div>
+            <p class="vn-signup-microcopy">One hand-drawn diagram every Friday. Unsubscribe anytime.</p>
+            <div class="vn-signup-status" role="status" aria-live="polite"></div>
+        </form>
+    </div>
+</div>
+<h2 id="dns-definition">What DNS Actually Does (In One Sentence)</h2><p><strong>DNS translates human-readable domain names into IP addresses that computers use to find each
                 other.</strong></p><p>That's it. That's the whole job.</p><p>But <em>how</em> it does this—across millions of servers, in milliseconds, without a single point of
             failure—is where it gets interesting.</p><h2 id="dns-resolution">The 4-Step DNS Resolution Process</h2><p>When you visit <code>example.com</code>, here's what actually happens behind the scenes:</p><h3>Step 1: Your Computer Asks the Recursive Resolver</h3><p>Your browser doesn't know where <code>example.com</code> lives. So it asks your <strong>DNS Recursive
                 Resolver</strong> (usually your ISP's server, or Google's <code>8.8.8.8</code>).</p><p>Think of this like asking a librarian: "Where's the book on DNS?"</p><h3>Step 2: The Resolver Asks the Root Server</h3><p>The Recursive Resolver doesn't know either. So it asks one of the <strong>13 Root DNS Servers</strong> (there
             are actually hundreds of copies, but 13 logical addresses).</p><p>The Root Server says: <em>"I don't know where example.com is, but I know who handles all <code>.com</code>
                 domains. Go ask them."</em></p><div class="pro-tip">
-<h4>💡 Pro Tip</h4>
+<p class="vn-footer-heading">💡 Pro Tip</p>
 <p>The Root Servers are the "top of the pyramid." They don't know every website, but they know who to ask.
                 They're run by organizations like Verisign, NASA, and the U.S. military.</p>
 </div><h3>Step 3: The Resolver Asks the TLD Server</h3><p>Now the Resolver contacts the <strong>TLD (Top-Level Domain) Server</strong> for <code>.com</code>.</p><p>The TLD Server says: <em>"I don't have the IP, but I know which Authoritative Name Server does. Here's their
@@ -180,7 +229,7 @@ window.dataLayer = window.dataLayer || [];
 <li><strong>Recursive Resolver Cache</strong> – Your ISP's server caches popular domains</li>
 </ol><p>This is why <code>google.com</code> loads instantly, but a random blog might take a split second longer the
             first time.</p><div class="pro-tip">
-<h4>⚡ Speed Hack</h4>
+<p class="vn-footer-heading">⚡ Speed Hack</p>
 <p>Want faster DNS? Switch to <strong>Cloudflare's 1.1.1.1</strong> or <strong>Google's 8.8.8.8</strong>.
                 They're faster than most ISP resolvers and have better uptime.</p>
 </div><h2 id="dns-issues">Common DNS Issues (And How to Fix Them)</h2><h3>1. "DNS_PROBE_FINISHED_NXDOMAIN"</h3><p><strong>Translation:</strong> The domain doesn't exist.</p><p><strong>Fix:</strong> Check for typos. If you just registered a domain, wait 24-48 hours for propagation.</p><h3>2. Slow Website Loading</h3><p><strong>Translation:</strong> DNS lookup is taking too long.</p><p><strong>Fix:</strong> Use a faster DNS provider (Cloudflare, Google). Or check if your authoritative name
@@ -193,7 +242,7 @@ window.dataLayer = window.dataLayer || [];
 <h3>🎨 Want the Full Visual Breakdown?</h3>
 <p>We created a <strong>16-page handwritten visual guide</strong> that walks through DNS hierarchy, record
                 types, and resolution flow—perfect for visual learners.</p>
-<a class="btn" href="/guides#dns-admin">Read Free DNS Guide</a>
+<a class="btn" href="/guides/#dns-admin">Read Free DNS Guide</a>
 </div><h2 id="key-takeaways">Key Takeaways</h2><ul>
 <li>DNS translates domain names into IP addresses using a <strong>4-step hierarchical lookup</strong>.</li>
 <li>The process involves <strong>Recursive Resolvers, Root Servers, TLD Servers, and Authoritative Name
@@ -263,10 +312,10 @@ window.dataLayer = window.dataLayer || [];
             </div>
             <div class="vn-related-grid">
                                 <a href="/blog/cloud-comparison" class="vn-article-card" data-category="cloud">
-                    <div class="vn-article-thumb"><img src="/blog/images/cloud-thumbnail.webp" alt="AWS vs Azure vs GCP: Which to Learn First?" loading="lazy"></div>
+                    <div class="vn-article-thumb"><img src="/blog/images/cloud-thumbnail.webp" alt="AWS vs Azure vs GCP: Which to Learn First?" loading="lazy" width="1024" height="1024"></div>
                     <div class="vn-article-body">
                         <span class="guide-category">Cloud Computing</span>
-                        <h4 class="guide-title">AWS vs Azure vs GCP: Which to Learn First?</h4>
+                        <p class="vn-footer-heading" class="guide-title">AWS vs Azure vs GCP: Which to Learn First?</p>
                         <div class="guide-footer">
                             <span class="guide-meta">12 min read</span>
                             <span class="btn-read">READ NOW</span>
@@ -274,10 +323,10 @@ window.dataLayer = window.dataLayer || [];
                     </div>
                 </a>
                 <a href="/blog/top-5-network-exploits-misconfigured-2026" class="vn-article-card" data-category="security">
-                    <div class="vn-article-thumb"><img src="/blog/images/top-5-network-exploits.webp" alt="Top 5 Network Exploits Still Misconfigured in 2026" loading="lazy"></div>
+                    <div class="vn-article-thumb"><img src="/blog/images/top-5-network-exploits.webp" alt="Top 5 Network Exploits Still Misconfigured in 2026" loading="lazy" width="1200" height="669"></div>
                     <div class="vn-article-body">
                         <span class="guide-category">Security & Infrastructure</span>
-                        <h4 class="guide-title">Top 5 Network Exploits Still Misconfigured in 2026</h4>
+                        <p class="vn-footer-heading" class="guide-title">Top 5 Network Exploits Still Misconfigured in 2026</p>
                         <div class="guide-footer">
                             <span class="guide-meta">15 min read</span>
                             <span class="btn-read">READ NOW</span>
@@ -285,10 +334,10 @@ window.dataLayer = window.dataLayer || [];
                     </div>
                 </a>
                 <a href="/blog/microsegmentation-crawl-walk-run-zero-trust" class="vn-article-card" data-category="security">
-                    <div class="vn-article-thumb"><img src="/blog/images/microsegmentation-architecture-cover.webp" alt="Microsegmentation Done Right: A Phased Approach" loading="lazy"></div>
+                    <div class="vn-article-thumb"><img src="/blog/images/microsegmentation-architecture-cover.webp" alt="Microsegmentation Done Right: A Phased Approach" loading="lazy" width="1024" height="682"></div>
                     <div class="vn-article-body">
                         <span class="guide-category">Security · Zero Trust</span>
-                        <h4 class="guide-title">Microsegmentation Done Right: A Phased Approach</h4>
+                        <p class="vn-footer-heading" class="guide-title">Microsegmentation Done Right: A Phased Approach</p>
                         <div class="guide-footer">
                             <span class="guide-meta">10 min read</span>
                             <span class="btn-read">READ NOW</span>
@@ -346,14 +395,16 @@ window.dataLayer = window.dataLayer || [];
                 </div>
             </div>
             <div class="vn-footer-col">
-                <h4>Resources</h4>
-                <a href="/guides">Study Guides</a>
-                <a href="/blog">Blog Articles</a>
-                <a href="/guides">Visual Notes</a>
-                <a href="/hsrp-flashcards">Flashcards</a>
+                <p class="vn-footer-heading">Resources</p>
+                <a href="/guides/">Study Guides</a>
+                <a href="/blog/">Blog Articles</a>
+                <a href="/guides/">Visual Notes</a>
+                <a href="/hsrp-flashcards">HSRP Flashcards</a>
+                <a href="/subnetting-flashcards">Subnetting Flashcards</a>
+                <a href="/socmint-flashcards">SOCMINT Flashcards</a>
             </div>
             <div class="vn-footer-col">
-                <h4>Company</h4>
+                <p class="vn-footer-heading">Company</p>
                 <a href="/about">About Us</a>
                 <a href="/write-for-us">Write for Us</a>
                 <a href="/faq">FAQ</a>
@@ -361,7 +412,7 @@ window.dataLayer = window.dataLayer || [];
                 <a href="/terms">Terms of Service</a>
             </div>
             <div class="vn-footer-col">
-                <h4>Connect</h4>
+                <p class="vn-footer-heading">Connect</p>
                 <a href="https://www.instagram.com/visualnotes.tech/" target="_blank">Instagram</a>
                 <a href="https://whatsapp.com/channel/0029Vb6z21DBqbr2xDU7Rc2P" target="_blank">WhatsApp</a>
                 <a href="https://www.linkedin.com/in/abhineysharma/" target="_blank">LinkedIn</a>
@@ -395,7 +446,29 @@ window.dataLayer = window.dataLayer || [];
             <p>We use cookies to improve your experience. By continuing, you agree to our use of cookies.</p>
             <button onclick="acceptCookies()">Accept</button>
         </div>
+    
+<!-- Reusable Inline Signup Component (Gated by SIGNUP_GROWTH_ENABLED) -->
+<div class="vn-signup-inline-box" data-vn-source="inline">
+    <div class="vn-signup-inline-content">
+        <span class="vn-signup-inline-badge">Free 11-Page PDF</span>
+        <p class="vn-signup-inline-headline">Liked this? Get one new hand-drawn diagram every Friday.</p>
+        <p class="vn-signup-inline-desc">
+            Join visual learners getting our <strong>Free Networking Cheat Sheet Pack</strong> (11 pages covering Subnetting, VLANs, STP, HSRP, Routing, and DNS) plus one new diagram in your inbox every week.
+        </p>
+        <form class="vn-signup-form vn-signup-inline-form" onsubmit="window.vnSignup && window.vnSignup.handleFormSubmit(event, 'inline')">
+            <label for="vn-inline-email-blog-end" class="vn-signup-sr-only">Email address</label>
+            <div class="vn-signup-input-group">
+                <input type="email" id="vn-inline-email-blog-end" name="email" class="vn-signup-input" placeholder="Enter your email address" required autocomplete="email" aria-required="true">
+                <button type="submit" class="vn-signup-btn vn-signup-btn-primary">
+                    <span>Get the Free Cheat Sheet Pack</span>
+                </button>
+            </div>
+            <p class="vn-signup-microcopy">One hand-drawn diagram every Friday. Unsubscribe anytime.</p>
+            <div class="vn-signup-status" role="status" aria-live="polite"></div>
+        </form>
     </div>
+</div>
+</div>
 
     <!-- Floating Theme Toggle Button -->
     <button id="theme-toggle" onclick="toggleDarkMode()">
@@ -474,7 +547,7 @@ window.dataLayer = window.dataLayer || [];
         }
 
         // ===== EMAIL SIGNUP FORM SUBMISSION =====
-        const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyt3yXiow0mYGHwfLNcl_k1lH6s6DU51P8_i50DqqYZxcONrSTX_gQdtxFO4tOQ0sMMdA/exec';
+        const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwYxzHdMiTy0Q8O-dURdyERoag-iak2lJuQ3TEv6gL57txAGe--VItTvGfkXzjv9tOmPA/exec';
 
         async function handleEmailSubmit(e) {
             e.preventDefault();
@@ -587,6 +660,7 @@ window.dataLayer = window.dataLayer || [];
             headings.forEach(heading => observer.observe(heading));
         });
     </script>
+    <script src="/js/signup-growth.js"></script>
 </body>
 
 </html>

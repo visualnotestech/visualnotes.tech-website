@@ -10,8 +10,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="theme-color" content="#365FF0">
-    <title>OpenOSINT Deep Dive: AI-Powered OSINT Framework for Security Researchers | VisualNotes</title>
-    <meta name="description" content="OpenOSINT is an AI orchestration framework that chains 16 OSINT tools automatically — from email pivots to username enumeration to PDF reports. A practitioner's breakdown of how it works, how to install it, and when to use local vs cloud inference.">
+    <title>OpenOSINT Deep Dive: AI-Powered OSINT Framework Guide</title>
+    <meta name="description" content="Deep dive into OpenOSINT, an AI-powered open-source intelligence framework. Architecture, automation workflows, real use cases, and researcher tradeoffs."s breakdown of how it works, how to install it, and when to use local vs cloud inference.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="author" content="Abhiney Sharma">
     <link rel="canonical" href="https://www.visualnotes.tech/blog/openosint-ai-osint-framework-deep-dive">
@@ -55,7 +55,7 @@ window.dataLayer = window.dataLayer || [];
     <script type="application/ld+json">
 {
     "@context": "https://schema.org",
-    "@type": "Article",
+    "@type": "TechArticle",
     "headline": "Beyond the Search Bar: A Practitioner's Look at OpenOSINT",
     "description": "OpenOSINT is an AI orchestration framework that chains 16 OSINT tools automatically. A practitioner's breakdown of tool chaining, installation, pivot workflows, and local vs cloud inference.",
     "author": {
@@ -99,6 +99,33 @@ window.dataLayer = window.dataLayer || [];
     "inLanguage": "en"
 }
 </script>
+    <link rel="stylesheet" href="/css/signup-growth.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.visualnotes.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.visualnotes.tech/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "OpenOSINT Deep Dive: AI-Powered OSINT Framework Guide",
+          "item": "https://www.visualnotes.tech/blog/openosint-ai-osint-framework-deep-dive"
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body>
@@ -114,11 +141,11 @@ window.dataLayer = window.dataLayer || [];
             </div>
             <div class="vn-nav-links">
                 <a href="/">Home</a>
-                <a href="/guides">Guides</a>
-                <a href="/blog">Blog</a>
+                <a href="/guides/">Guides</a>
+                <a href="/blog/">Blog</a>
                 <a href="/about">About</a>
                 <a href="/faq">FAQ</a>
-                <a href="#subscribe" class="vn-btn-subscribe">Subscribe</a>
+                <a href="#subscribe" class="vn-btn-subscribe vn-signup-nav-btn">Subscribe</a>
             </div>
             <button class="vn-hamburger" id="vnHamburger" aria-label="Toggle navigation">
                 <span></span>
@@ -131,11 +158,11 @@ window.dataLayer = window.dataLayer || [];
     <!-- Mobile Nav Overlay -->
     <div class="vn-mobile-nav" id="vnMobileNav">
         <a href="/" onclick="closeMobileNav()">Home</a>
-        <a href="/guides" onclick="closeMobileNav()">Guides</a>
-        <a href="/blog" onclick="closeMobileNav()">Blog</a>
+        <a href="/guides/" onclick="closeMobileNav()">Guides</a>
+        <a href="/blog/" onclick="closeMobileNav()">Blog</a>
         <a href="/about" onclick="closeMobileNav()">About</a>
         <a href="/faq" onclick="closeMobileNav()">FAQ</a>
-        <a href="#subscribe" class="vn-btn-subscribe" onclick="closeMobileNav()">Subscribe</a>
+        <a href="#subscribe" class="vn-btn-subscribe vn-signup-nav-btn" onclick="closeMobileNav()">Subscribe</a>
     </div>
 
     <!-- ============================================ -->
@@ -175,7 +202,7 @@ window.dataLayer = window.dataLayer || [];
                 </div>
 
                 <!-- Hero Image or Visual Placeholder -->
-                <img src="/blog/images/openosint-deep-dive-hero.webp" class="article-image" alt="Beyond the Search Bar:A Practitioner's Look at OpenOSINT">
+                <img src="/blog/images/openosint-deep-dive-hero.webp" class="article-image" alt="Beyond the Search Bar:A Practitioner's Look at OpenOSINT" width="1200" height="627">
 
                 <!-- Disclaimer block if available -->
                 <div class="vn-disclaimer">
@@ -188,6 +215,28 @@ window.dataLayer = window.dataLayer || [];
                     
 <p>If you have been doing OSINT for more than a few months, you already know the rhythm. Pull up a breach lookup tab. Open a separate terminal for Sherlock. Copy a username, paste it into yet another browser window, grab those results, paste them into a doc. Repeat until your clipboard history becomes a crime scene.</p>
 <p>I have been in that loop. Eighteen-plus years in network and security work, and the single biggest friction point in OSINT has never been a lack of data — it is the sheer mechanical overhead of coordinating a dozen tools that have no idea the others exist. OpenOSINT is the most credible attempt I have seen to solve that problem at the workflow level rather than the tool level.</p>
+<!-- Reusable Inline Signup Component (Gated by SIGNUP_GROWTH_ENABLED) -->
+<div class="vn-signup-inline-box" data-vn-source="inline">
+    <div class="vn-signup-inline-content">
+        <span class="vn-signup-inline-badge">Free 11-Page PDF</span>
+        <p class="vn-signup-inline-headline">Liked this? Get one new hand-drawn diagram every Friday.</p>
+        <p class="vn-signup-inline-desc">
+            Join visual learners getting our <strong>Free Networking Cheat Sheet Pack</strong> (11 pages covering Subnetting, VLANs, STP, HSRP, Routing, and DNS) plus one new diagram in your inbox every week.
+        </p>
+        <form class="vn-signup-form vn-signup-inline-form" onsubmit="window.vnSignup && window.vnSignup.handleFormSubmit(event, 'inline')">
+            <label for="vn-inline-email-blog-intro" class="vn-signup-sr-only">Email address</label>
+            <div class="vn-signup-input-group">
+                <input type="email" id="vn-inline-email-blog-intro" name="email" class="vn-signup-input" placeholder="Enter your email address" required autocomplete="email" aria-required="true">
+                <button type="submit" class="vn-signup-btn vn-signup-btn-primary">
+                    <span>Get the Free Cheat Sheet Pack</span>
+                </button>
+            </div>
+            <p class="vn-signup-microcopy">One hand-drawn diagram every Friday. Unsubscribe anytime.</p>
+            <div class="vn-signup-status" role="status" aria-live="polite"></div>
+        </form>
+    </div>
+</div>
+
 <h2 id="what-is-openosint">What OpenOSINT actually is</h2>
 <p>The one-sentence version: it is an AI agent that drives OSINT tooling the same way you would, except it does not lose focus, does not forget to pivot, and does not need coffee.</p>
 <p>More precisely, it is an orchestration layer that sits between a Large Language Model — either a local Llama 3.2 via Ollama, or a cloud model like Claude 3.5 via API — and a suite of 16 purpose-built OSINT binaries. When you give it a target, the model decides which tool to run first, reads the real output from your system, reasons about what it found, and decides what to run next. That last part is the piece that matters most.</p>
@@ -298,11 +347,11 @@ source venv/bin/activate</code></div>
 <p>This is the decision that matters most operationally, and it is not primarily a quality question — it is a data exposure question.</p>
 <div class="vn-compare">
 <div class="vn-compare-card preferred">
-<h4>Local inference (Ollama + Llama 3.2)</h4>
+<p class="vn-footer-heading">Local inference (Ollama + Llama 3.2)</p>
 <p>Everything runs on your machine. Target identifiers, query logic, tool outputs — none of it leaves your system. For sensitive investigations, authorized red team work, or any situation where operational security matters, this is the only rational choice. The reasoning quality is lower than cloud models, but it is good enough for most structured workflows.</p>
 </div>
 <div class="vn-compare-card">
-<h4>Cloud inference (Claude / OpenAI API)</h4>
+<p class="vn-footer-heading">Cloud inference (Claude / OpenAI API)</p>
 <p>Noticeably better at complex multi-hop reasoning and synthesizing ambiguous findings into coherent assessments. The trade-off is that your queries and tool outputs are transmitted to the provider. Acceptable for benign research with non-sensitive targets. Requires paid API access and a clear understanding of the provider's data handling policy.</p>
 </div>
 </div>
@@ -370,11 +419,11 @@ source venv/bin/activate</code></div>
             <div class="vn-related-grid">
                                 <a href="/blog/osint-case-lazarus-dream-job" class="vn-article-card" data-category="osint">
                     <div class="vn-article-thumb">
-                        <img src="/blog/images/horizon-lure-thumbnail.webp" alt="Operation Horizon-Lure Sketchnote" loading="lazy">
+                        <img src="/blog/images/horizon-lure-thumbnail.webp" alt="Operation Horizon-Lure Sketchnote" loading="lazy" width="1024" height="1024">
                     </div>
                     <div class="vn-article-body">
                         <span class="guide-category">OSINT · Investigation</span>
-                        <h4 class="guide-title">OSINT Case Study: Operation Horizon-Lure</h4>
+                        <p class="vn-footer-heading" class="guide-title">OSINT Case Study: Operation Horizon-Lure</p>
                         <div class="guide-footer">
                             <span class="guide-meta">18 min read</span>
                             <span class="btn-read">READ NOW</span>
@@ -382,10 +431,10 @@ source venv/bin/activate</code></div>
                     </div>
                 </a>
                 <a href="/blog/advanced-socmint-social-network-analysis-influence-operations" class="vn-article-card" data-category="osint">
-                    <div class="vn-article-thumb"><img src="/blog/images/socmint-hero-sketchnote.webp" alt="Mastering SOCMINT: Advanced Social Network Analysis" loading="lazy"></div>
+                    <div class="vn-article-thumb"><img src="/blog/images/socmint-hero-sketchnote.webp" alt="Mastering SOCMINT: Advanced Social Network Analysis" loading="lazy" width="1200" height="800"></div>
                     <div class="vn-article-body">
                         <span class="guide-category">OSINT & SOCMINT · Theory</span>
-                        <h4 class="guide-title">Mastering SOCMINT: Advanced Social Network Analysis</h4>
+                        <p class="vn-footer-heading" class="guide-title">Mastering SOCMINT: Advanced Social Network Analysis</p>
                         <div class="guide-footer">
                             <span class="guide-meta">12 min read</span>
                             <span class="btn-read">READ NOW</span>
@@ -394,11 +443,11 @@ source venv/bin/activate</code></div>
                 </a>
                 <a href="/blog/osint-case-viper-ghost" class="vn-article-card" data-category="osint">
                     <div class="vn-article-thumb">
-                        <img src="/blog/images/viper-ghost-thumbnail.webp" alt="Operation VIPER-GHOST Sketchnote" loading="lazy">
+                        <img src="/blog/images/viper-ghost-thumbnail.webp" alt="Operation VIPER-GHOST Sketchnote" loading="lazy" width="1024" height="1024">
                     </div>
                     <div class="vn-article-body">
                         <span class="guide-category">OSINT · Investigation</span>
-                        <h4 class="guide-title">OSINT Case File: Operation VIPER-GHOST</h4>
+                        <p class="vn-footer-heading" class="guide-title">OSINT Case File: Operation VIPER-GHOST</p>
                         <div class="guide-footer">
                             <span class="guide-meta">20 min read</span>
                             <span class="btn-read">READ NOW</span>
@@ -456,14 +505,16 @@ source venv/bin/activate</code></div>
                 </div>
             </div>
             <div class="vn-footer-col">
-                <h4>Resources</h4>
-                <a href="/guides">Study Guides</a>
-                <a href="/blog">Blog Articles</a>
-                <a href="/guides">Visual Notes</a>
-                <a href="/hsrp-flashcards">Flashcards</a>
+                <p class="vn-footer-heading">Resources</p>
+                <a href="/guides/">Study Guides</a>
+                <a href="/blog/">Blog Articles</a>
+                <a href="/guides/">Visual Notes</a>
+                <a href="/hsrp-flashcards">HSRP Flashcards</a>
+                <a href="/subnetting-flashcards">Subnetting Flashcards</a>
+                <a href="/socmint-flashcards">SOCMINT Flashcards</a>
             </div>
             <div class="vn-footer-col">
-                <h4>Company</h4>
+                <p class="vn-footer-heading">Company</p>
                 <a href="/about">About Us</a>
                 <a href="/write-for-us">Write for Us</a>
                 <a href="/faq">FAQ</a>
@@ -471,7 +522,7 @@ source venv/bin/activate</code></div>
                 <a href="/terms">Terms of Service</a>
             </div>
             <div class="vn-footer-col">
-                <h4>Connect</h4>
+                <p class="vn-footer-heading">Connect</p>
                 <a href="https://www.instagram.com/visualnotes.tech/" target="_blank">Instagram</a>
                 <a href="https://whatsapp.com/channel/0029Vb6z21DBqbr2xDU7Rc2P" target="_blank">WhatsApp</a>
                 <a href="https://www.linkedin.com/in/abhineysharma/" target="_blank">LinkedIn</a>
@@ -505,7 +556,29 @@ source venv/bin/activate</code></div>
             <p>We use cookies to improve your experience. By continuing, you agree to our use of cookies.</p>
             <button onclick="acceptCookies()">Accept</button>
         </div>
+    
+<!-- Reusable Inline Signup Component (Gated by SIGNUP_GROWTH_ENABLED) -->
+<div class="vn-signup-inline-box" data-vn-source="inline">
+    <div class="vn-signup-inline-content">
+        <span class="vn-signup-inline-badge">Free 11-Page PDF</span>
+        <p class="vn-signup-inline-headline">Liked this? Get one new hand-drawn diagram every Friday.</p>
+        <p class="vn-signup-inline-desc">
+            Join visual learners getting our <strong>Free Networking Cheat Sheet Pack</strong> (11 pages covering Subnetting, VLANs, STP, HSRP, Routing, and DNS) plus one new diagram in your inbox every week.
+        </p>
+        <form class="vn-signup-form vn-signup-inline-form" onsubmit="window.vnSignup && window.vnSignup.handleFormSubmit(event, 'inline')">
+            <label for="vn-inline-email-blog-end" class="vn-signup-sr-only">Email address</label>
+            <div class="vn-signup-input-group">
+                <input type="email" id="vn-inline-email-blog-end" name="email" class="vn-signup-input" placeholder="Enter your email address" required autocomplete="email" aria-required="true">
+                <button type="submit" class="vn-signup-btn vn-signup-btn-primary">
+                    <span>Get the Free Cheat Sheet Pack</span>
+                </button>
+            </div>
+            <p class="vn-signup-microcopy">One hand-drawn diagram every Friday. Unsubscribe anytime.</p>
+            <div class="vn-signup-status" role="status" aria-live="polite"></div>
+        </form>
     </div>
+</div>
+</div>
 
     <!-- Floating Theme Toggle Button -->
     <button id="theme-toggle" onclick="toggleDarkMode()">
@@ -584,7 +657,7 @@ source venv/bin/activate</code></div>
         }
 
         // ===== EMAIL SIGNUP FORM SUBMISSION =====
-        const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyt3yXiow0mYGHwfLNcl_k1lH6s6DU51P8_i50DqqYZxcONrSTX_gQdtxFO4tOQ0sMMdA/exec';
+        const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwYxzHdMiTy0Q8O-dURdyERoag-iak2lJuQ3TEv6gL57txAGe--VItTvGfkXzjv9tOmPA/exec';
 
         async function handleEmailSubmit(e) {
             e.preventDefault();
@@ -697,6 +770,7 @@ source venv/bin/activate</code></div>
             headings.forEach(heading => observer.observe(heading));
         });
     </script>
+    <script src="/js/signup-growth.js"></script>
 </body>
 
 </html>

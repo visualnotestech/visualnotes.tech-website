@@ -10,8 +10,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="theme-color" content="#365FF0">
-    <title>Google Dorking: The Complete Guide to Advanced Search Techniques (2026)</title>
-    <meta name="description" content="Master Google Dorking with this comprehensive guide. Learn advanced search operators, ethical hacking techniques, and how to protect your website from dorking attacks.">
+    <title>Google Dorking Guide: Advanced Search Operators (2026)</title>
+    <meta name="description" content="Learn practical Google Dorking search operators, ethical OSINT workflows, and defensive techniques to uncover exposed files and reduce attack surface.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="author" content="VisualNotes">
     <link rel="canonical" href="https://www.visualnotes.tech/blog/google-dorking-guide">
@@ -46,7 +46,7 @@ window.dataLayer = window.dataLayer || [];
     <script type="application/ld+json">
 {
     "@context": "https://schema.org",
-    "@type": "Article",
+    "@type": "TechArticle",
     "headline": "Google Dorking: The Complete Guide to Advanced Search Techniques (2026)",
     "description": "A comprehensive guide to Google Dorking, covering advanced search operators, ethical hacking, legal implications, and protection strategies.",
     "author": {
@@ -67,6 +67,33 @@ window.dataLayer = window.dataLayer || [];
     "dateModified": "2026-01-26"
 }
 </script>
+    <link rel="stylesheet" href="/css/signup-growth.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.visualnotes.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.visualnotes.tech/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Google Dorking Guide: Advanced Search Operators (2026)",
+          "item": "https://www.visualnotes.tech/blog/google-dorking-guide"
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body>
@@ -82,11 +109,11 @@ window.dataLayer = window.dataLayer || [];
             </div>
             <div class="vn-nav-links">
                 <a href="/">Home</a>
-                <a href="/guides">Guides</a>
-                <a href="/blog">Blog</a>
+                <a href="/guides/">Guides</a>
+                <a href="/blog/">Blog</a>
                 <a href="/about">About</a>
                 <a href="/faq">FAQ</a>
-                <a href="#subscribe" class="vn-btn-subscribe">Subscribe</a>
+                <a href="#subscribe" class="vn-btn-subscribe vn-signup-nav-btn">Subscribe</a>
             </div>
             <button class="vn-hamburger" id="vnHamburger" aria-label="Toggle navigation">
                 <span></span>
@@ -99,11 +126,11 @@ window.dataLayer = window.dataLayer || [];
     <!-- Mobile Nav Overlay -->
     <div class="vn-mobile-nav" id="vnMobileNav">
         <a href="/" onclick="closeMobileNav()">Home</a>
-        <a href="/guides" onclick="closeMobileNav()">Guides</a>
-        <a href="/blog" onclick="closeMobileNav()">Blog</a>
+        <a href="/guides/" onclick="closeMobileNav()">Guides</a>
+        <a href="/blog/" onclick="closeMobileNav()">Blog</a>
         <a href="/about" onclick="closeMobileNav()">About</a>
         <a href="/faq" onclick="closeMobileNav()">FAQ</a>
-        <a href="#subscribe" class="vn-btn-subscribe" onclick="closeMobileNav()">Subscribe</a>
+        <a href="#subscribe" class="vn-btn-subscribe vn-signup-nav-btn" onclick="closeMobileNav()">Subscribe</a>
     </div>
 
     <!-- ============================================ -->
@@ -148,7 +175,7 @@ window.dataLayer = window.dataLayer || [];
                 </div>
 
                 <!-- Hero Image or Visual Placeholder -->
-                <img src="/blog/images/google-dorking-header.webp" class="article-image" alt="Google Dorking: The Complete Guide to Advanced Search Techniques (2026)">
+                <img src="/blog/images/google-dorking-header.webp" class="article-image" alt="Google Dorking: The Complete Guide to Advanced Search Techniques (2026)" width="800" height="400">
 
                 <!-- Disclaimer block if available -->
                 
@@ -158,11 +185,33 @@ window.dataLayer = window.dataLayer || [];
                     
 <p class="image-caption">Google Dorking: Unlocking the power of advanced search operators</p><p>Google Dorking is more than just a clever search trick—it's a <strong>powerful reconnaissance
                 technique</strong> used by cybersecurity professionals, researchers, and ethical hackers to uncover
-            information that's publicly accessible but often overlooked.</p><p>In this comprehensive guide, you'll learn everything about Google Dorking: from basic operators to advanced
+            information that's publicly accessible but often overlooked.</p>
+<!-- Reusable Inline Signup Component (Gated by SIGNUP_GROWTH_ENABLED) -->
+<div class="vn-signup-inline-box" data-vn-source="inline">
+    <div class="vn-signup-inline-content">
+        <span class="vn-signup-inline-badge">Free 11-Page PDF</span>
+        <p class="vn-signup-inline-headline">Liked this? Get one new hand-drawn diagram every Friday.</p>
+        <p class="vn-signup-inline-desc">
+            Join visual learners getting our <strong>Free Networking Cheat Sheet Pack</strong> (11 pages covering Subnetting, VLANs, STP, HSRP, Routing, and DNS) plus one new diagram in your inbox every week.
+        </p>
+        <form class="vn-signup-form vn-signup-inline-form" onsubmit="window.vnSignup && window.vnSignup.handleFormSubmit(event, 'inline')">
+            <label for="vn-inline-email-blog-intro" class="vn-signup-sr-only">Email address</label>
+            <div class="vn-signup-input-group">
+                <input type="email" id="vn-inline-email-blog-intro" name="email" class="vn-signup-input" placeholder="Enter your email address" required autocomplete="email" aria-required="true">
+                <button type="submit" class="vn-signup-btn vn-signup-btn-primary">
+                    <span>Get the Free Cheat Sheet Pack</span>
+                </button>
+            </div>
+            <p class="vn-signup-microcopy">One hand-drawn diagram every Friday. Unsubscribe anytime.</p>
+            <div class="vn-signup-status" role="status" aria-live="polite"></div>
+        </form>
+    </div>
+</div>
+<p>In this comprehensive guide, you'll learn everything about Google Dorking: from basic operators to advanced
             techniques, legal implications, and how to protect your own website from dorking attacks.</p><h2 id="what-is-dorking">What is Google Dorking?</h2><p><strong>Google Dorking</strong> (also known as Google Hacking) is the practice of using advanced search
             operators to find specific information indexed by Google. These operators allow you to filter search results
             with surgical precision, revealing data that standard searches would never uncover.</p><p>While the technique itself is <span class="highlight">completely legal</span>, it becomes problematic when
-            used to access or exploit sensitive information without authorization.</p><h2 id="essential-operators">Essential Google Dork Operators</h2><img alt="Essential Google Dork Operators" class="article-image" src="/blog/images/dork-operators.webp"><p class="image-caption">The fundamental operators every dorker should know</p><p>Here are the core operators that form the foundation of Google Dorking:</p><ul>
+            used to access or exploit sensitive information without authorization.</p><h2 id="essential-operators">Essential Google Dork Operators</h2><img alt="Essential Google Dork Operators" class="article-image" src="/blog/images/dork-operators.webp" width="800" height="600"><p class="image-caption">The fundamental operators every dorker should know</p><p>Here are the core operators that form the foundation of Google Dorking:</p><ul>
 <li><code>site:</code> - Search within a specific domain or website</li>
 <li><code>filetype:</code> - Find specific file types (PDF, DOCX, XLS, etc.)</li>
 <li><code>intitle:</code> - Search for pages with specific words in the title</li>
@@ -185,7 +234,7 @@ window.dataLayer = window.dataLayer || [];
             <strong>Computer Fraud and Abuse Act (CFAA)</strong> or <strong>GDPR</strong> clearly define the difference
             between accessing public data and <strong>unauthorized intrusion</strong>.
         </p><div class="warning-box">
-<h4>⚠️ Ethical Guidelines</h4>
+<p class="vn-footer-heading">⚠️ Ethical Guidelines</p>
 <p>Ethical dorkers must follow these guidelines:</p>
 <ol>
 <li><strong>Never exploit or use data found through dorking</strong> for malicious gain.</li>
@@ -195,7 +244,7 @@ window.dataLayer = window.dataLayer || [];
 <li><strong>Use sandbox environments</strong> to practice queries safely.</li>
 </ol>
 </div><p>Following these best practices ensures compliance with ethical hacking frameworks and avoids legal
-            consequences.</p><h2 id="protecting-yourself">Protecting Yourself Against Google Dorking</h2><img alt="Website Protection Strategy Against Google Dorking" class="article-image" src="/blog/images/website-protection.webp"/><p class="image-caption">Four-pillar strategy to protect your website from dorking attacks</p><p>If you own a website, you might unknowingly expose private files or directories to Google's index. Here's how
+            consequences.</p><h2 id="protecting-yourself">Protecting Yourself Against Google Dorking</h2><img alt="Website Protection Strategy Against Google Dorking" class="article-image" src="/blog/images/website-protection.webp" width="800" height="500" /><p class="image-caption">Four-pillar strategy to protect your website from dorking attacks</p><p>If you own a website, you might unknowingly expose private files or directories to Google's index. Here's how
             to protect your data from Google Dorking attacks.</p><h3>Securing Sensitive Data</h3><ul>
 <li><strong>Encrypt confidential files</strong> before uploading them to servers.</li>
 <li><strong>Disable directory listings</strong> on your web server (e.g., via <code>.htaccess</code>).</li>
@@ -224,7 +273,7 @@ Disallow: /private/</code></pre><p>While this doesn't <em>guarantee</em> privacy
             cybersecurity professionals.</p><h3>Google Hacking Database (GHDB)</h3><p>Maintained by the Exploit-DB community, GHDB is a <strong>centralized collection of tested and verified
                 Google dorks</strong>. Each entry is categorized by purpose — e.g., "Sensitive Directories," "Files
             Containing Passwords," or "Error Messages."</p><p>Visit <a href="https://www.exploit-db.com/google-hacking-database" target="_blank">https://www.exploit-db.com/google-hacking-database</a> to explore thousands of safe
-            examples and contribute new ones to the community.</p><h2 id="ethical-vs-malicious">Ethical Hacking vs. Malicious Hacking</h2><img alt="Ethical vs Malicious Hacking Comparison" class="article-image" src="/blog/images/ethical-vs-malicious.webp"/><p class="image-caption">Understanding the critical difference between ethical and malicious hacking</p><p>It's important to draw a clear line between <strong>ethical</strong> and <strong>malicious</strong> hacking:
+            examples and contribute new ones to the community.</p><h2 id="ethical-vs-malicious">Ethical Hacking vs. Malicious Hacking</h2><img alt="Ethical vs Malicious Hacking Comparison" class="article-image" src="/blog/images/ethical-vs-malicious.webp" width="800" height="500" /><p class="image-caption">Understanding the critical difference between ethical and malicious hacking</p><p>It's important to draw a clear line between <strong>ethical</strong> and <strong>malicious</strong> hacking:
         </p><div class="vn-table-wrapper">
 <table>
 <tr>
@@ -256,7 +305,7 @@ Disallow: /private/</code></pre><p>While this doesn't <em>guarantee</em> privacy
 </div><p>By following the <strong>Code of Ethics</strong> defined by organizations like <strong>EC-Council</strong> or
             <strong>(ISC)²</strong>, professionals ensure their work contributes positively to the cybersecurity
             ecosystem.
-        </p><h2 id="how-to-learn">How to Learn Google Dorking Safely</h2><img alt="Safe Learning Path for Google Dorking" class="article-image" src="/blog/images/learning-path.webp"/><p class="image-caption">A structured approach to learning Google Dorking ethically and safely</p><p>If you're inspired to explore Google Dorking, there are several legitimate ways to learn the skill.</p><h3>Online Courses and Certifications</h3><p>Enroll in ethical hacking and cybersecurity programs from reputable platforms like:</p><ul>
+        </p><h2 id="how-to-learn">How to Learn Google Dorking Safely</h2><img alt="Safe Learning Path for Google Dorking" class="article-image" src="/blog/images/learning-path.webp" width="800" height="600" /><p class="image-caption">A structured approach to learning Google Dorking ethically and safely</p><p>If you're inspired to explore Google Dorking, there are several legitimate ways to learn the skill.</p><h3>Online Courses and Certifications</h3><p>Enroll in ethical hacking and cybersecurity programs from reputable platforms like:</p><ul>
 <li><strong>Coursera</strong> (Cybersecurity Fundamentals by IBM)</li>
 <li><strong>Udemy</strong> (Ethical Hacking with Google Dorking)</li>
 <li><strong>EC-Council's CEH Certification</strong> (Certified Ethical Hacker)</li>
@@ -283,7 +332,7 @@ Disallow: /private/</code></pre><p>While this doesn't <em>guarantee</em> privacy
                 journalists</strong>.</p><p>The key lies in ethics: never exploit what you find, and always respect privacy. As the internet expands and
             new technologies emerge, <strong>ethical search intelligence</strong> will play a central role in shaping a
             safer, more transparent digital world.</p><div class="info-box">
-<h4>📚 External Resource</h4>
+<p class="vn-footer-heading">📚 External Resource</p>
 <p>For a comprehensive list of tested dorks, visit the official <strong>Google Hacking Database
                     (GHDB)</strong> at <a href="https://www.exploit-db.com/google-hacking-database" target="_blank">https://www.exploit-db.com/google-hacking-database</a>.</p>
 </div><h2 id="final-takeaway">Final Takeaway</h2><ul>
@@ -293,7 +342,6 @@ Disallow: /private/</code></pre><p>While this doesn't <em>guarantee</em> privacy
                     limits</strong>.</li>
 <li>Stay informed, practice safely, and remember — knowledge is power only when used responsibly.</li>
 </ul>
-</img>
                 </div>
             </article>
         </main>
@@ -352,10 +400,10 @@ Disallow: /private/</code></pre><p>While this doesn't <em>guarantee</em> privacy
             </div>
             <div class="vn-related-grid">
                                 <a href="/blog/top-5-network-exploits-misconfigured-2026" class="vn-article-card" data-category="security">
-                    <div class="vn-article-thumb"><img src="/blog/images/top-5-network-exploits.webp" alt="Top 5 Network Exploits Still Misconfigured in 2026" loading="lazy"></div>
+                    <div class="vn-article-thumb"><img src="/blog/images/top-5-network-exploits.webp" alt="Top 5 Network Exploits Still Misconfigured in 2026" loading="lazy" width="1200" height="669"></div>
                     <div class="vn-article-body">
                         <span class="guide-category">Security & Infrastructure</span>
-                        <h4 class="guide-title">Top 5 Network Exploits Still Misconfigured in 2026</h4>
+                        <p class="vn-footer-heading" class="guide-title">Top 5 Network Exploits Still Misconfigured in 2026</p>
                         <div class="guide-footer">
                             <span class="guide-meta">15 min read</span>
                             <span class="btn-read">READ NOW</span>
@@ -363,10 +411,10 @@ Disallow: /private/</code></pre><p>While this doesn't <em>guarantee</em> privacy
                     </div>
                 </a>
                 <a href="/blog/microsegmentation-crawl-walk-run-zero-trust" class="vn-article-card" data-category="security">
-                    <div class="vn-article-thumb"><img src="/blog/images/microsegmentation-architecture-cover.webp" alt="Microsegmentation Done Right: A Phased Approach" loading="lazy"></div>
+                    <div class="vn-article-thumb"><img src="/blog/images/microsegmentation-architecture-cover.webp" alt="Microsegmentation Done Right: A Phased Approach" loading="lazy" width="1024" height="682"></div>
                     <div class="vn-article-body">
                         <span class="guide-category">Security · Zero Trust</span>
-                        <h4 class="guide-title">Microsegmentation Done Right: A Phased Approach</h4>
+                        <p class="vn-footer-heading" class="guide-title">Microsegmentation Done Right: A Phased Approach</p>
                         <div class="guide-footer">
                             <span class="guide-meta">10 min read</span>
                             <span class="btn-read">READ NOW</span>
@@ -374,10 +422,10 @@ Disallow: /private/</code></pre><p>While this doesn't <em>guarantee</em> privacy
                     </div>
                 </a>
                 <a href="/blog/osint-tools-2026" class="vn-article-card" data-category="osint">
-                    <div class="vn-article-thumb"><img src="/blog/images/osint-thumbnail.webp" alt="Top 7 OSINT Tools in 2026" loading="lazy"></div>
+                    <div class="vn-article-thumb"><img src="/blog/images/osint-thumbnail.webp" alt="Top 7 OSINT Tools in 2026" loading="lazy" width="1024" height="1024"></div>
                     <div class="vn-article-body">
                         <span class="guide-category">OSINT · Tools & Techniques</span>
-                        <h4 class="guide-title">Top 7 OSINT Tools in 2026</h4>
+                        <p class="vn-footer-heading" class="guide-title">Top 7 OSINT Tools in 2026</p>
                         <div class="guide-footer">
                             <span class="guide-meta">10 min read</span>
                             <span class="btn-read">READ NOW</span>
@@ -435,14 +483,16 @@ Disallow: /private/</code></pre><p>While this doesn't <em>guarantee</em> privacy
                 </div>
             </div>
             <div class="vn-footer-col">
-                <h4>Resources</h4>
-                <a href="/guides">Study Guides</a>
-                <a href="/blog">Blog Articles</a>
-                <a href="/guides">Visual Notes</a>
-                <a href="/hsrp-flashcards">Flashcards</a>
+                <p class="vn-footer-heading">Resources</p>
+                <a href="/guides/">Study Guides</a>
+                <a href="/blog/">Blog Articles</a>
+                <a href="/guides/">Visual Notes</a>
+                <a href="/hsrp-flashcards">HSRP Flashcards</a>
+                <a href="/subnetting-flashcards">Subnetting Flashcards</a>
+                <a href="/socmint-flashcards">SOCMINT Flashcards</a>
             </div>
             <div class="vn-footer-col">
-                <h4>Company</h4>
+                <p class="vn-footer-heading">Company</p>
                 <a href="/about">About Us</a>
                 <a href="/write-for-us">Write for Us</a>
                 <a href="/faq">FAQ</a>
@@ -450,7 +500,7 @@ Disallow: /private/</code></pre><p>While this doesn't <em>guarantee</em> privacy
                 <a href="/terms">Terms of Service</a>
             </div>
             <div class="vn-footer-col">
-                <h4>Connect</h4>
+                <p class="vn-footer-heading">Connect</p>
                 <a href="https://www.instagram.com/visualnotes.tech/" target="_blank">Instagram</a>
                 <a href="https://whatsapp.com/channel/0029Vb6z21DBqbr2xDU7Rc2P" target="_blank">WhatsApp</a>
                 <a href="https://www.linkedin.com/in/abhineysharma/" target="_blank">LinkedIn</a>
@@ -484,7 +534,29 @@ Disallow: /private/</code></pre><p>While this doesn't <em>guarantee</em> privacy
             <p>We use cookies to improve your experience. By continuing, you agree to our use of cookies.</p>
             <button onclick="acceptCookies()">Accept</button>
         </div>
+    
+<!-- Reusable Inline Signup Component (Gated by SIGNUP_GROWTH_ENABLED) -->
+<div class="vn-signup-inline-box" data-vn-source="inline">
+    <div class="vn-signup-inline-content">
+        <span class="vn-signup-inline-badge">Free 11-Page PDF</span>
+        <p class="vn-signup-inline-headline">Liked this? Get one new hand-drawn diagram every Friday.</p>
+        <p class="vn-signup-inline-desc">
+            Join visual learners getting our <strong>Free Networking Cheat Sheet Pack</strong> (11 pages covering Subnetting, VLANs, STP, HSRP, Routing, and DNS) plus one new diagram in your inbox every week.
+        </p>
+        <form class="vn-signup-form vn-signup-inline-form" onsubmit="window.vnSignup && window.vnSignup.handleFormSubmit(event, 'inline')">
+            <label for="vn-inline-email-blog-end" class="vn-signup-sr-only">Email address</label>
+            <div class="vn-signup-input-group">
+                <input type="email" id="vn-inline-email-blog-end" name="email" class="vn-signup-input" placeholder="Enter your email address" required autocomplete="email" aria-required="true">
+                <button type="submit" class="vn-signup-btn vn-signup-btn-primary">
+                    <span>Get the Free Cheat Sheet Pack</span>
+                </button>
+            </div>
+            <p class="vn-signup-microcopy">One hand-drawn diagram every Friday. Unsubscribe anytime.</p>
+            <div class="vn-signup-status" role="status" aria-live="polite"></div>
+        </form>
     </div>
+</div>
+</div>
 
     <!-- Floating Theme Toggle Button -->
     <button id="theme-toggle" onclick="toggleDarkMode()">
@@ -563,7 +635,7 @@ Disallow: /private/</code></pre><p>While this doesn't <em>guarantee</em> privacy
         }
 
         // ===== EMAIL SIGNUP FORM SUBMISSION =====
-        const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyt3yXiow0mYGHwfLNcl_k1lH6s6DU51P8_i50DqqYZxcONrSTX_gQdtxFO4tOQ0sMMdA/exec';
+        const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwYxzHdMiTy0Q8O-dURdyERoag-iak2lJuQ3TEv6gL57txAGe--VItTvGfkXzjv9tOmPA/exec';
 
         async function handleEmailSubmit(e) {
             e.preventDefault();
@@ -676,6 +748,7 @@ Disallow: /private/</code></pre><p>While this doesn't <em>guarantee</em> privacy
             headings.forEach(heading => observer.observe(heading));
         });
     </script>
+    <script src="/js/signup-growth.js"></script>
 </body>
 
 </html>

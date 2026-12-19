@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>WebSocket Security Testing: Practical Audit Workflow</title>
+    <meta name="description" content="Practical WebSocket security testing workflow covering upgrade handshakes, origin bypasses, authentication flaws, message tampering, and auditing tools.">
+    <link rel="canonical" href="https://www.visualnotes.tech/blog/websocket-security-testing-audit-workflow">
+    <!-- Open Graph -->
+    <meta property="og:title" content="Hunting Behind the 101: The Practical Guide to WebSocket Security & Vulnerability Auditing" />
+    <meta property="og:description" content="Learn how to audit and secure WebSockets. Discover why 101 Switching Protocols bypasses standard firewalls, common authorization pitfalls, and step-by-step remediation strategies." />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://www.visualnotes.tech/blog/websocket-security-testing-audit-workflow" />
+    <meta property="og:image" content="https://www.visualnotes.tech/blog/images/websocket-hero.webp" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="627" />
+    <meta property="og:image:alt" content="WebSocket security audit illustration" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Hunting Behind the 101: The Practical Guide to WebSocket Security & Vulnerability Auditing" />
+    <meta name="twitter:description" content="Learn how to audit and secure WebSockets. Discover why 101 Switching Protocols bypasses standard firewalls, common authorization pitfalls, and step-by-step remediation strategies." />
+    <meta name="twitter:image" content="https://www.visualnotes.tech/blog/images/websocket-hero.webp" />
+    <link rel="stylesheet" href="/blog/article.css">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MHPEMGRWXH"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-MHPEMGRWXH', {'anonymize_ip': true, 'cookie_flags': 'SameSite=None;Secure'});
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "Hunting Behind the 101: The Practical Guide to WebSocket Security & Vulnerability Auditing",
+        "description": "Learn how to audit and secure WebSockets. Discover why 101 Switching Protocols bypasses standard firewalls, common authorization pitfalls, and step-by-step remediation strategies.",
+        "image": "https://www.visualnotes.tech/blog/images/websocket-hero.webp",
+        "author": {"@type": "Person", "name": "Abhiney Sharma", "url": "https://www.linkedin.com/in/abhineysharma/"},
+        "publisher": {"@type": "Organization", "name": "VisualNotes", "url": "https://www.visualnotes.tech", "logo": {"@type": "ImageObject", "url": "https://www.visualnotes.tech/logo.webp"}},
+        "datePublished": "2026-11-10",
+        "dateModified": "2026-11-10",
+        "mainEntityOfPage": "https://www.visualnotes.tech/blog/websocket-security-testing-audit-workflow"
+    }
+    </script>
+    <link rel="stylesheet" href="/css/signup-growth.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.visualnotes.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.visualnotes.tech/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "WebSocket Security Testing: Practical Audit Workflow",
+          "item": "https://www.visualnotes.tech/blog/websocket-security-testing-audit-workflow"
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <header class="vn-header" id="vnHeader">
+        <nav class="vn-nav">
+            <div class="vn-logo-wrap"><a href="/" class="vn-logo">VisualNotes</a><span class="vn-logo-tagline">Learn visually. Think Clearly.</span></div>
+            <div class="vn-nav-links">
+                <a href="/">Home</a>
+                <a href="/guides/">Guides</a>
+                <a href="/blog/" class="active">Blog</a>
+                <a href="/about">About</a>
+                <a href="/faq">FAQ</a>
+                <a href="#subscribe" class="vn-btn-subscribe vn-signup-nav-btn">Subscribe</a>
+            </div>
+            <button class="vn-hamburger" id="vnHamburger" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+        </nav>
+    </header>
+    <main class="vn-main-content">
+        <article class="vn-article vn-reveal">
+            <div class="vn-article-header">
+                <span class="vn-category-pill">Security · Auditing</span>
+                <h1 class="vn-title">Hunting Behind the 101: The Practical Guide to WebSocket Security &amp; Vulnerability Auditing</h1>
+                <div class="vn-byline">
+                    <div class="vn-avatar">AS</div>
+                    <div class="vn-byline-text">
+                        <div class="vn-byline-name"><a href="https://www.linkedin.com/in/abhineysharma/" target="_blank">Abhiney Sharma</a></div>
+                        <div class="vn-byline-date">Nov 2026 &nbsp;·&nbsp; 8 min read</div>
+                    </div>
+                </div>
+            </div>
+            <div class="vn-body">
+                <h2 id="intro">When security teams audit a modern web application...</h2>
+                <p>When security teams audit a modern web application, standard tools run on autopilot. Web application scanners spider endpoints, proxy histories record thousands of standard HTTP methods, and Web Application Firewalls (WAFs) inspect incoming parameters.</p>
+                <p>Then, an HTTP <code>101 Switching Protocols</code> response appears in the logs.</p>
+<!-- Reusable Inline Signup Component (Gated by SIGNUP_GROWTH_ENABLED) -->
+<div class="vn-signup-inline-box" data-vn-source="inline">
+    <div class="vn-signup-inline-content">
+        <span class="vn-signup-inline-badge">Free 11-Page PDF</span>
+        <p class="vn-signup-inline-headline">Liked this? Get one new hand-drawn diagram every Friday.</p>
+        <p class="vn-signup-inline-desc">
+            Join visual learners getting our <strong>Free Networking Cheat Sheet Pack</strong> (11 pages covering Subnetting, VLANs, STP, HSRP, Routing, and DNS) plus one new diagram in your inbox every week.
+        </p>
+        <form class="vn-signup-form vn-signup-inline-form" onsubmit="window.vnSignup && window.vnSignup.handleFormSubmit(event, 'inline')">
+            <label for="vn-inline-email-blog-intro" class="vn-signup-sr-only">Email address</label>
+            <div class="vn-signup-input-group">
+                <input type="email" id="vn-inline-email-blog-intro" name="email" class="vn-signup-input" placeholder="Enter your email address" required autocomplete="email" aria-required="true">
+                <button type="submit" class="vn-signup-btn vn-signup-btn-primary">
+                    <span>Get the Free Cheat Sheet Pack</span>
+                </button>
+            </div>
+            <p class="vn-signup-microcopy">One hand-drawn diagram every Friday. Unsubscribe anytime.</p>
+            <div class="vn-signup-status" role="status" aria-live="polite"></div>
+        </form>
+    </div>
+</div>
+
+                <p>For many engineers and automated scanners, this is where visibility drops off. The request counter freezes, traditional inspection pipelines go silent, and attention shifts back to familiar REST APIs.</p>
+                <p>However, that <code>101</code> status code is not the end of the application. It marks the opening of a persistent, bidirectional TCP pipe—one where the browser's Same-Origin Policy (SOP) behaves differently and where authorization checks are routinely skipped.</p>
+                <p>This practical guide breaks down the core architecture of WebSocket traffic, common vulnerability patterns, and an actionable audit workflow to verify and secure these real-time streams.</p>
+                <h3 id="quick-summary">Quick Summary: What Makes WebSockets Vulnerable?</h3>
+                <blockquote>
+                    <p><strong>Direct Answer for Security Audits:</strong></p>
+                    <ol>
+                        <li>Handshake-Only Authentication: Servers often verify user identity once during the HTTP upgrade handshake and implicitly trust every subsequent frame sent across that open TCP pipe.</li>
+                        <li>SOP Exceptions: Browsers do not enforce the Same-Origin Policy on WebSocket connections; any origin can initiate a connection unless strict origin validation and modern cookie flags (<code>SameSite=Strict</code> or <code>Lax</code>) are enforced.</li>
+                        <li>WAF Blind Spots: Traditional perimeter firewalls inspect incoming HTTP requests and responses, but often fail to parse, inspect, or enforce rules on raw WebSocket message frames.</li>
+                    </ol>
+                </blockquote>
+                <h3 id="architecture">The Mental Model: HTTP vs. WebSocket Architecture</h3>
+                <pre><code>[ Client Browser ]                                     [ Backend Server ]
+        |                                                      |
+        |--- 1. HTTP GET /ws (Upgrade: websocket) ------------>|  <-- Handshake (HTTP Layer)
+        |&lt;-- 2. HTTP 101 Switching Protocols ------------------|
+        |======================================================|  <-- Connection Upgraded
+        |&lt;=========== Persistent Full-Duplex Tunnel ==========&gt;|  <-- Frame Stream (No SOP)
+        |--- 3. Frame: {"action":"view_profile","id":"204"} --&gt;|  <-- App Layer Inspection
+        |&lt;-- 4. Frame: {"data":{...}} --------------------------|
+</code></pre>
+                <h2 id="audit-workflow">The 4-Phase WebSocket Security Audit Workflow</h2>
+                <p><strong>Phase 1: Interception and Traffic Hygiene</strong></p>
+                <ol>
+                    <li>Configure Your Proxy: Ensure your local proxy (Burp Suite, Caido, or browser developer tools) records WebSocket streams.</li>
+                    <li>Filter Out Stream Noise: Remove heartbeat (<code>ping/pong</code>) frames and telemetry to focus on operational commands.</li>
+                </ol>
+                <p><strong>Phase 2: Schema Mapping via Frontend Bundles</strong></p>
+                <ol>
+                    <li>Search Frontend Assets: Inspect production JavaScript bundles for <code>.send(</code>, <code>JSON.stringify(</code> or action keys like <code>action:</code>, <code>type:</code>, <code>event:</code>.</li>
+                    <li>Identify Hidden Admin Capabilities: Look for handlers such as <code>admin.broadcast</code>, <code>system.diag</code>, <code>user.modifyRole</code>.</li>
+                </ol>
+                <p><strong>Phase 3: High-Impact Vulnerability Checks</strong></p>
+                <ul>
+                    <li><strong>Broken Function-Level Authorization (BFLA)</strong>: Replay a low‑privileged connection, inject an admin action, observe response.</li>
+                    <li><strong>Broken Object-Level Authorization (IDOR)</strong>: Swap resource identifiers in frames, check for unauthorized data leakage.</li>
+                    <li><strong>Cross‑Site WebSocket Hijacking (CSWSH)</strong>: Open a socket from a malicious origin, verify if session cookies are sent without proper <code>Origin</code> validation.</li>
+                    <li><strong>Input Validation & Injection</strong>: Send malformed JSON, special characters, or command‑injection payloads to probe backend parsers.</li>
+                </ul>
+                <p><strong>Phase 4: Defensive Remediation Checklist</strong></p>
+                <table>
+                    <thead>
+                        <tr><th>Vulnerability Vector</th><th>Root Cause</th><th>Engineering Remediation</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Cross‑Site Hijacking (CSWSH)</td><td>Missing origin validation & ambient cookies</td><td>Validate the HTTP <code>Origin</code> header against an allow‑list during the handshake. Use short‑lived CSRF tokens.</td></tr>
+                        <tr><td>Privilege Escalation (BFLA)</td><td>Handshake‑only access control</td><td>Enforce RBAC on **every** incoming frame before dispatch.</td></tr>
+                        <tr><td>Data Leakage (IDOR)</td><td>Missing record ownership checks</td><td>Verify session ownership for each object‑level request.</td></tr>
+                        <tr><td>Injection Vulnerabilities</td><td>Blind trust of frame content</td><td>Apply strict schema validation (e.g., Zod, JSON Schema). Use parameterized queries.</td></tr>
+                        <tr><td>Stream Flooding / DoS</td><td>Unrestricted message rates</td><td>Implement per‑socket rate‑limiting (token‑bucket).</td></tr>
+                    </tbody>
+                </table>
+                <h2 id="faq">Frequently Asked Questions</h2>
+                <h3>Does HTTPS protect against Cross‑Site WebSocket Hijacking?</h3>
+                <p>No. <code>wss://</code> encrypts data in transit but does not stop an attacker‑controlled page from opening an authenticated socket. Origin validation and CSRF defenses are required.</p>
+                <h3>Why do WebSockets bypass the Same‑Origin Policy?</h3>
+                <p>WebSockets were designed for real‑time cross‑domain communication; the protocol delegates origin checks to the server via the <code>Origin</code> header during the upgrade.</p>
+                <h3>How do I secure GraphQL subscriptions over WebSockets?</h3>
+                <p>Require a valid token in the <code>connection_init</code> frame, disable deprecated sub‑protocols, and enforce strict per‑operation authorization.</p>
+            </div>
+        </article>
+    </main>
+    <footer class="vn-footer">
+        <div class="vn-footer-grid">
+            <div class="vn-footer-brand">
+                <span class="vn-logo">VisualNotes</span>
+                <p>Visual, handwritten-style notes for Infrastructure, Cloud, Security &amp; OSINT. Making complex tech concepts click.</p>
+                <div class="vn-footer-founder">Founder: <a href="https://www.linkedin.com/in/abhineysharma/" target="_blank">Abhiney Sharma</a></div>
+                <div class="vn-footer-social">
+                    <a href="https://www.instagram.com/visualnotes.tech/" target="_blank" aria-label="Instagram">Instagram</a>
+                    <a href="https://whatsapp.com/channel/0029Vb6z21DBqbr2xDU7Rc2P" target="_blank" aria-label="WhatsApp">WhatsApp</a>
+                    <a href="https://www.linkedin.com/in/abhineysharma/" target="_blank" aria-label="LinkedIn">LinkedIn</a>
+                </div>
+            </div>
+            <div class="vn-footer-col">
+                <p class="vn-footer-heading">Resources</p>
+                <a href="/guides/">Study Guides</a>
+                <a href="/blog/">Blog Articles</a>
+                <a href="/hsrp-flashcards">HSRP Flashcards</a>
+                <a href="/subnetting-flashcards">Subnetting Flashcards</a>
+                <a href="/socmint-flashcards">SOCMINT Flashcards</a>
+            </div>
+            <div class="vn-footer-col">
+                <p class="vn-footer-heading">Company</p>
+                <a href="/about">About Us</a>
+                <a href="/write-for-us">Write for Us</a>
+                <a href="/faq">FAQ</a>
+                <a href="/privacy">Privacy Policy</a>
+                <a href="/terms">Terms of Service</a>
+            </div>
+            <div class="vn-footer-col">
+                <p class="vn-footer-heading">Connect</p>
+                <a href="https://www.instagram.com/visualnotes.tech/" target="_blank">Instagram</a>
+                <a href="https://whatsapp.com/channel/0029Vb6z21DBqbr2xDU7Rc2P" target="_blank">WhatsApp</a>
+                <a href="https://www.linkedin.com/in/abhineysharma/" target="_blank">LinkedIn</a>
+                <a href="mailto:visualnotes.tech@gmail.com">Email Us</a>
+            </div>
+        </div>
+        <div class="vn-footer-bottom">© 2026 VisualNotes. All rights reserved.
+<!-- Reusable Inline Signup Component (Gated by SIGNUP_GROWTH_ENABLED) -->
+<div class="vn-signup-inline-box" data-vn-source="inline">
+    <div class="vn-signup-inline-content">
+        <span class="vn-signup-inline-badge">Free 11-Page PDF</span>
+        <p class="vn-signup-inline-headline">Liked this? Get one new hand-drawn diagram every Friday.</p>
+        <p class="vn-signup-inline-desc">
+            Join visual learners getting our <strong>Free Networking Cheat Sheet Pack</strong> (11 pages covering Subnetting, VLANs, STP, HSRP, Routing, and DNS) plus one new diagram in your inbox every week.
+        </p>
+        <form class="vn-signup-form vn-signup-inline-form" onsubmit="window.vnSignup && window.vnSignup.handleFormSubmit(event, 'inline')">
+            <label for="vn-inline-email-blog-end" class="vn-signup-sr-only">Email address</label>
+            <div class="vn-signup-input-group">
+                <input type="email" id="vn-inline-email-blog-end" name="email" class="vn-signup-input" placeholder="Enter your email address" required autocomplete="email" aria-required="true">
+                <button type="submit" class="vn-signup-btn vn-signup-btn-primary">
+                    <span>Get the Free Cheat Sheet Pack</span>
+                </button>
+            </div>
+            <p class="vn-signup-microcopy">One hand-drawn diagram every Friday. Unsubscribe anytime.</p>
+            <div class="vn-signup-status" role="status" aria-live="polite"></div>
+        </form>
+    </div>
+</div>
+</div>
+    </footer>
+    <script>
+        // Simple dark mode toggle (same as other pages)
+        const toggle = () => {
+            document.body.classList.toggle('dark-mode');
+        };
+    </script>
+
+    <!-- Thank You Modal (Enhanced with Lead Magnet & Flashcards) -->
+    <div id="thankYouModal" class="vn-thank-modal" role="dialog" aria-modal="true" aria-labelledby="vn-thank-title" style="display:none;">
+        <div class="vn-thank-content" style="position:relative; max-width:540px; background:#ffffff; border-radius:14px; padding:32px 24px; box-shadow:0 20px 40px rgba(0,0,0,0.2);">
+            <button class="vn-signup-popup-close" onclick="window.vnSignup && window.vnSignup.closeModal()" aria-label="Close dialog">×</button>
+            <div class="vn-signup-success-box">
+                <div class="vn-signup-success-icon">📬</div>
+                <h2 id="vn-thank-title" class="vn-signup-success-title">Check your inbox!</h2>
+                <p class="vn-signup-success-desc">We just sent your free <strong>11-page Networking Cheat Sheet Pack</strong> to your email address.</p>
+                <div class="vn-signup-inbox-tip" style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:16px 20px; margin:20px 0; text-align:left;">
+                    <p style="margin:0 0 8px 0; font-weight:700; color:#0f172a; font-size:0.95rem;">📥 How to get your pack:</p>
+                    <ol style="margin:0; padding-left:20px; color:#475569; font-size:0.88rem; line-height:1.6;">
+                        <li>Open your email app and look for an email from <strong>VisualNotes</strong>.</li>
+                        <li>Click the green <strong>"Download the pack (PDF)"</strong> button inside.</li>
+                        <li><em>(If you don't see it in 1-2 minutes, check your Promotions or Spam folder).</em></li>
+                    </ol>
+                </div>
+                <div class="vn-signup-recommended-links">
+                    <p class="vn-signup-recommended-title">💡 While you wait, test your networking skills:</p>
+                    <div class="vn-signup-pills-row">
+                        <a href="/subnetting-flashcards" class="vn-signup-pill-link">⚡ Subnetting Flashcards →</a>
+                        <a href="/hsrp-flashcards" class="vn-signup-pill-link">🛡️ HSRP Flashcards →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/js/signup-growth.js"></script>
+</body>
+</html>

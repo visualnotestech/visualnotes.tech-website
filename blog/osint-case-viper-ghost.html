@@ -19,10 +19,10 @@
     <meta name="theme-color" content="#365FF0">
 
     <!-- Title Tag -->
-    <title>OSINT Case File: Operation VIPER-GHOST | Threat Intel Simulation</title>
+    <title>OSINT Case File: Operation VIPER-GHOST Threat Intel</title>
 
     <!-- Meta Tags -->
-    <meta content="An OSINT threat intelligence exercise simulating remote-hire corporate espionage. Trace the suspect's fake recruiter profiles, footprint lookalike infrastructures, and reverse-engineer phishing Telegram bots." name="description"/>
+    <meta content="Step-by-step OSINT threat intelligence simulation: trace Operation VIPER-GHOST across domains, infrastructure pivots, metadata, and operational timelines."s fake recruiter profiles, footprint lookalike infrastructures, and reverse-engineer phishing Telegram bots." name="description"/>
     <meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
     <meta content="Abhiney Sharma" name="author"/>
     <link href="https://www.visualnotes.tech/blog/osint-case-viper-ghost" rel="canonical"/>
@@ -65,7 +65,7 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Article",
+      "@type": "TechArticle",
       "@id": "https://www.visualnotes.tech/blog/osint-case-viper-ghost#article",
       "isPartOf": {
         "@id": "https://www.visualnotes.tech/blog/osint-case-viper-ghost"
@@ -105,6 +105,33 @@
             }
         </style>
     </noscript>
+    <link rel="stylesheet" href="/css/signup-growth.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.visualnotes.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.visualnotes.tech/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "OSINT Case File: Operation VIPER-GHOST Threat Intel",
+          "item": "https://www.visualnotes.tech/blog/osint-case-viper-ghost"
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body>
@@ -120,11 +147,11 @@
             </div>
             <div class="vn-nav-links">
                 <a href="/">Home</a>
-                <a href="/guides">Guides</a>
-                <a href="/blog">Blog</a>
+                <a href="/guides/">Guides</a>
+                <a href="/blog/">Blog</a>
                 <a href="/about">About</a>
                 <a href="/faq">FAQ</a>
-                <a href="#subscribe" class="vn-btn-subscribe">Subscribe</a>
+                <a href="#subscribe" class="vn-btn-subscribe vn-signup-nav-btn">Subscribe</a>
             </div>
             <button class="vn-hamburger" id="vnHamburger" aria-label="Toggle navigation">
                 <span></span>
@@ -137,11 +164,11 @@
     <!-- Mobile Nav Overlay -->
     <div class="vn-mobile-nav" id="vnMobileNav">
         <a href="/" onclick="closeMobileNav()">Home</a>
-        <a href="/guides" onclick="closeMobileNav()">Guides</a>
-        <a href="/blog" onclick="closeMobileNav()">Blog</a>
+        <a href="/guides/" onclick="closeMobileNav()">Guides</a>
+        <a href="/blog/" onclick="closeMobileNav()">Blog</a>
         <a href="/about" onclick="closeMobileNav()">About</a>
         <a href="/faq" onclick="closeMobileNav()">FAQ</a>
-        <a href="#subscribe" class="vn-btn-subscribe" onclick="closeMobileNav()">Subscribe</a>
+        <a href="#subscribe" class="vn-btn-subscribe vn-signup-nav-btn" onclick="closeMobileNav()">Subscribe</a>
     </div>
 
     <!-- ============================================ -->
@@ -193,7 +220,7 @@
                 </div>
 
                 <!-- Hero Image or Visual Placeholder -->
-                <img src="/blog/images/viper-ghost-thumbnail.webp" class="article-image" alt="OSINT Case File: Operation VIPER-GHOST">
+                <img src="/blog/images/viper-ghost-thumbnail.webp" class="article-image" alt="OSINT Case File: Operation VIPER-GHOST" width="1024" height="1024">
 
                 <!-- Disclaimer block if available -->
                 <div class="vn-disclaimer">
@@ -224,6 +251,28 @@
 <p><strong style="color:var(--white)">NexaStack Technologies</strong> is a mid-size B2B SaaS company (~220 employees) headquartered in Bengaluru, India, with a distributed engineering team across Europe and Southeast Asia. The company offers cloud-based network monitoring software primarily targeting enterprise customers in the financial and telecommunications sectors.</p>
 <h3 id="thread-a-the-remote-hire">Thread A — The Remote Hire</h3>
 <p>On <strong style="color:var(--amber)">14 February 2024</strong>, NexaStack's engineering department onboarded a new senior backend engineer via a fully remote hiring process. The candidate — who applied under the name <strong style="color:var(--white)">Arjun Mehta</strong> — presented strong credentials: 9 years of experience, references from two reputable Indian tech firms, a polished GitHub portfolio, and a LinkedIn profile with 600+ connections.</p>
+<!-- Reusable Inline Signup Component (Gated by SIGNUP_GROWTH_ENABLED) -->
+<div class="vn-signup-inline-box" data-vn-source="inline">
+    <div class="vn-signup-inline-content">
+        <span class="vn-signup-inline-badge">Free 11-Page PDF</span>
+        <p class="vn-signup-inline-headline">Liked this? Get one new hand-drawn diagram every Friday.</p>
+        <p class="vn-signup-inline-desc">
+            Join visual learners getting our <strong>Free Networking Cheat Sheet Pack</strong> (11 pages covering Subnetting, VLANs, STP, HSRP, Routing, and DNS) plus one new diagram in your inbox every week.
+        </p>
+        <form class="vn-signup-form vn-signup-inline-form" onsubmit="window.vnSignup && window.vnSignup.handleFormSubmit(event, 'inline')">
+            <label for="vn-inline-email-blog-intro" class="vn-signup-sr-only">Email address</label>
+            <div class="vn-signup-input-group">
+                <input type="email" id="vn-inline-email-blog-intro" name="email" class="vn-signup-input" placeholder="Enter your email address" required autocomplete="email" aria-required="true">
+                <button type="submit" class="vn-signup-btn vn-signup-btn-primary">
+                    <span>Get the Free Cheat Sheet Pack</span>
+                </button>
+            </div>
+            <p class="vn-signup-microcopy">One hand-drawn diagram every Friday. Unsubscribe anytime.</p>
+            <div class="vn-signup-status" role="status" aria-live="polite"></div>
+        </form>
+    </div>
+</div>
+
 <p>Three weeks after onboarding, the DevSecOps team flagged an anomaly: Arjun's work laptop was generating outbound DNS queries to an unusual subdomain not associated with any NexaStack project. Concurrently, the IT team noticed his stated home city (Pune, Maharashtra) did not correlate with his VPN login geolocations, which consistently resolved to <strong style="color:var(--red)">Chişinău, Moldova</strong> and occasionally <strong style="color:var(--red)">Kyiv, Ukraine</strong>.</p>
 <p>HR reviewed the original application and discovered that one of the listed reference companies — <em>Pinnacle DevWorks Pvt Ltd</em> — does not appear in any official MCA registry, GST database, or LinkedIn company listing.</p>
 <h3 id="thread-b-the-brand-impersonation">Thread B — The Brand Impersonation</h3>
@@ -1104,10 +1153,10 @@
             </div>
             <div class="vn-related-grid">
                                 <a href="/blog/openosint-ai-osint-framework-deep-dive" class="vn-article-card" data-category="osint">
-                    <div class="vn-article-thumb"><img src="/blog/images/openosint-deep-dive-hero.webp" alt="Beyond the Search Bar: A Practitioner's Look at OpenOSINT" loading="lazy"></div>
+                    <div class="vn-article-thumb"><img src="/blog/images/openosint-deep-dive-hero.webp" alt="Beyond the Search Bar: A Practitioner's Look at OpenOSINT" loading="lazy" width="1200" height="627"></div>
                     <div class="vn-article-body">
                         <span class="guide-category">OSINT · Tooling</span>
-                        <h4 class="guide-title">Beyond the Search Bar: A Practitioner's Look at OpenOSINT</h4>
+                        <p class="vn-footer-heading" class="guide-title">Beyond the Search Bar: A Practitioner's Look at OpenOSINT</p>
                         <div class="guide-footer">
                             <span class="guide-meta">8 min read</span>
                             <span class="btn-read">READ NOW</span>
@@ -1116,11 +1165,11 @@
                 </a>
                 <a href="/blog/osint-case-lazarus-dream-job" class="vn-article-card" data-category="osint">
                     <div class="vn-article-thumb">
-                        <img src="/blog/images/horizon-lure-thumbnail.webp" alt="Operation Horizon-Lure Sketchnote" loading="lazy">
+                        <img src="/blog/images/horizon-lure-thumbnail.webp" alt="Operation Horizon-Lure Sketchnote" loading="lazy" width="1024" height="1024">
                     </div>
                     <div class="vn-article-body">
                         <span class="guide-category">OSINT · Investigation</span>
-                        <h4 class="guide-title">OSINT Case Study: Operation Horizon-Lure</h4>
+                        <p class="vn-footer-heading" class="guide-title">OSINT Case Study: Operation Horizon-Lure</p>
                         <div class="guide-footer">
                             <span class="guide-meta">18 min read</span>
                             <span class="btn-read">READ NOW</span>
@@ -1128,10 +1177,10 @@
                     </div>
                 </a>
                 <a href="/blog/advanced-socmint-social-network-analysis-influence-operations" class="vn-article-card" data-category="osint">
-                    <div class="vn-article-thumb"><img src="/blog/images/socmint-hero-sketchnote.webp" alt="Mastering SOCMINT: Advanced Social Network Analysis" loading="lazy"></div>
+                    <div class="vn-article-thumb"><img src="/blog/images/socmint-hero-sketchnote.webp" alt="Mastering SOCMINT: Advanced Social Network Analysis" loading="lazy" width="1200" height="800"></div>
                     <div class="vn-article-body">
                         <span class="guide-category">OSINT & SOCMINT · Theory</span>
-                        <h4 class="guide-title">Mastering SOCMINT: Advanced Social Network Analysis</h4>
+                        <p class="vn-footer-heading" class="guide-title">Mastering SOCMINT: Advanced Social Network Analysis</p>
                         <div class="guide-footer">
                             <span class="guide-meta">12 min read</span>
                             <span class="btn-read">READ NOW</span>
@@ -1189,14 +1238,16 @@
                 </div>
             </div>
             <div class="vn-footer-col">
-                <h4>Resources</h4>
-                <a href="/guides">Study Guides</a>
-                <a href="/blog">Blog Articles</a>
-                <a href="/guides">Visual Notes</a>
-                <a href="/hsrp-flashcards">Flashcards</a>
+                <p class="vn-footer-heading">Resources</p>
+                <a href="/guides/">Study Guides</a>
+                <a href="/blog/">Blog Articles</a>
+                <a href="/guides/">Visual Notes</a>
+                <a href="/hsrp-flashcards">HSRP Flashcards</a>
+                <a href="/subnetting-flashcards">Subnetting Flashcards</a>
+                <a href="/socmint-flashcards">SOCMINT Flashcards</a>
             </div>
             <div class="vn-footer-col">
-                <h4>Company</h4>
+                <p class="vn-footer-heading">Company</p>
                 <a href="/about">About Us</a>
                 <a href="/write-for-us">Write for Us</a>
                 <a href="/faq">FAQ</a>
@@ -1204,7 +1255,7 @@
                 <a href="/terms">Terms of Service</a>
             </div>
             <div class="vn-footer-col">
-                <h4>Connect</h4>
+                <p class="vn-footer-heading">Connect</p>
                 <a href="https://www.instagram.com/visualnotes.tech/" target="_blank">Instagram</a>
                 <a href="https://whatsapp.com/channel/0029Vb6z21DBqbr2xDU7Rc2P" target="_blank">WhatsApp</a>
                 <a href="https://www.linkedin.com/in/abhineysharma/" target="_blank">LinkedIn</a>
@@ -1238,7 +1289,29 @@
             <p>We use cookies to improve your experience. By continuing, you agree to our use of cookies.</p>
             <button onclick="acceptCookies()">Accept</button>
         </div>
+    
+<!-- Reusable Inline Signup Component (Gated by SIGNUP_GROWTH_ENABLED) -->
+<div class="vn-signup-inline-box" data-vn-source="inline">
+    <div class="vn-signup-inline-content">
+        <span class="vn-signup-inline-badge">Free 11-Page PDF</span>
+        <p class="vn-signup-inline-headline">Liked this? Get one new hand-drawn diagram every Friday.</p>
+        <p class="vn-signup-inline-desc">
+            Join visual learners getting our <strong>Free Networking Cheat Sheet Pack</strong> (11 pages covering Subnetting, VLANs, STP, HSRP, Routing, and DNS) plus one new diagram in your inbox every week.
+        </p>
+        <form class="vn-signup-form vn-signup-inline-form" onsubmit="window.vnSignup && window.vnSignup.handleFormSubmit(event, 'inline')">
+            <label for="vn-inline-email-blog-end" class="vn-signup-sr-only">Email address</label>
+            <div class="vn-signup-input-group">
+                <input type="email" id="vn-inline-email-blog-end" name="email" class="vn-signup-input" placeholder="Enter your email address" required autocomplete="email" aria-required="true">
+                <button type="submit" class="vn-signup-btn vn-signup-btn-primary">
+                    <span>Get the Free Cheat Sheet Pack</span>
+                </button>
+            </div>
+            <p class="vn-signup-microcopy">One hand-drawn diagram every Friday. Unsubscribe anytime.</p>
+            <div class="vn-signup-status" role="status" aria-live="polite"></div>
+        </form>
     </div>
+</div>
+</div>
 
     <!-- Floating Theme Toggle Button -->
     <button id="theme-toggle" onclick="toggleDarkMode()">
@@ -1430,6 +1503,7 @@
             headings.forEach(heading => observer.observe(heading));
         });
     </script>
+    <script src="/js/signup-growth.js"></script>
 </body>
 
 </html>

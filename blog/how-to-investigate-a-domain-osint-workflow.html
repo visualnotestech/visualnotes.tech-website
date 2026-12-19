@@ -217,7 +217,7 @@
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "Article",
+        "@type": "TechArticle",
         "headline": "How to Investigate Any Domain: A Practical OSINT Workflow (2026)",
         "description": "A step-by-step domain OSINT methodology covering WHOIS, DNS, subdomain enumeration, historical recon, breach correlation, OPSEC, and legal boundaries.",
         "author": {
@@ -325,6 +325,33 @@
         ]
     }
     </script>
+    <link rel="stylesheet" href="/css/signup-growth.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.visualnotes.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.visualnotes.tech/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Domain Investigation OSINT Workflow (2026) | VisualNotes",
+          "item": "https://www.visualnotes.tech/blog/how-to-investigate-a-domain-osint-workflow"
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body>
@@ -341,11 +368,11 @@
             </div>
             <div class="vn-nav-links">
                 <a href="/">Home</a>
-                <a href="/guides">Guides</a>
-                <a href="/blog">Blog</a>
+                <a href="/guides/">Guides</a>
+                <a href="/blog/">Blog</a>
                 <a href="/about">About</a>
                 <a href="/faq">FAQ</a>
-                <a href="#subscribe" class="vn-btn-subscribe">Subscribe</a>
+                <a href="#subscribe" class="vn-btn-subscribe vn-signup-nav-btn">Subscribe</a>
             </div>
             <button class="vn-hamburger" id="vnHamburger" aria-label="Toggle navigation">
                 <span></span>
@@ -358,11 +385,11 @@
     <!-- Mobile Nav Overlay -->
     <div class="vn-mobile-nav" id="vnMobileNav">
         <a href="/" onclick="closeMobileNav()">Home</a>
-        <a href="/guides" onclick="closeMobileNav()">Guides</a>
-        <a href="/blog" onclick="closeMobileNav()">Blog</a>
+        <a href="/guides/" onclick="closeMobileNav()">Guides</a>
+        <a href="/blog/" onclick="closeMobileNav()">Blog</a>
         <a href="/about" onclick="closeMobileNav()">About</a>
         <a href="/faq" onclick="closeMobileNav()">FAQ</a>
-        <a href="#subscribe" class="vn-btn-subscribe" onclick="closeMobileNav()">Subscribe</a>
+        <a href="#subscribe" class="vn-btn-subscribe vn-signup-nav-btn" onclick="closeMobileNav()">Subscribe</a>
     </div>
 
     <!-- ============================================ -->
@@ -403,7 +430,7 @@
                 </div>
 
                 <!-- Hero Image -->
-                <img src="/blog/images/how-to-investigate-a-domain-osint-workflow.webp" class="article-image" alt="Domain Investigation OSINT Workflow Cover Page">
+                <img src="/blog/images/how-to-investigate-a-domain-osint-workflow.webp" class="article-image" alt="Domain Investigation OSINT Workflow Cover Page" width="1200" height="669">
 
                 <!-- GEO/AEO Quick Summary Block -->
                 <div class="vn-aeo-summary">
@@ -439,6 +466,28 @@
                     <p>Type a domain name into a browser and you get a website. Run the right checks against that same domain and you get something else entirely: who owns it, where it's hosted, what email infrastructure sits behind it, which subdomains were never supposed to be public, and sometimes what it looked like before someone quietly tried to clean it up.</p>
 
                     <p>I'm not going to walk you through fifty tools and call it a day. What actually matters is the order you check things in, because each result tells you what to look at next. That sequence is the difference between a useful domain investigation and an afternoon of randomly poking at WHOIS records.</p>
+<!-- Reusable Inline Signup Component (Gated by SIGNUP_GROWTH_ENABLED) -->
+<div class="vn-signup-inline-box" data-vn-source="inline">
+    <div class="vn-signup-inline-content">
+        <span class="vn-signup-inline-badge">Free 11-Page PDF</span>
+        <p class="vn-signup-inline-headline">Liked this? Get one new hand-drawn diagram every Friday.</p>
+        <p class="vn-signup-inline-desc">
+            Join visual learners getting our <strong>Free Networking Cheat Sheet Pack</strong> (11 pages covering Subnetting, VLANs, STP, HSRP, Routing, and DNS) plus one new diagram in your inbox every week.
+        </p>
+        <form class="vn-signup-form vn-signup-inline-form" onsubmit="window.vnSignup && window.vnSignup.handleFormSubmit(event, 'inline')">
+            <label for="vn-inline-email-blog-intro" class="vn-signup-sr-only">Email address</label>
+            <div class="vn-signup-input-group">
+                <input type="email" id="vn-inline-email-blog-intro" name="email" class="vn-signup-input" placeholder="Enter your email address" required autocomplete="email" aria-required="true">
+                <button type="submit" class="vn-signup-btn vn-signup-btn-primary">
+                    <span>Get the Free Cheat Sheet Pack</span>
+                </button>
+            </div>
+            <p class="vn-signup-microcopy">One hand-drawn diagram every Friday. Unsubscribe anytime.</p>
+            <div class="vn-signup-status" role="status" aria-live="polite"></div>
+        </form>
+    </div>
+</div>
+
 
                     <p>This is the same recon methodology I'd run for bug bounty reconnaissance, SOC triage, or a threat-intel workup, laid out step by step, with a worked example and the OPSEC and legal boundaries most guides conveniently skip.</p>
 
@@ -485,7 +534,7 @@
                     <p>Because waiting up to 30 days for a disclosure request that has a high probability of denial is inefficient, investigators do not pause their work. As detailed in the core <a href="https://domainintel.app/" target="_blank" style="color: var(--vn-accent); text-decoration: none;">DomainIntel methodology</a>, they continue with passive, correlation-based techniques. Analyzing active DNS configurations, tracking historical WHOIS archives, parsing Certificate Transparency logs, querying passive DNS databases, and correlating shared infrastructure elements regularly produce attribution far faster than waiting on administrative disclosure processes.</p>
 
                     <div class="info-box">
-                        <h4>💡 Practical Tip</h4>
+                        <p class="vn-footer-heading">💡 Practical Tip</p>
                         <p>Do not treat RDRS as your default step. The high denial rate means filing a disclosure request without a concrete legal claim is almost always a waste of time. While you wait for a response, focus on infrastructure correlations. Mapping certificate reuse, historical WHOIS records, and passive DNS history is not only faster but often yields the owner's true footprint without alerting them to your investigation.</p>
                     </div>
 
@@ -507,7 +556,7 @@ flowchart TD
 
                     <p>If RDRS is not viable or your request is denied, you must pivot to passive, correlation-based techniques. The workflow continues by looking at DNS records, historical WHOIS archives, Certificate Transparency logs, passive DNS datasets, archived web pages, and infrastructure footprints to link the domain to other assets.</p>
 
-                    <h4>Further Reading</h4>
+                    <p class="vn-footer-heading">Further Reading</p>
                     <ul style="font-size: 13px; color: var(--vn-ink-secondary); line-height: 1.6; margin-bottom: 32px; list-style-type: disc; padding-left: 20px;">
                         <li><a href="https://www.icann.org/en/contracted-parties/consensus-policies/registration-data-policy" target="_blank" style="color: var(--vn-accent); text-decoration: none;">ICANN Registration Data Policy</a></li>
                         <li><a href="https://www.icann.org/rdrs-en" target="_blank" style="color: var(--vn-accent); text-decoration: none;">ICANN Registration Data Request Service (RDRS)</a></li>
@@ -540,7 +589,7 @@ flowchart TD
                     </div>
 
                     <!-- Supplementary Sketchnote Image 2 (Wide 16:9) -->
-                    <img src="/blog/images/whois-dns-diagram.webp" class="article-image" alt="WHOIS and DNS Lookup Sketchnote Diagram">
+                    <img src="/blog/images/whois-dns-diagram.webp" class="article-image" alt="WHOIS and DNS Lookup Sketchnote Diagram" width="1376" height="768">
 
                     <h3>Step 3: Email Security Posture (SPF, DKIM, DMARC)</h3>
 
@@ -567,7 +616,7 @@ flowchart TD
                     <p>The practical move: pull every certificate ever issued for the root domain, extract the Subject Alternative Names, and you've got a subdomain list built entirely from public records. No active scanning, no brute-forcing required.</p>
 
                     <!-- Supplementary Sketchnote Image 3 (Wide 16:9) -->
-                    <img src="/blog/images/subdomain-tree.webp" class="article-image" alt="Subdomain Tree and Certificate Transparency Structure">
+                    <img src="/blog/images/subdomain-tree.webp" class="article-image" alt="Subdomain Tree and Certificate Transparency Structure" width="1376" height="768">
 
                     <div class="vn-tool-links">
                         <span class="vn-tool-label">Tools:</span>
@@ -673,7 +722,7 @@ site:example.com intitle:index.of</code></pre>
                     <h2 id="sample-walkthrough">Putting It Together: A Sample Recon Walkthrough</h2>
 
                     <!-- Supplementary Sketchnote Image 4 (Wide 16:9) -->
-                    <img src="/blog/images/recon-walkthrough-chain.webp" class="article-image" alt="5-Stage Recon Walkthrough Case Study Flowchart">
+                    <img src="/blog/images/recon-walkthrough-chain.webp" class="article-image" alt="5-Stage Recon Walkthrough Case Study Flowchart" width="1376" height="768">
 
                     <p>Take a hypothetical domain, <code>shadowcorp-portal.io</code>, that surfaced during a bug bounty scope review (similar to the <a href="/blog/osint-case-viper-ghost">Operation VIPER-GHOST case file</a>).</p>
 
@@ -686,7 +735,7 @@ site:example.com intitle:index.of</code></pre>
                     <p>Running these checks isn't entirely risk-free for the person doing the investigating, either. As detailed in our upcoming Operation Iron-Atlas case file, maintaining attribution security is key.</p>
 
                     <!-- Supplementary Sketchnote Image 5 (Wide 16:9) -->
-                    <img src="/blog/images/opsec-checklist.webp" class="article-image" alt="OPSEC Shield Checklist Diagram">
+                    <img src="/blog/images/opsec-checklist.webp" class="article-image" alt="OPSEC Shield Checklist Diagram" width="1376" height="768">
 
                     <p>Use a dedicated lookup environment. WHOIS and DNS queries can expose your own IP to the target's infrastructure or upstream resolver logs, so route through a VPN or a sandboxed environment when the investigation is sensitive. Don't authenticate with personal accounts, use a separate, non-attributable email for anything requiring sign-up, especially breach lookup services or paid OSINT platforms. Mind rate limits and terms of service; aggressive automated queries against WHOIS servers or search engines can get an IP blocked, and in some jurisdictions can cross into territory that matters for a formal investigation. And log your methodology, not just your findings, if this work ever needs to hold up in an incident report or legal context, how each fact was obtained matters almost as much as the fact itself.</p>
 
@@ -699,7 +748,7 @@ site:example.com intitle:index.of</code></pre>
                     <p>OSINT's value comes precisely from staying on the public side of that line. Cross it, even with good intentions, and it changes both your legal exposure and the credibility of anything you find.</p>
 
                     <!-- Supplementary Sketchnote Image 6 (Wide 16:9) -->
-                    <img src="/blog/images/legal-boundaries-divider.webp" class="article-image" alt="Legal and Ethical Boundaries Symmetrical Chalk Line Divider">
+                    <img src="/blog/images/legal-boundaries-divider.webp" class="article-image" alt="Legal and Ethical Boundaries Symmetrical Chalk Line Divider" width="1376" height="768">
 
                     <h2 id="faq">FAQ</h2>
 
@@ -796,11 +845,11 @@ site:example.com intitle:index.of</code></pre>
             <div class="vn-related-grid">
                 <a href="/blog/openosint-ai-osint-framework-deep-dive" class="vn-article-card" data-category="osint">
                     <div class="vn-article-thumb">
-                        <img src="/blog/images/openosint-deep-dive-hero.webp" alt="Beyond the Search Bar: A Practitioner's Look at OpenOSINT" loading="lazy">
+                        <img src="/blog/images/openosint-deep-dive-hero.webp" alt="Beyond the Search Bar: A Practitioner's Look at OpenOSINT" loading="lazy" width="1200" height="627">
                     </div>
                     <div class="vn-article-body">
                         <span class="guide-category">OSINT · Tooling</span>
-                        <h4 class="guide-title">Beyond the Search Bar: A Practitioner's Look at OpenOSINT</h4>
+                        <p class="vn-footer-heading" class="guide-title">Beyond the Search Bar: A Practitioner's Look at OpenOSINT</p>
                         <div class="guide-footer">
                             <span class="guide-meta">8 min read</span>
                             <span class="btn-read">READ NOW</span>
@@ -809,11 +858,11 @@ site:example.com intitle:index.of</code></pre>
                 </a>
                 <a href="/blog/osint-case-lazarus-dream-job" class="vn-article-card" data-category="osint">
                     <div class="vn-article-thumb">
-                        <img src="/blog/images/horizon-lure-thumbnail.webp" alt="Operation Horizon-Lure Sketchnote" loading="lazy">
+                        <img src="/blog/images/horizon-lure-thumbnail.webp" alt="Operation Horizon-Lure Sketchnote" loading="lazy" width="1024" height="1024">
                     </div>
                     <div class="vn-article-body">
                         <span class="guide-category">OSINT · Investigation</span>
-                        <h4 class="guide-title">OSINT Case Study: Operation Horizon-Lure</h4>
+                        <p class="vn-footer-heading" class="guide-title">OSINT Case Study: Operation Horizon-Lure</p>
                         <div class="guide-footer">
                             <span class="guide-meta">18 min read</span>
                             <span class="btn-read">READ NOW</span>
@@ -822,11 +871,11 @@ site:example.com intitle:index.of</code></pre>
                 </a>
                 <a href="/blog/osint-case-viper-ghost" class="vn-article-card" data-category="osint">
                     <div class="vn-article-thumb">
-                        <img src="/blog/images/viper-ghost-thumbnail.webp" alt="Operation VIPER-GHOST Sketchnote" loading="lazy">
+                        <img src="/blog/images/viper-ghost-thumbnail.webp" alt="Operation VIPER-GHOST Sketchnote" loading="lazy" width="1024" height="1024">
                     </div>
                     <div class="vn-article-body">
                         <span class="guide-category">OSINT · Investigation</span>
-                        <h4 class="guide-title">OSINT Case File: Operation VIPER-GHOST</h4>
+                        <p class="vn-footer-heading" class="guide-title">OSINT Case File: Operation VIPER-GHOST</p>
                         <div class="guide-footer">
                             <span class="guide-meta">20 min read</span>
                             <span class="btn-read">READ NOW</span>
@@ -884,14 +933,16 @@ site:example.com intitle:index.of</code></pre>
                 </div>
             </div>
             <div class="vn-footer-col">
-                <h4>Resources</h4>
-                <a href="/guides">Study Guides</a>
-                <a href="/blog">Blog Articles</a>
-                <a href="/guides">Visual Notes</a>
-                <a href="/hsrp-flashcards">Flashcards</a>
+                <p class="vn-footer-heading">Resources</p>
+                <a href="/guides/">Study Guides</a>
+                <a href="/blog/">Blog Articles</a>
+                <a href="/guides/">Visual Notes</a>
+                <a href="/hsrp-flashcards">HSRP Flashcards</a>
+                <a href="/subnetting-flashcards">Subnetting Flashcards</a>
+                <a href="/socmint-flashcards">SOCMINT Flashcards</a>
             </div>
             <div class="vn-footer-col">
-                <h4>Company</h4>
+                <p class="vn-footer-heading">Company</p>
                 <a href="/about">About Us</a>
                 <a href="/write-for-us">Write for Us</a>
                 <a href="/faq">FAQ</a>
@@ -899,7 +950,7 @@ site:example.com intitle:index.of</code></pre>
                 <a href="/terms">Terms of Service</a>
             </div>
             <div class="vn-footer-col">
-                <h4>Connect</h4>
+                <p class="vn-footer-heading">Connect</p>
                 <a href="https://www.instagram.com/visualnotes.tech/" target="_blank">Instagram</a>
                 <a href="https://whatsapp.com/channel/0029Vb6z21DBqbr2xDU7Rc2P" target="_blank">WhatsApp</a>
                 <a href="https://www.linkedin.com/in/abhineysharma/" target="_blank">LinkedIn</a>
@@ -933,7 +984,29 @@ site:example.com intitle:index.of</code></pre>
             <p>We use cookies to improve your experience. By continuing, you agree to our use of cookies.</p>
             <button onclick="acceptCookies()">Accept</button>
         </div>
+    
+<!-- Reusable Inline Signup Component (Gated by SIGNUP_GROWTH_ENABLED) -->
+<div class="vn-signup-inline-box" data-vn-source="inline">
+    <div class="vn-signup-inline-content">
+        <span class="vn-signup-inline-badge">Free 11-Page PDF</span>
+        <p class="vn-signup-inline-headline">Liked this? Get one new hand-drawn diagram every Friday.</p>
+        <p class="vn-signup-inline-desc">
+            Join visual learners getting our <strong>Free Networking Cheat Sheet Pack</strong> (11 pages covering Subnetting, VLANs, STP, HSRP, Routing, and DNS) plus one new diagram in your inbox every week.
+        </p>
+        <form class="vn-signup-form vn-signup-inline-form" onsubmit="window.vnSignup && window.vnSignup.handleFormSubmit(event, 'inline')">
+            <label for="vn-inline-email-blog-end" class="vn-signup-sr-only">Email address</label>
+            <div class="vn-signup-input-group">
+                <input type="email" id="vn-inline-email-blog-end" name="email" class="vn-signup-input" placeholder="Enter your email address" required autocomplete="email" aria-required="true">
+                <button type="submit" class="vn-signup-btn vn-signup-btn-primary">
+                    <span>Get the Free Cheat Sheet Pack</span>
+                </button>
+            </div>
+            <p class="vn-signup-microcopy">One hand-drawn diagram every Friday. Unsubscribe anytime.</p>
+            <div class="vn-signup-status" role="status" aria-live="polite"></div>
+        </form>
     </div>
+</div>
+</div>
 
     <!-- Floating Theme Toggle Button -->
     <button id="theme-toggle" onclick="toggleDarkMode()">
@@ -1140,6 +1213,7 @@ site:example.com intitle:index.of</code></pre>
             }
         });
     </script>
+    <script src="/js/signup-growth.js"></script>
 </body>
 
 </html>

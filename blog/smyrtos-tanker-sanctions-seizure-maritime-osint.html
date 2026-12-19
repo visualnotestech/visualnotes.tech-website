@@ -10,8 +10,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="theme-color" content="#365FF0">
-    <title>Chasing the Shadow Fleet: A Beginner-Friendly Maritime OSINT Investigation | VisualNotes</title>
-    <meta name="description" content="A beginner-friendly step-by-step guide to tracking shadow fleet vessels for free. Fully verified with VesselFinder, MarineTraffic, Equasis, and Copernicus satellite data.">
+    <title>Chasing the Shadow Fleet: Maritime OSINT Case Study</title>
+    <meta name="description" content="Trace the Smyrtos tanker seizure using open-source maritime intelligence, AIS spoofing checks, vessel registries, satellite imagery, and sanctions data.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="author" content="Abhiney Sharma">
     <link rel="canonical" href="https://www.visualnotes.tech/blog/smyrtos-tanker-sanctions-seizure-maritime-osint">
@@ -19,7 +19,7 @@
     <meta property="og:url" content="https://www.visualnotes.tech/blog/smyrtos-tanker-sanctions-seizure-maritime-osint">
     <meta property="og:title" content="Chasing the Shadow Fleet: A Beginner-Friendly Maritime OSINT Investigation | VisualNotes">
     <meta property="og:description" content="A beginner-friendly step-by-step guide to tracking shadow fleet vessels for free. Fully verified with VesselFinder, MarineTraffic, Equasis, and Copernicus satellite data.">
-    <meta property="og:image" content="https://www.visualnotes.tech/blog/images/smyrtos/hero-image.png">
+    <meta property="og:image" content="https://www.visualnotes.tech/blog/images/smyrtos/hero-image.webp">
     <meta property="og:image:type" content="image/png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="627">
@@ -27,7 +27,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Chasing the Shadow Fleet: A Beginner-Friendly Maritime OSINT Investigation | VisualNotes">
     <meta name="twitter:description" content="A beginner-friendly step-by-step guide to tracking shadow fleet vessels for free. Fully verified with VesselFinder, MarineTraffic, Equasis, and Copernicus satellite data.">
-    <meta name="twitter:image" content="https://www.visualnotes.tech/blog/images/smyrtos/hero-image.png">
+    <meta name="twitter:image" content="https://www.visualnotes.tech/blog/images/smyrtos/hero-image.webp">
     <link rel="icon" href="/favicon.ico">
     <link rel="icon" sizes="32x32" type="image/png" href="/favicon-32x32.png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -294,7 +294,7 @@
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "Article",
+        "@type": "TechArticle",
         "headline": "Chasing the Shadow Fleet: A Beginner-Friendly Maritime OSINT Investigation",
         "description": "A step-by-step maritime OSINT investigation into the tanker Smyrtos, seized in the English Channel in June 2026, using free ship tracking and ownership lookups.",
         "author": {
@@ -319,7 +319,7 @@
         },
         "image": {
             "@type": "ImageObject",
-            "url": "https://www.visualnotes.tech/blog/images/smyrtos/hero-image.png",
+            "url": "https://www.visualnotes.tech/blog/images/smyrtos/hero-image.webp",
             "width": 1200,
             "height": 627
         },
@@ -388,6 +388,33 @@
         ]
     }
     </script>
+    <link rel="stylesheet" href="/css/signup-growth.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.visualnotes.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.visualnotes.tech/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Chasing the Shadow Fleet: Maritime OSINT Case Study",
+          "item": "https://www.visualnotes.tech/blog/smyrtos-tanker-sanctions-seizure-maritime-osint"
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body>
@@ -404,11 +431,11 @@
             </div>
             <div class="vn-nav-links">
                 <a href="/">Home</a>
-                <a href="/guides">Guides</a>
-                <a href="/blog">Blog</a>
+                <a href="/guides/">Guides</a>
+                <a href="/blog/">Blog</a>
                 <a href="/about">About</a>
                 <a href="/faq">FAQ</a>
-                <a href="#subscribe" class="vn-btn-subscribe">Subscribe</a>
+                <a href="#subscribe" class="vn-btn-subscribe vn-signup-nav-btn">Subscribe</a>
             </div>
             <button class="vn-hamburger" id="vnHamburger" aria-label="Toggle navigation">
                 <span></span>
@@ -421,11 +448,11 @@
     <!-- Mobile Nav Overlay -->
     <div class="vn-mobile-nav" id="vnMobileNav">
         <a href="/" onclick="closeMobileNav()">Home</a>
-        <a href="/guides" onclick="closeMobileNav()">Guides</a>
-        <a href="/blog" onclick="closeMobileNav()">Blog</a>
+        <a href="/guides/" onclick="closeMobileNav()">Guides</a>
+        <a href="/blog/" onclick="closeMobileNav()">Blog</a>
         <a href="/about" onclick="closeMobileNav()">About</a>
         <a href="/faq" onclick="closeMobileNav()">FAQ</a>
-        <a href="#subscribe" class="vn-btn-subscribe" onclick="closeMobileNav()">Subscribe</a>
+        <a href="#subscribe" class="vn-btn-subscribe vn-signup-nav-btn" onclick="closeMobileNav()">Subscribe</a>
     </div>
 
     <!-- ============================================ -->
@@ -468,7 +495,7 @@
                 </div>
 
                 <!-- Hero Image (Investigation Workflow Diagram) -->
-                <img src="/blog/images/smyrtos/hero-image.png" class="article-image" alt="Smyrtos Tanker Sanctions Seizure OSINT Investigation Workflow Diagram">
+                <img src="/blog/images/smyrtos/hero-image.webp" class="article-image" alt="Smyrtos Tanker Sanctions Seizure OSINT Investigation Workflow Diagram" width="1200" height="617">
 
                 <!-- GEO/AEO Quick Summary Block -->
                 <div class="vn-aeo-summary">
@@ -504,6 +531,28 @@
                     <p>On June 14, 2026, a headline moved quickly across international news: UK Royal Marine Commandos had boarded a tanker in the English Channel. The ship was the <strong>Smyrtos</strong>, and the UK Ministry of Defence described the operation as the first UK-led interdiction of its kind against a vessel suspected of belonging to Russia's sanctions-busting shadow fleet.</p>
 
                     <p>This case study reconstructs that story using only free, publicly accessible tools, cross-checking every claim against at least one independent source. Screenshots taken during this research are integrated directly inside this walkthrough as a numbered evidence log (Image 1 through Image 20) with every visible data point transcribed.</p>
+<!-- Reusable Inline Signup Component (Gated by SIGNUP_GROWTH_ENABLED) -->
+<div class="vn-signup-inline-box" data-vn-source="inline">
+    <div class="vn-signup-inline-content">
+        <span class="vn-signup-inline-badge">Free 11-Page PDF</span>
+        <p class="vn-signup-inline-headline">Liked this? Get one new hand-drawn diagram every Friday.</p>
+        <p class="vn-signup-inline-desc">
+            Join visual learners getting our <strong>Free Networking Cheat Sheet Pack</strong> (11 pages covering Subnetting, VLANs, STP, HSRP, Routing, and DNS) plus one new diagram in your inbox every week.
+        </p>
+        <form class="vn-signup-form vn-signup-inline-form" onsubmit="window.vnSignup && window.vnSignup.handleFormSubmit(event, 'inline')">
+            <label for="vn-inline-email-blog-intro" class="vn-signup-sr-only">Email address</label>
+            <div class="vn-signup-input-group">
+                <input type="email" id="vn-inline-email-blog-intro" name="email" class="vn-signup-input" placeholder="Enter your email address" required autocomplete="email" aria-required="true">
+                <button type="submit" class="vn-signup-btn vn-signup-btn-primary">
+                    <span>Get the Free Cheat Sheet Pack</span>
+                </button>
+            </div>
+            <p class="vn-signup-microcopy">One hand-drawn diagram every Friday. Unsubscribe anytime.</p>
+            <div class="vn-signup-status" role="status" aria-live="polite"></div>
+        </form>
+    </div>
+</div>
+
 
                     <p>Below is the complete step-by-step ship tracking workflow that a beginner can use to replicate this investigation for free.</p>
 
@@ -512,21 +561,21 @@
                     <p>Every open-source investigation starts with a spark of primary reporting. In this case, international news coverage and official government announcements provided the core anchor facts: vessel name, location, and legal action.</p>
 
                     <div class="vn-image-wrap">
-                        <img src="/blog/images/smyrtos/al-jazeera-news-seizure.png" alt="Al Jazeera news article covering the seizure of the shadow fleet tanker Smyrtos" loading="lazy">
+                        <img src="/blog/images/smyrtos/al-jazeera-news-seizure.webp" alt="Al Jazeera news article covering the seizure of the shadow fleet tanker Smyrtos" loading="lazy" width="1180" height="916">
                         <span class="image-caption"><strong>Image 20:</strong> Al Jazeera reporting on June 14, 2026, announcing the interception of the Smyrtos by UK Royal Marine Commandos in the English Channel. Actual report: <a href="https://www.aljazeera.com/news/2026/6/14/uk-boards-and-seizes-russian-shadow-fleet-shadow-fleet-tanker-in-english-channel" target="_blank">Al Jazeera News</a></span>
                     </div>
 
                     <p>To cross-reference the news reporting, the UK Prime Minister's office released a public statement confirming that the operation was directly sanctioned under national security provisions. Public reaction was immediate, indicating high visibility for the operation.</p>
 
                     <div class="vn-image-wrap">
-                        <img src="/blog/images/smyrtos/prime-minister-statement.png" alt="Prime Minister Keir Starmer statement on X about interception of shadow fleet oil tanker" loading="lazy">
+                        <img src="/blog/images/smyrtos/prime-minister-statement.png" alt="Prime Minister Keir Starmer statement on X about interception of shadow fleet oil tanker" loading="lazy" width="864" height="419">
                         <span class="image-caption"><strong>Image 19:</strong> Official statement on X by Prime Minister Keir Starmer, confirming he directed the armed forces to intercept the vessel. Actual post: <a href="https://x.com/Keir_Starmer" target="_blank">Keir Starmer Profile</a></span>
                     </div>
 
                     <p>By June 15, 2026, the case escalated from an operational security event to a formal criminal prosecution. The UK Crown Prosecution Service (CPS) announced official charges against the ship's master, bringing the incident into the legal system.</p>
 
                     <div class="vn-image-wrap">
-                        <img src="/blog/images/smyrtos/cps-captain-charged.png" alt="Crown Prosecution Service press release about Captain Ajay Pant charged over sanctions breach" loading="lazy">
+                        <img src="/blog/images/smyrtos/cps-captain-charged.png" alt="Crown Prosecution Service press release about Captain Ajay Pant charged over sanctions breach" loading="lazy" width="1687" height="1005">
                         <span class="image-caption"><strong>Image 18:</strong> CPS press release confirming Captain Ajay Pant was charged following a National Crime Agency (NCA) investigation. Actual release: <a href="https://www.cps.gov.uk/cps/news/captain-charged-over-sanctions-breach-russian-shadow-oil-tanker-operation" target="_blank">CPS Release</a></span>
                     </div>
 
@@ -537,19 +586,19 @@
                     <p>A ship's name can be painted over or changed in days. To track a vessel reliably, beginners must locate its permanent identifiers: the <strong>IMO (International Maritime Organization) Number</strong> and the <strong>MMSI (Maritime Mobile Service Identity)</strong>. An initial search query was used to grab these identifiers from indexing engines.</p>
 
                     <div class="vn-image-wrap">
-                        <img src="/blog/images/smyrtos/google-search-chrome.png" alt="Google Chrome browser search for Smyrtos tanker" loading="lazy">
+                        <img src="/blog/images/smyrtos/google-search-chrome.png" alt="Google Chrome browser search for Smyrtos tanker" loading="lazy" width="802" height="325">
                         <span class="image-caption"><strong>Image 17:</strong> Initial Google search query page showing VesselFinder listings index details. Actual query: <a href="https://www.google.com/search?q=Smyrtos+tanker+IMO+9389100" target="_blank">Google Search Lookup</a></span>
                     </div>
 
                     <div class="vn-image-wrap">
-                        <img src="/blog/images/smyrtos/google-search-snippet.png" alt="Google Search result snippet displaying IMO 9389100 and MMSI 613411302" loading="lazy">
+                        <img src="/blog/images/smyrtos/google-search-snippet.png" alt="Google Search result snippet displaying IMO 9389100 and MMSI 613411302" loading="lazy" width="825" height="271">
                         <span class="image-caption"><strong>Image 16:</strong> Snippet search result highlighting the vessel's key specs: IMO 9389100, MMSI 613411302, and Cameroon flag status.</span>
                     </div>
 
                     <p>With the IMO number (<strong>9389100</strong>) in hand, we cross-referenced the global VesselFinder database to check the vessel's current registered identity. This confirmed that the IMO points exclusively to the <strong>Smyrtos</strong>, a Crude Oil Tanker built in 2009 with a gross tonnage of 58,667 tonnes.</p>
 
                     <div class="vn-image-wrap">
-                        <img src="/blog/images/smyrtos/vesselfinder-search-result.png" alt="VesselFinder database search matching IMO 9389100 to SMYRTOS" loading="lazy">
+                        <img src="/blog/images/smyrtos/vesselfinder-search-result.png" alt="VesselFinder database search matching IMO 9389100 to SMYRTOS" loading="lazy" width="993" height="773">
                         <span class="image-caption"><strong>Image 11:</strong> VesselFinder database search query confirming the IMO anchors a single matching vessel: SMYRTOS. Actual database search: <a href="https://www.vesselfinder.com/vessels?name=9389100" target="_blank">VesselFinder Search</a></span>
                     </div>
 
@@ -566,29 +615,29 @@
                     <p>The query returned a highly comprehensive profile showing that the vessel is flagged across at least six major sanctions datasets. The specs match our VesselFinder search:</p>
 
                     <div class="vn-image-wrap">
-                        <img src="/blog/images/smyrtos/opensanctions-vessel-details.png" alt="OpenSanctions vessel details overview page" loading="lazy">
+                        <img src="/blog/images/smyrtos/opensanctions-vessel-details.png" alt="OpenSanctions vessel details overview page" loading="lazy" width="746" height="471">
                         <span class="image-caption"><strong>Image 6:</strong> OpenSanctions specs overview listing vessel gross registered tonnage, MMSI details, and alternate flag histories. Actual profile: <a href="https://www.opensanctions.org/entities/NK-9xzgfZhGrbEopZfaUG3ePM/" target="_blank">OpenSanctions Record</a></span>
                     </div>
 
                     <div class="vn-image-wrap">
-                        <img src="/blog/images/smyrtos/opensanctions-specs-flag.png" alt="OpenSanctions flag history for IMO 9389100" loading="lazy">
+                        <img src="/blog/images/smyrtos/opensanctions-specs-flag.png" alt="OpenSanctions flag history for IMO 9389100" loading="lazy" width="1919" height="1005">
                         <span class="image-caption"><strong>Image 8:</strong> OpenSanctions historical flag indicators showing previous registries including Panama, Malta, Greece, and Gambia.</span>
                     </div>
 
                     <div class="vn-image-wrap">
-                        <img src="/blog/images/smyrtos/opensanctions-narrative-part1.png" alt="OpenSanctions narrative description timeline details" loading="lazy">
+                        <img src="/blog/images/smyrtos/opensanctions-narrative-part1.png" alt="OpenSanctions narrative description timeline details" loading="lazy" width="1919" height="1005">
                         <span class="image-caption"><strong>Image 9:</strong> Narrative timeline pulled from public database detailing the ship's Russian oil transit runs from Kozmino.</span>
                     </div>
 
                     <p>The sanctions tags show designations spanning multiple international regulatory bodies. This indicates that the vessel has been systematically blacklisted globally rather than facing a single national embargo.</p>
 
                     <div class="vn-image-wrap">
-                        <img src="/blog/images/smyrtos/opensanctions-topics-list.png" alt="OpenSanctions topics list showing Sanctioned Entity status" loading="lazy">
+                        <img src="/blog/images/smyrtos/opensanctions-topics-list.png" alt="OpenSanctions topics list showing Sanctioned Entity status" loading="lazy" width="979" height="950">
                         <span class="image-caption"><strong>Image 7:</strong> List of sanctions topics in OpenSanctions: Canada Consolidated Sanctions, UK FCDO, Switzerland SECO, and EU Sanctions Map.</span>
                     </div>
 
                     <div class="vn-image-wrap">
-                        <img src="/blog/images/smyrtos/opensanctions-description-timeline.png" alt="OpenSanctions description detailing dates of sanctions" loading="lazy">
+                        <img src="/blog/images/smyrtos/opensanctions-description-timeline.png" alt="OpenSanctions description detailing dates of sanctions" loading="lazy" width="746" height="605">
                         <span class="image-caption"><strong>Image 5:</strong> Chronology of sanctions: EU (July 2025), Switzerland (Aug 2025), UK (Oct 2025), Ukraine (Dec 2025), Canada (Feb 2026).</span>
                     </div>
 
@@ -602,36 +651,36 @@
                     <p>To verify the ship's recent voyages and current status, we cross-referenced AIS (Automatic Identification System) tracking data across two independent, free-tier platforms: <strong>VesselFinder</strong> and <strong>MarineTraffic</strong>.</p>
 
                     <div class="vn-image-wrap">
-                        <img src="/blog/images/smyrtos/vesselfinder-ship-details.png" alt="VesselFinder vessel detail card for SMYRTOS" loading="lazy">
+                        <img src="/blog/images/smyrtos/vesselfinder-ship-details.png" alt="VesselFinder vessel detail card for SMYRTOS" loading="lazy" width="993" height="848">
                         <span class="image-caption"><strong>Image 10:</strong> VesselFinder details showing the ship's status as 'At anchor' off the UK coast, with its last port listed as Ust-Luga, Russia. Actual details page: <a href="https://www.vesselfinder.com/vessels/details/9389100" target="_blank">VesselFinder Details</a></span>
                     </div>
 
                     <p>Next, we queried MarineTraffic to verify these parameters. Both platforms agreed on the vessel's current "At anchor" status, draught (14.6 meters), and heading (158-159 degrees), but revealed a slight mismatch on the departure timestamp from Russia.</p>
 
                     <div class="vn-image-wrap">
-                        <img src="/blog/images/smyrtos/marinetraffic-vessel-details.png" alt="MarineTraffic vessel detail page showing AIS data" loading="lazy">
+                        <img src="/blog/images/smyrtos/marinetraffic-vessel-details.png" alt="MarineTraffic vessel detail page showing AIS data" loading="lazy" width="1917" height="1009">
                         <span class="image-caption"><strong>Image 13:</strong> MarineTraffic specifications page showing Cameroon registry flag, Terrestrial AIS source, and destination Port Said, Egypt. Actual details page: <a href="https://www.marinetraffic.com/en/ais/details/ships/shipid:214178" target="_blank">MarineTraffic Details</a></span>
                     </div>
 
                     <div class="vn-image-wrap">
-                        <img src="/blog/images/smyrtos/marinetraffic-map-popup.png" alt="MarineTraffic map popup card with route metadata" loading="lazy">
+                        <img src="/blog/images/smyrtos/marinetraffic-map-popup.png" alt="MarineTraffic map popup card with route metadata" loading="lazy" width="1917" height="1009">
                         <span class="image-caption"><strong>Image 4:</strong> MarineTraffic card showing the voyage route: RU ULU (Ust-Luga) to EG PSD (Port Said), departing on June 5, 2026.</span>
                     </div>
 
                     <p>We verified the map telemetry views to pinpoint the exact location in the English Channel off the Dorset/Weymouth coast where the vessel has remained stationary since its boarding.</p>
 
                     <div class="vn-image-wrap">
-                        <img src="/blog/images/smyrtos/marinetraffic-map-view.png" alt="MarineTraffic global map tracking view near Dorset coast" loading="lazy">
+                        <img src="/blog/images/smyrtos/marinetraffic-map-view.png" alt="MarineTraffic global map tracking view near Dorset coast" loading="lazy" width="1917" height="1009">
                         <span class="image-caption"><strong>Image 12:</strong> Map overview showing the anchorage position offshore from Weymouth and Portland, UK.</span>
                     </div>
 
                     <div class="vn-image-wrap">
-                        <img src="/blog/images/smyrtos/marinetraffic-global-search.png" alt="MarineTraffic global search result page" loading="lazy">
+                        <img src="/blog/images/smyrtos/marinetraffic-global-search.png" alt="MarineTraffic global search result page" loading="lazy" width="1917" height="1009">
                         <span class="image-caption"><strong>Image 14:</strong> Search match showing IMO 9389100 mapped to the Cameroon flag vessel.</span>
                     </div>
 
                     <div class="vn-image-wrap">
-                        <img src="/blog/images/smyrtos/marinetraffic-fleet-map.png" alt="MarineTraffic global fleet map layout" loading="lazy">
+                        <img src="/blog/images/smyrtos/marinetraffic-fleet-map.png" alt="MarineTraffic global fleet map layout" loading="lazy" width="993" height="924">
                         <span class="image-caption"><strong>Image 15:</strong> Map configuration view showing the active satellite tracking selector options.</span>
                     </div>
 
@@ -648,12 +697,12 @@
                     <p>Operating in a shadow fleet requires layers of corporate management. To map this, we consulted <strong>Equasis</strong>, a public vessel registry database co-managed by several maritime administrations. Equasis requires a free account to log in, representing one of the best sources for ship manager research.</p>
 
                     <div class="vn-image-wrap">
-                        <img src="/blog/images/smyrtos/equasis-management-detail.png" alt="Equasis Ship Info management detail registry table" loading="lazy">
+                        <img src="/blog/images/smyrtos/equasis-management-detail.png" alt="Equasis Ship Info management detail registry table" loading="lazy" width="1813" height="1001">
                         <span class="image-caption"><strong>Image 2:</strong> Equasis Management Detail showing registered owner and commercial manager as Zhao Yao Shipping Ltd (Hong Kong). Info portal: <a href="https://www.equasis.org/EquasisWeb/restricted/ShipInspection?fs=ShipInfo" target="_blank">Equasis Ship Search</a></span>
                     </div>
 
                     <div class="vn-image-wrap">
-                        <img src="/blog/images/smyrtos/equasis-ship-history.png" alt="Equasis Ship History table showing previous vessel names" loading="lazy">
+                        <img src="/blog/images/smyrtos/equasis-ship-history.png" alt="Equasis Ship History table showing previous vessel names" loading="lazy" width="1813" height="1001">
                         <span class="image-caption"><strong>Image 3:</strong> Equasis Ship History showing name changes, confirming the transition from 'Myrtos' to 'Smyrtos' in February 2025.</span>
                     </div>
 
@@ -674,7 +723,7 @@
                     <p>Finally, we used the free <strong>Copernicus Browser</strong> to view Sentinel-2 satellite imagery of the Weymouth/Portland anchorage area from a July 9, 2026 pass, aiming to visually confirm the vessel's presence.</p>
 
                     <div class="vn-image-wrap">
-                        <img src="/blog/images/smyrtos/copernicus-sentinel-coastline.png" alt="Copernicus Sentinel-2 true color coastline satellite map near Weymouth" loading="lazy">
+                        <img src="/blog/images/smyrtos/copernicus-sentinel-coastline.png" alt="Copernicus Sentinel-2 true color coastline satellite map near Weymouth" loading="lazy" width="1920" height="1001">
                         <span class="image-caption"><strong>Image 1:</strong> Sentinel-2 true-color image of Weymouth Bay, showing general coastal geography and marine conservation bounds. Map browser link: <a href="https://browser.dataspace.copernicus.eu/?zoom=13&lat=50.53002&lng=-2.21786" target="_blank">Copernicus Browser Dataspace</a></span>
                     </div>
 
@@ -966,11 +1015,11 @@
                 <div class="vn-related-grid">
                     <a href="/blog/openosint-ai-osint-framework-deep-dive" class="vn-article-card" data-category="osint">
                         <div class="vn-article-thumb">
-                            <img src="/blog/images/openosint-deep-dive-hero.webp" alt="Beyond the Search Bar: A Practitioner's Look at OpenOSINT" loading="lazy">
+                            <img src="/blog/images/openosint-deep-dive-hero.webp" alt="Beyond the Search Bar: A Practitioner's Look at OpenOSINT" loading="lazy" width="1200" height="627">
                         </div>
                         <div class="vn-article-body">
                             <span class="guide-category">OSINT · Tooling</span>
-                            <h4 class="guide-title">Beyond the Search Bar: A Practitioner's Look at OpenOSINT</h4>
+                            <p class="vn-footer-heading" class="guide-title">Beyond the Search Bar: A Practitioner's Look at OpenOSINT</p>
                             <div class="guide-footer">
                                 <span class="guide-meta">8 min read</span>
                                 <span class="btn-read">READ NOW</span>
@@ -979,11 +1028,11 @@
                     </a>
                     <a href="/blog/osint-case-lazarus-dream-job" class="vn-article-card" data-category="osint">
                         <div class="vn-article-thumb">
-                            <img src="/blog/images/horizon-lure-thumbnail.webp" alt="Operation Horizon-Lure Sketchnote" loading="lazy">
+                            <img src="/blog/images/horizon-lure-thumbnail.webp" alt="Operation Horizon-Lure Sketchnote" loading="lazy" width="1024" height="1024">
                         </div>
                         <div class="vn-article-body">
                             <span class="guide-category">OSINT · Investigation</span>
-                            <h4 class="guide-title">OSINT Case Study: Operation Horizon-Lure</h4>
+                            <p class="vn-footer-heading" class="guide-title">OSINT Case Study: Operation Horizon-Lure</p>
                             <div class="guide-footer">
                                 <span class="guide-meta">18 min read</span>
                                 <span class="btn-read">READ NOW</span>
@@ -992,11 +1041,11 @@
                     </a>
                     <a href="/blog/osint-case-viper-ghost" class="vn-article-card" data-category="osint">
                         <div class="vn-article-thumb">
-                            <img src="/blog/images/viper-ghost-thumbnail.webp" alt="Operation VIPER-GHOST Sketchnote" loading="lazy">
+                            <img src="/blog/images/viper-ghost-thumbnail.webp" alt="Operation VIPER-GHOST Sketchnote" loading="lazy" width="1024" height="1024">
                         </div>
                         <div class="vn-article-body">
                             <span class="guide-category">OSINT · Investigation</span>
-                            <h4 class="guide-title">OSINT Case File: Operation VIPER-GHOST</h4>
+                            <p class="vn-footer-heading" class="guide-title">OSINT Case File: Operation VIPER-GHOST</p>
                             <div class="guide-footer">
                                 <span class="guide-meta">20 min read</span>
                                 <span class="btn-read">READ NOW</span>
@@ -1055,14 +1104,16 @@
                 </div>
             </div>
             <div class="vn-footer-col">
-                <h4>Resources</h4>
-                <a href="/guides">Study Guides</a>
-                <a href="/blog">Blog Articles</a>
-                <a href="/guides">Visual Notes</a>
-                <a href="/hsrp-flashcards">Flashcards</a>
+                <p class="vn-footer-heading">Resources</p>
+                <a href="/guides/">Study Guides</a>
+                <a href="/blog/">Blog Articles</a>
+                <a href="/guides/">Visual Notes</a>
+                <a href="/hsrp-flashcards">HSRP Flashcards</a>
+                <a href="/subnetting-flashcards">Subnetting Flashcards</a>
+                <a href="/socmint-flashcards">SOCMINT Flashcards</a>
             </div>
             <div class="vn-footer-col">
-                <h4>Company</h4>
+                <p class="vn-footer-heading">Company</p>
                 <a href="/about">About Us</a>
                 <a href="/write-for-us">Write for Us</a>
                 <a href="/faq">FAQ</a>
@@ -1070,7 +1121,7 @@
                 <a href="/terms">Terms of Service</a>
             </div>
             <div class="vn-footer-col">
-                <h4>Connect</h4>
+                <p class="vn-footer-heading">Connect</p>
                 <a href="https://www.instagram.com/visualnotes.tech/" target="_blank">Instagram</a>
                 <a href="https://whatsapp.com/channel/0029Vb6z21DBqbr2xDU7Rc2P" target="_blank">WhatsApp</a>
                 <a href="https://www.linkedin.com/in/abhineysharma/" target="_blank">LinkedIn</a>
@@ -1104,7 +1155,29 @@
             <p>We use cookies to improve your experience. By continuing, you agree to our use of cookies.</p>
             <button onclick="acceptCookies()">Accept</button>
         </div>
+    
+<!-- Reusable Inline Signup Component (Gated by SIGNUP_GROWTH_ENABLED) -->
+<div class="vn-signup-inline-box" data-vn-source="inline">
+    <div class="vn-signup-inline-content">
+        <span class="vn-signup-inline-badge">Free 11-Page PDF</span>
+        <p class="vn-signup-inline-headline">Liked this? Get one new hand-drawn diagram every Friday.</p>
+        <p class="vn-signup-inline-desc">
+            Join visual learners getting our <strong>Free Networking Cheat Sheet Pack</strong> (11 pages covering Subnetting, VLANs, STP, HSRP, Routing, and DNS) plus one new diagram in your inbox every week.
+        </p>
+        <form class="vn-signup-form vn-signup-inline-form" onsubmit="window.vnSignup && window.vnSignup.handleFormSubmit(event, 'inline')">
+            <label for="vn-inline-email-blog-end" class="vn-signup-sr-only">Email address</label>
+            <div class="vn-signup-input-group">
+                <input type="email" id="vn-inline-email-blog-end" name="email" class="vn-signup-input" placeholder="Enter your email address" required autocomplete="email" aria-required="true">
+                <button type="submit" class="vn-signup-btn vn-signup-btn-primary">
+                    <span>Get the Free Cheat Sheet Pack</span>
+                </button>
+            </div>
+            <p class="vn-signup-microcopy">One hand-drawn diagram every Friday. Unsubscribe anytime.</p>
+            <div class="vn-signup-status" role="status" aria-live="polite"></div>
+        </form>
     </div>
+</div>
+</div>
 
     <!-- Floating Theme Toggle Button -->
     <button id="theme-toggle" onclick="toggleDarkMode()">
@@ -1300,6 +1373,7 @@
             headings.forEach(heading => observer.observe(heading));
         });
     </script>
+    <script src="/js/signup-growth.js"></script>
 </body>
 
 </html>

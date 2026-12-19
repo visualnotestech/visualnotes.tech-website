@@ -10,7 +10,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="theme-color" content="#365FF0">
-    <title>Reading a Domain’s Past: An OSINT Workflow for Archived Domain History | VisualNotes</title>
+    <title>Archived Domain History: OSINT Investigation Workflow</title>
     <meta name="description" content="A hands-on OSINT workflow for reconstructing what a domain used to be: what it published, who controlled it, where it was hosted, and who linked to it.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="author" content="Lucy Kim">
@@ -174,6 +174,32 @@
         "inLanguage": "en"
     }
     </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.visualnotes.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.visualnotes.tech/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Archived Domain History: OSINT Investigation Workflow",
+          "item": "https://www.visualnotes.tech/blog/reading-a-domains-past-osint-workflow-archived-domain-history"
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body>
@@ -191,8 +217,8 @@
             </div>
             <div class="vn-nav-links">
                 <a href="/">Home</a>
-                <a href="/guides">Guides</a>
-                <a href="/blog">Blog</a>
+                <a href="/guides/">Guides</a>
+                <a href="/blog/">Blog</a>
                 <a href="/about">About</a>
                 <a href="/faq">FAQ</a>
                 <a href="#subscribe" class="vn-btn-subscribe vn-signup-nav-btn">Subscribe</a>
@@ -208,8 +234,8 @@
     <!-- Mobile Nav Overlay -->
     <div class="vn-mobile-nav" id="vnMobileNav">
         <a href="/" onclick="closeMobileNav()">Home</a>
-        <a href="/guides" onclick="closeMobileNav()">Guides</a>
-        <a href="/blog" onclick="closeMobileNav()">Blog</a>
+        <a href="/guides/" onclick="closeMobileNav()">Guides</a>
+        <a href="/blog/" onclick="closeMobileNav()">Blog</a>
         <a href="/about" onclick="closeMobileNav()">About</a>
         <a href="/faq" onclick="closeMobileNav()">FAQ</a>
         <a href="#subscribe" class="vn-btn-subscribe vn-signup-nav-btn" onclick="closeMobileNav()">Subscribe</a>
@@ -495,7 +521,7 @@
             <div class="vn-related-grid">
                 <a href="/blog/how-to-investigate-a-domain-osint-workflow" class="vn-article-card" data-category="osint">
                     <div class="vn-article-thumb">
-                        <img src="/blog/images/how-to-investigate-a-domain-osint-workflow.webp" alt="How to Investigate Any Domain: A Practical OSINT Workflow" loading="lazy">
+                        <img src="/blog/images/how-to-investigate-a-domain-osint-workflow.webp" alt="How to Investigate Any Domain: A Practical OSINT Workflow" loading="lazy" width="1200" height="669">
                     </div>
                     <div class="vn-article-body">
                         <span class="guide-category">OSINT · Workflow</span>
@@ -510,7 +536,7 @@
 
                 <a href="/blog/openosint-ai-osint-framework-deep-dive" class="vn-article-card" data-category="osint">
                     <div class="vn-article-thumb">
-                        <img src="/blog/images/openosint-deep-dive-hero.webp" alt="Beyond the Search Bar: A Practitioner's Look at OpenOSINT" loading="lazy">
+                        <img src="/blog/images/openosint-deep-dive-hero.webp" alt="Beyond the Search Bar: A Practitioner's Look at OpenOSINT" loading="lazy" width="1200" height="627">
                     </div>
                     <div class="vn-article-body">
                         <span class="guide-category">OSINT · Tooling</span>
@@ -525,7 +551,7 @@
 
                 <a href="/blog/smyrtos-tanker-sanctions-seizure-maritime-osint" class="vn-article-card" data-category="osint">
                     <div class="vn-article-thumb">
-                        <img src="/blog/images/smyrtos/hero-image.png" alt="Chasing the Shadow Fleet: A Beginner-Friendly Maritime OSINT Investigation" loading="lazy">
+                        <img src="/blog/images/smyrtos/hero-image.webp" alt="Chasing the Shadow Fleet: A Beginner-Friendly Maritime OSINT Investigation" loading="lazy" width="1200" height="617">
                     </div>
                     <div class="vn-article-body">
                         <span class="guide-category">OSINT · Case Study</span>
@@ -565,14 +591,16 @@
                 </div>
             </div>
             <div class="vn-footer-col">
-                <h4>Resources</h4>
-                <a href="/guides">Study Guides</a>
-                <a href="/blog">Blog Articles</a>
-                <a href="/guides">Visual Notes</a>
-                <a href="/hsrp-flashcards">Flashcards</a>
+                <p class="vn-footer-heading">Resources</p>
+                <a href="/guides/">Study Guides</a>
+                <a href="/blog/">Blog Articles</a>
+                <a href="/guides/">Visual Notes</a>
+                <a href="/hsrp-flashcards">HSRP Flashcards</a>
+                <a href="/subnetting-flashcards">Subnetting Flashcards</a>
+                <a href="/socmint-flashcards">SOCMINT Flashcards</a>
             </div>
             <div class="vn-footer-col">
-                <h4>Company</h4>
+                <p class="vn-footer-heading">Company</p>
                 <a href="/about">About Us</a>
                 <a href="/write-for-us">Write for Us</a>
                 <a href="/faq">FAQ</a>
@@ -580,7 +608,7 @@
                 <a href="/terms">Terms of Service</a>
             </div>
             <div class="vn-footer-col">
-                <h4>Connect</h4>
+                <p class="vn-footer-heading">Connect</p>
                 <a href="https://www.instagram.com/visualnotes.tech/" target="_blank">Instagram</a>
                 <a href="https://whatsapp.com/channel/0029Vb6z21DBqbr2xDU7Rc2P" target="_blank">WhatsApp</a>
                 <a href="https://www.linkedin.com/in/abhineysharma/" target="_blank">LinkedIn</a>
