@@ -788,7 +788,8 @@ body.dark-mode .btn-subscribe:hover {
     transform: translateY(-1px);
 }
 
-.vn-footer-col h4 {
+.vn-footer-col h4,
+.vn-footer-col .vn-footer-heading {
     font-family: var(--vn-font-display);
     font-size: 12.5px;
     font-weight: 700;
@@ -949,18 +950,28 @@ body.dark-mode .btn-subscribe:hover {
 
 @media (max-width: 600px) {
     #cookie-consent {
-        bottom: 8px !important;
+        bottom: 6px !important;
         width: calc(100% - 16px) !important;
-        padding: 14px 18px !important;
+        padding: 8px 12px !important;
+        border-radius: 10px !important;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08) !important;
     }
     #cookie-consent > div {
-        flex-direction: column !important;
-        align-items: stretch !important;
-        gap: 12px !important;
-        text-align: center !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        gap: 10px !important;
+        text-align: left !important;
+    }
+    #cookie-consent p {
+        font-size: 0.72rem !important;
+        line-height: 1.25 !important;
     }
     #cookie-consent button {
-        width: 100% !important;
+        width: auto !important;
+        padding: 6px 12px !important;
+        font-size: 0.7rem !important;
+        white-space: nowrap !important;
     }
 }
 
